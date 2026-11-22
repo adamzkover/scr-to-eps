@@ -23,6 +23,7 @@ import org.hl7.fhir.r4.model.AllergyIntolerance;
 import org.hl7.fhir.r4.model.Bundle;
 import org.hl7.fhir.r4.model.Composition;
 import org.hl7.fhir.r4.model.Condition;
+import org.hl7.fhir.r4.model.DeviceUseStatement;
 import org.hl7.fhir.r4.model.DomainResource;
 import org.hl7.fhir.r4.model.Identifier;
 import org.hl7.fhir.r4.model.MedicationStatement;
@@ -43,6 +44,7 @@ import ca.uhn.fhir.parser.DataFormatException;
 import no.ntnu.folk.adamzk.scr.M1Parser;
 import no.ntnu.folk.adamzk.scr.ScrAllergyIntoleranceConverter;
 import no.ntnu.folk.adamzk.scr.ScrCriticalMedicalConditionConverter;
+import no.ntnu.folk.adamzk.scr.ScrMedicalDevicesImplantsConverter;
 import no.ntnu.folk.adamzk.scr.ScrProcedureConverter;
 import no.ntnu.folk.adamzk.scr.ScrProfiles;
 import no.ntnu.folk.adamzk.terminology.TerminologyService;
@@ -57,6 +59,7 @@ public final class EpsBundle {
     private final M1Parser m1Parser;
     private final ScrAllergyIntoleranceConverter scrAllergyIntoleranceConverter;
     private final ScrCriticalMedicalConditionConverter scrCriticalMedicalConditionConverter;
+    private final ScrMedicalDevicesImplantsConverter scrMedicalDevicesImplantsConverter;
     private final ScrProcedureConverter scrProcedureConverter;
 
     private Bundle bundle;
@@ -64,24 +67,28 @@ public final class EpsBundle {
     private EpsBundle(FhirContext fhirContext, DocumentBuilderFactory documentBuilderFactory,
         M1Parser m1Parser, ScrAllergyIntoleranceConverter scrAllergyIntoleranceConverter,
         ScrCriticalMedicalConditionConverter scrCriticalMedicalConditionConverter,
-        ScrProcedureConverter scrProcedureConverter) {
+        ScrProcedureConverter scrProcedureConverter,
+        ScrMedicalDevicesImplantsConverter scrMedicalDevicesImplantsConverter) {
         this.fhirContext = Objects.requireNonNull(fhirContext, "fhirContext");
         this.documentBuilderFactory = Objects.requireNonNull(documentBuilderFactory, "documentBuilderFactory");
         this.m1Parser = Objects.requireNonNull(m1Parser, "m1Parser");
         this.scrAllergyIntoleranceConverter = Objects.requireNonNull(scrAllergyIntoleranceConverter, "scrAllergyIntoleranceConverter");
         this.scrCriticalMedicalConditionConverter = Objects.requireNonNull(scrCriticalMedicalConditionConverter, "scrCriticalMedicalConditionConverter");
         this.scrProcedureConverter = Objects.requireNonNull(scrProcedureConverter, "scrProcedureConverter");
+        this.scrMedicalDevicesImplantsConverter = Objects.requireNonNull(scrMedicalDevicesImplantsConverter, "scrMedicalDevicesImplantsConverter");
     }
 
     public static EpsBundle newInstance(
             FhirContext fhirContext, DocumentBuilderFactory documentBuilderFactory, M1Parser m1Parser,
             ScrAllergyIntoleranceConverter scrAllergyIntoleranceConverter,
             ScrCriticalMedicalConditionConverter scrCriticalMedicalConditionConverter,
-            ScrProcedureConverter scrProcedureConverter) {
+            ScrProcedureConverter scrProcedureConverter,
+            ScrMedicalDevicesImplantsConverter scrMedicalDevicesImplantsConverter) {
         return new EpsBundle(fhirContext, documentBuilderFactory, m1Parser,
             scrAllergyIntoleranceConverter,
             scrCriticalMedicalConditionConverter,
-            scrProcedureConverter);
+            scrProcedureConverter,
+            scrMedicalDevicesImplantsConverter);
     }
 
     public Bundle toResource() {
@@ -215,6 +222,12 @@ public final class EpsBundle {
             criticalMedicalSection.addEntry(new Reference(entry.getFullUrl()));
             appendResourceText(criticalMedicalSection, condition);
             criticalMedicalSection.setEmptyReason(null);
+        } else if (resource instanceof DeviceUseStatement deviceUseStatementResource) {
+            deviceUseStatementResource.setSubject(getPatientReference());
+            Composition.SectionComponent medicalDevicesSection = getCompositionSection(EpsSection.MEDICAL_DEVICES.getCode());
+            medicalDevicesSection.addEntry(new Reference(entry.getFullUrl()));
+            appendResourceText(medicalDevicesSection, deviceUseStatementResource);
+            medicalDevicesSection.setEmptyReason(null);
         } else if (resource instanceof MedicationStatement medicationStatement) {
             medicationStatement.setSubject(getPatientReference());
             Composition.SectionComponent medicationsSection = getCompositionSection(EpsSection.MEDICATIONS.getCode());
@@ -286,6 +299,11 @@ public final class EpsBundle {
             if (conditionResource.getMeta().hasProfile(ScrProfiles.CRITICAL_MEDICAL_CONDITION_PROFILE)) {
                 Condition epsCondition = scrCriticalMedicalConditionConverter.parse(conditionResource);
                 resources.add(epsCondition);
+            }
+        } else if (resource instanceof DeviceUseStatement deviceUseStatementResource) {
+            if (deviceUseStatementResource.getMeta().hasProfile(ScrProfiles.DEVICE_USE_STATEMENT_PROFILE)) {
+                DeviceUseStatement epsDeviceUseStatement = scrMedicalDevicesImplantsConverter.parse(deviceUseStatementResource);
+                resources.add(epsDeviceUseStatement);
             }
         } else if (resource instanceof Procedure procedureResource) {
             if (procedureResource.getMeta().hasProfile(ScrProfiles.PROCEDURE_PROFILE)) {

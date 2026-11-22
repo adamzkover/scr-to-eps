@@ -13,6 +13,11 @@ public class ScrProfiles {
     public static final String CRITICAL_MEDICAL_CONDITION_PROFILE = "http://nhn.no/kj/fhir/StructureDefinition/KjConditionCriticalMedicalCondition";
 
     /**
+     * The SCR DeviceUseStatement profile.
+     */
+    public static final String DEVICE_USE_STATEMENT_PROFILE = "http://nhn.no/kj/fhir/StructureDefinition/KjDeviceUseStatement";
+
+    /**
      * The SCR Procedure profile.
      */
     public static final String PROCEDURE_PROFILE = "http://nhn.no/kj/fhir/StructureDefinition/KjProcedure";

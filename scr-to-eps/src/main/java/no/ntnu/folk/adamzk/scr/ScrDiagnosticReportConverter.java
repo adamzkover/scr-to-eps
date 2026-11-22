@@ -6,7 +6,7 @@ import no.ntnu.folk.adamzk.eps.EpsProfiles;
 
 public class ScrDiagnosticReportConverter {
 
-    public DiagnosticReport convert(DiagnosticReport scrDiagnosticReport) {
+    public DiagnosticReport parse(DiagnosticReport scrDiagnosticReport) {
 
         DiagnosticReport epsDiagnosticReport = new DiagnosticReport();
         epsDiagnosticReport.getMeta().addProfile(EpsProfiles.DIAGNOSTIC_REPORT_PROFILE);

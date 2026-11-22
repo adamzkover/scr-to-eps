@@ -15,6 +15,7 @@ import no.ntnu.folk.adamzk.scr.M1Parser;
 import no.ntnu.folk.adamzk.scr.ScrAllergyIntoleranceConverter;
 import no.ntnu.folk.adamzk.scr.ScrCriticalMedicalConditionConverter;
 import no.ntnu.folk.adamzk.scr.ScrProcedureConverter;
+import no.ntnu.folk.adamzk.scr.ScrMedicalDevicesImplantsConverter;
 
 @Component
 public class EpsBuilder {
@@ -33,6 +34,7 @@ public class EpsBuilder {
     private final ScrAllergyIntoleranceConverter scrAllergyIntoleranceConverter;
     private final ScrCriticalMedicalConditionConverter scrCriticalMedicalConditionConverter;
     private final ScrProcedureConverter scrProcedureConverter;
+    private final ScrMedicalDevicesImplantsConverter scrMedicalDevicesImplantsConverter;
 
     public EpsBuilder(
             FhirContext fhirContext,
@@ -41,7 +43,8 @@ public class EpsBuilder {
             M1Parser m1Parser,
             ScrAllergyIntoleranceConverter scrAllergyIntoleranceConverter,
             ScrCriticalMedicalConditionConverter scrCriticalMedicalConditionConverter,
-            ScrProcedureConverter scrProcedureConverter) {
+            ScrProcedureConverter scrProcedureConverter,
+            ScrMedicalDevicesImplantsConverter scrMedicalDevicesImplantsConverter) {
         this.fhirContext = fhirContext;
         this.fhirHelper = fhirHelper;
         this.documentBuilderFactory = documentBuilderFactory;
@@ -49,6 +52,7 @@ public class EpsBuilder {
         this.scrAllergyIntoleranceConverter = scrAllergyIntoleranceConverter;
         this.scrCriticalMedicalConditionConverter = scrCriticalMedicalConditionConverter;
         this.scrProcedureConverter = scrProcedureConverter;
+        this.scrMedicalDevicesImplantsConverter = scrMedicalDevicesImplantsConverter;
     }
 
     public void buildEps(Path directory) {
@@ -56,8 +60,11 @@ public class EpsBuilder {
         logger.info("Building EPS for directory: {}", directory);
 
         Bundle bundle = EpsBundle
-                .newInstance(fhirContext, documentBuilderFactory,
-                        m1Parser, scrAllergyIntoleranceConverter, scrCriticalMedicalConditionConverter, scrProcedureConverter)
+                .newInstance(fhirContext, documentBuilderFactory, m1Parser,
+                        scrAllergyIntoleranceConverter,
+                        scrCriticalMedicalConditionConverter,
+                        scrProcedureConverter,
+                        scrMedicalDevicesImplantsConverter)
                 .createBundle()
                 .withComposition(EpsComposition
                         .newInstance()

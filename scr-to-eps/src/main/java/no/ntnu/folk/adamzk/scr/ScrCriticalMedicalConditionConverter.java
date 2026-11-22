@@ -36,13 +36,18 @@ public class ScrCriticalMedicalConditionConverter {
         // verificationStatus can be transferred unchanged
         epsCondition.setVerificationStatus(scrCondition.getVerificationStatus());
 
-        // category is expected to be code 5 from 7651
-        // Code problem-list-item from http://terminology.hl7.org/CodeSystem/condition-category should be added
-        epsCondition.setCategory(scrCondition.getCategory());
-        epsCondition.addCategory()
-            .addCoding()
-            .setSystem("http://terminology.hl7.org/CodeSystem/condition-category")
-            .setCode("problem-list-item");
+        for (CodeableConcept scrCategory : scrCondition.getCategory()) {
+            for (Coding scrCoding : scrCategory.getCoding()) {
+                // category is expected to be code 5 from 7651
+                // Code problem-list-item from http://terminology.hl7.org/CodeSystem/condition-category should be added
+                if (TerminologyService.SCR_SUBCATEGORIES_OF_CRITICAL_INFORMATION_SYSTEM.equals(scrCoding.getSystem())
+                        && "5".equals(scrCoding.getCode())) {
+                    CodeableConcept epsCategory = new CodeableConcept();
+                    epsCategory.addCoding(TerminologyService.translate(scrCoding.getSystem(), scrCoding.getCode()));
+                    epsCondition.addCategory(epsCategory);
+                }
+            }
+        }
 
         // severity can be transferred unchanged
         epsCondition.setSeverity(scrCondition.getSeverity());

@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "8473fea5-71c4-4bd4-91b8-ce5edb11028c",
+  "id": "8bbeb49e-5edf-43b4-a66a-6994f0e6a408",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:8473fea5-71c4-4bd4-91b8-ce5edb11028c"
+    "value": "urn:uuid:8bbeb49e-5edf-43b4-a66a-6994f0e6a408"
   },
   "type": "document",
-  "timestamp": "2026-11-15T21:26:11.484+01:00",
+  "timestamp": "2026-11-22T19:50:47.996+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:b503e59d-5126-4453-a021-fe6f2158e0f5",
+    "fullUrl": "urn:uuid:bfc59b68-4fed-4a4e-ba27-a5c483d570af",
     "resource": {
       "resourceType": "Composition",
-      "id": "b503e59d-5126-4453-a021-fe6f2158e0f5",
+      "id": "bfc59b68-4fed-4a4e-ba27-a5c483d570af",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:b503e59d-5126-4453-a021-fe6f2158e0f5"
+        "value": "urn:uuid:bfc59b68-4fed-4a4e-ba27-a5c483d570af"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:7e91c400-a065-42b4-b966-8524176df170"
+        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
       },
-      "date": "2026-11-15T21:26:11+01:00",
+      "date": "2026-11-22T19:50:48+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -53,10 +53,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Kritisk medisinsk tilstand (5)</p><p><strong>Category:</strong> Problem list item (problem-list-item)</p><p><strong>Condition:</strong> Q87.4 (Q87.4)</p><p><strong>Onset:</strong> 2021-04-15T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2021-04-06T15:56:35+02:00</p><p><strong>Evidence:</strong> Akutt bakteriell rhinosinusitt (ABRS)</p><p><strong>Note:</strong> Operert x 5 på Rikshospitalet</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> Q87.4 (Q87.4)</p><p><strong>Onset:</strong> 2021-04-15T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2021-04-06T15:56:35+02:00</p><p><strong>Evidence:</strong> Akutt bakteriell rhinosinusitt (ABRS)</p><p><strong>Note:</strong> Operert x 5 på Rikshospitalet</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:60b80d68-7b3b-48b1-a46e-55e1d16aaa56"
+          "reference": "urn:uuid:5f578862-9e14-44f1-86b1-48306812af94"
         } ]
       }, {
         "title": "Allergies",
@@ -72,7 +72,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2021-07-17T00:00:00Z</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:8d26da58-f603-4a5a-97a0-e7a66f6c587a"
+          "reference": "urn:uuid:a1cd4b21-43c5-47c8-a236-92969dea1c30"
         } ]
       }, {
         "title": "Medications",
@@ -88,7 +88,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Naramig tab 2,5 mg'</p><p>ATC code: N02CC02</p><p>SNOMED CT code: 322827001 (Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:9b704ead-a026-4503-8132-3df6b9480093"
+          "reference": "urn:uuid:5ef7e8ab-f027-4a71-b6f5-22a4c0652f4e"
         } ]
       }, {
         "title": "Immunizations",
@@ -144,7 +144,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2021-03-09T00:00:00+01:00</p><p><strong>Recorded date:</strong> 2021-03-14T12:43:58+01:00</p><p><strong>Note:</strong> Daglig dose fra apotek</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:655d0080-ff32-45ba-bdf9-f5346418cfd9"
+          "reference": "urn:uuid:e879ca21-b3eb-41a4-8e71-73d52ce05b0f"
         } ]
       }, {
         "title": "Medical Devices",
@@ -157,22 +157,18 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Timing:</strong> Timing</p><p><strong>Recorded on:</strong> 2021-03-14T12:21:53+01:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (9)</p><p><strong>Note:</strong> Ved akutte spørsmål kan Hjerteklinikken ved OUS - Ullevål sykehus kontaktes på telefon 26 99 99 99.</p></div>"
         },
-        "emptyReason": {
-          "coding": [ {
-            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
-            "code": "notstarted",
-            "display": "Not Started"
-          } ]
-        }
+        "entry": [ {
+          "reference": "urn:uuid:7a116d63-020f-4b89-a734-ed6423cdfbee"
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:7e91c400-a065-42b4-b966-8524176df170",
+    "fullUrl": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019",
     "resource": {
       "resourceType": "Patient",
-      "id": "7e91c400-a065-42b4-b966-8524176df170",
+      "id": "8e27a294-eac0-4668-83f1-f542f9bd5019",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -191,10 +187,10 @@
       "birthDate": "1982-11-06"
     }
   }, {
-    "fullUrl": "urn:uuid:8d26da58-f603-4a5a-97a0-e7a66f6c587a",
+    "fullUrl": "urn:uuid:a1cd4b21-43c5-47c8-a236-92969dea1c30",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "8d26da58-f603-4a5a-97a0-e7a66f6c587a",
+      "id": "a1cd4b21-43c5-47c8-a236-92969dea1c30",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -226,7 +222,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:7e91c400-a065-42b4-b966-8524176df170"
+        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
       },
       "onsetDateTime": "2021-07-17T00:00:00Z",
       "recordedDate": "2021-07-17T15:01:02+02:00",
@@ -244,16 +240,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:60b80d68-7b3b-48b1-a46e-55e1d16aaa56",
+    "fullUrl": "urn:uuid:5f578862-9e14-44f1-86b1-48306812af94",
     "resource": {
       "resourceType": "Condition",
-      "id": "60b80d68-7b3b-48b1-a46e-55e1d16aaa56",
+      "id": "5f578862-9e14-44f1-86b1-48306812af94",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Kritisk medisinsk tilstand (5)</p><p><strong>Category:</strong> Problem list item (problem-list-item)</p><p><strong>Condition:</strong> Q87.4 (Q87.4)</p><p><strong>Onset:</strong> 2021-04-15T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2021-04-06T15:56:35+02:00</p><p><strong>Evidence:</strong> Akutt bakteriell rhinosinusitt (ABRS)</p><p><strong>Note:</strong> Operert x 5 på Rikshospitalet</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> Q87.4 (Q87.4)</p><p><strong>Onset:</strong> 2021-04-15T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2021-04-06T15:56:35+02:00</p><p><strong>Evidence:</strong> Akutt bakteriell rhinosinusitt (ABRS)</p><p><strong>Note:</strong> Operert x 5 på Rikshospitalet</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -271,14 +267,9 @@
       },
       "category": [ {
         "coding": [ {
-          "system": "http://nhn.no/kj/fhir/CodeSystem/SubcategoriesOfCriticalInformation",
-          "code": "5",
-          "display": "Kritisk medisinsk tilstand"
-        } ]
-      }, {
-        "coding": [ {
           "system": "http://terminology.hl7.org/CodeSystem/condition-category",
-          "code": "problem-list-item"
+          "code": "problem-list-item",
+          "display": "Problem List Item"
         } ]
       } ],
       "code": {
@@ -288,13 +279,13 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:7e91c400-a065-42b4-b966-8524176df170"
+        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
       },
       "onsetDateTime": "2021-04-15T00:00:00+02:00",
       "recordedDate": "2021-04-06T15:56:35+02:00",
       "evidence": [ {
         "code": [ {
-          "text": "Akutt bakteriell rhinosinusitt (ABRS) "
+          "text": "Akutt bakteriell rhinosinusitt (ABRS)"
         } ]
       } ],
       "note": [ {
@@ -302,10 +293,82 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:655d0080-ff32-45ba-bdf9-f5346418cfd9",
+    "fullUrl": "urn:uuid:7a116d63-020f-4b89-a734-ed6423cdfbee",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "7a116d63-020f-4b89-a734-ed6423cdfbee",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Timing:</strong> Timing</p><p><strong>Recorded on:</strong> 2021-03-14T12:21:53+01:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (9)</p><p><strong>Note:</strong> Ved akutte spørsmål kan Hjerteklinikken ved OUS - Ullevål sykehus kontaktes på telefon 26 99 99 99.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "565501872"
+          },
+          "display": "GRØNN VITS"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "500000003"
+          },
+          "display": "Nykter legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      }, {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "9",
+            "display": "Pacemaker"
+          } ]
+        },
+        "note": [ {
+          "text": "Medtronic Pacemaker modell Adapta - ADDRS2"
+        } ]
+      } ],
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
+      },
+      "timingTiming": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueString": "unknown"
+        } ]
+      },
+      "recordedOn": "2021-03-14T12:21:53+01:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      },
+      "note": [ {
+        "text": "Ved akutte spørsmål kan Hjerteklinikken ved OUS - Ullevål sykehus kontaktes på telefon 26 99 99 99."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:e879ca21-b3eb-41a4-8e71-73d52ce05b0f",
     "resource": {
       "resourceType": "Procedure",
-      "id": "655d0080-ff32-45ba-bdf9-f5346418cfd9",
+      "id": "e879ca21-b3eb-41a4-8e71-73d52ce05b0f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -333,7 +396,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:7e91c400-a065-42b4-b966-8524176df170"
+        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
       },
       "performedDateTime": "2021-03-09T00:00:00+01:00",
       "note": [ {
@@ -341,10 +404,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:9b704ead-a026-4503-8132-3df6b9480093",
+    "fullUrl": "urn:uuid:5ef7e8ab-f027-4a71-b6f5-22a4c0652f4e",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "9b704ead-a026-4503-8132-3df6b9480093",
+      "id": "5ef7e8ab-f027-4a71-b6f5-22a4c0652f4e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -354,12 +417,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:1a219f5a-1d55-4438-ab76-8bf3a6c85a78"
+        "reference": "urn:uuid:1a9f6f07-54eb-4ce6-aacc-3d97bf6bc93a"
       },
       "subject": {
-        "reference": "urn:uuid:7e91c400-a065-42b4-b966-8524176df170"
+        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
       },
-      "effectiveDateTime": "2026-11-15T21:26:11+01:00",
+      "effectiveDateTime": "2026-11-22T19:50:48+01:00",
       "dosage": [ {
         "text": "1 tablett morgen og 1 tablett kveld daglig"
       }, {
@@ -411,10 +474,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:1a219f5a-1d55-4438-ab76-8bf3a6c85a78",
+    "fullUrl": "urn:uuid:1a9f6f07-54eb-4ce6-aacc-3d97bf6bc93a",
     "resource": {
       "resourceType": "Medication",
-      "id": "1a219f5a-1d55-4438-ab76-8bf3a6c85a78",
+      "id": "1a9f6f07-54eb-4ce6-aacc-3d97bf6bc93a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },

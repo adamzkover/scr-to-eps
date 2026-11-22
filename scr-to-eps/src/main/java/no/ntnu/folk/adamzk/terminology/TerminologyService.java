@@ -12,6 +12,8 @@ public class TerminologyService {
 
     public static final String HL7_EVENT_TIMING_SYSTEM = "http://hl7.org/fhir/event-timing";
 
+    public static final String HL7_CONDITION_CATEGORY = "http://terminology.hl7.org/CodeSystem/condition-category";
+
     public static final String ICD_10_SYSTEM = "http://hl7.org/fhir/sid/icd-10";
 
     public static final String LOINC_SYSTEM = "http://loinc.org";
@@ -54,11 +56,19 @@ public class TerminologyService {
                 .setDisplay("Anaphylaxis")
         );
 
+        // SCR Procedure category
+        terminologyMap.put("http://nhn.no/kj/fhir/CodeSystem/SubcategoriesOfCriticalInformation|5",
+                new Coding().setSystem(HL7_CONDITION_CATEGORY)
+                .setCode("problem-list-item")
+                .setDisplay("Problem List Item")
+        );
+
         // SCR Procedure Codes
         terminologyMap.put("http://nhn.no/kj/fhir/CodeSystem/OngoingTreatment|6",
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
                 .setCode("266707007")
-                .setDisplay("Drug addiction therapy"));
+                .setDisplay("Drug addiction therapy")
+        );
 
         // Medication
         terminologyMap.put("https://farmalogg.no/varenummer|090031",

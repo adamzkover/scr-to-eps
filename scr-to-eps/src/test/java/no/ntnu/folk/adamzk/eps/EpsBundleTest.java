@@ -15,7 +15,6 @@ import org.hl7.fhir.r4.model.Composition;
 import org.hl7.fhir.r4.model.Condition;
 import org.hl7.fhir.r4.model.Narrative.NarrativeStatus;
 import org.hl7.fhir.r4.model.Patient;
-import org.hl7.fhir.r4.model.Narrative.NarrativeStatus;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -23,8 +22,9 @@ import ca.uhn.fhir.context.FhirContext;
 import no.ntnu.folk.adamzk.scr.M1Parser;
 import no.ntnu.folk.adamzk.scr.ScrAllergyIntoleranceConverter;
 import no.ntnu.folk.adamzk.scr.ScrCriticalMedicalConditionConverter;
-import no.ntnu.folk.adamzk.scr.ScrProfiles;
+import no.ntnu.folk.adamzk.scr.ScrMedicalDevicesImplantsConverter;
 import no.ntnu.folk.adamzk.scr.ScrProcedureConverter;
+import no.ntnu.folk.adamzk.scr.ScrProfiles;
 
 class EpsBundleTest {
 
@@ -56,7 +56,8 @@ class EpsBundleTest {
                 new M1Parser(),
                 new ScrAllergyIntoleranceConverter(),
                 new ScrCriticalMedicalConditionConverter(),
-                new ScrProcedureConverter())
+                new ScrProcedureConverter(),
+                new ScrMedicalDevicesImplantsConverter())
                 .createBundle()
                 .withComposition(EpsComposition.newInstance().createComposition().addEmptySections().toResource())
                 .withPatient(temporaryDirectory)

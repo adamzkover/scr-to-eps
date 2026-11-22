@@ -23,6 +23,11 @@ public class EpsProfiles {
     public static final String CONDITION_PROFILE = "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core";
 
     /**
+     * The EPS Device Use Statement profile
+     */
+    public static final String DEVICE_USE_STATEMENT_PROFILE = "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps";
+
+    /**
      * The EPS Diagnostic Report profile
      */
     public static final String DIAGNOSTIC_REPORT_PROFILE = "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps";
@@ -55,6 +60,11 @@ public class EpsProfiles {
      * The IHE Medication Product Name Extension
      */
     public static final String EXT_MEDICATION_PRODUCT_NAME = "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname";
+
+    /**
+     * The FHIR Data Absent Reason extension
+     */
+    public static final String EXT_MISSING_DATA = "http://hl7.org/fhir/StructureDefinition/data-absent-reason";
 
     /**
      * The EPS Procedure Recorded Date extension
