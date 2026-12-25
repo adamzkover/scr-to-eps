@@ -1,6 +1,6 @@
 <Resept xmlns="http://www.kith.no/xmlstds/eresept/m1/2013-10-08">
-    <Forskrivningsdato>2026-10-15</Forskrivningsdato>
-    <Utloper>2027-10-14</Utloper>
+    <Forskrivningsdato>2021-07-01</Forskrivningsdato>
+    <Utloper>2027-10-01</Utloper>
     <ReseptDokLegemiddel>
         <Varegruppekode DN="Legemiddel" V="L"/>
         <Antall>1</Antall>
@@ -12,7 +12,7 @@
             <DosVeiledEnkel>1 tablett morgen og 1 tablett kveld daglig</DosVeiledEnkel>
             <Bruk DN="Fast" V="1"/>
             <Dosering>
-                <Starttidspunkt V="2026-10-15"/>
+                <Starttidspunkt V="2021-07-01"/>
                 <DoseFastTidspunkt>
                     <Mengde V="1" U="tablett"/>
                     <Intervall V="1" U="Døgn"/>
@@ -40,5 +40,5 @@
             </Legemiddelpakning>
         </Forskrivning>
     </ReseptDokLegemiddel>
-    <OppdatertFest>2026-10-08T14:02:49</OppdatertFest>
+    <OppdatertFest>2021-07-01T01:02:03</OppdatertFest>
 </Resept>

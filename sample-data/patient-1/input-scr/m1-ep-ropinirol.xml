@@ -1,0 +1,33 @@
+<Resept xmlns="http://www.kith.no/xmlstds/eresept/m1/2013-10-08">
+  <Forskrivningsdato>2021-07-01</Forskrivningsdato>
+  <Utloper>2021-10-01</Utloper>
+  <ReseptDokLegemiddel>
+    <Varegruppekode DN="Legemiddel" V="L"/>
+    <RefHjemmel DN="§5-14 §2" V="200" S="2.16.578.1.12.4.1.1.7427" OT="Viser til legemidler med forhåndsgodkjent refusjon, oppført i refusjonslisten"/>
+    <RefKode DN="Parkinsons sykdom" V="G20" S="2.16.578.1.12.4.1.1.7435"/>
+    <Reiterasjon>3</Reiterasjon>
+    <Mengde U="stk" V="84"/>
+    <Forskrivning xmlns="http://www.kith.no/xmlstds/eresept/forskrivning/2013-10-08">
+      <Bruksomrade>MOT PARKINSONS SYKDOM</Bruksomrade>
+      <DosVeiledEnkel>1 tablett morgen daglig</DosVeiledEnkel>
+      <Bruk DN="Fast" V="1"/>
+      <Dosering>
+        <Starttidspunkt V="2021-07-01"/>
+        <DoseFastTidspunkt>
+          <Mengde V="1" U="tablett"/>
+          <Intervall V="1" U="Døgn"/>
+          <Tidsomrade DN="Morgen" V="1"/>
+          <GisEksakt>false</GisEksakt>
+        </DoseFastTidspunkt>
+      </Dosering>
+      <LegemiddelVirkestoff>
+        <Atc V="N04BC04" S="2.16.578.1.12.4.1.1.7180" DN="Ropinirol"/>
+        <NavnFormStyrke>Ropinirol depottab 4 mg</NavnFormStyrke>
+        <Reseptgruppe V="C" DN="Reseptgruppe C"/>
+        <LegemiddelformKort V="25" S="2.16.578.1.12.4.1.1.7448" DN="Depottablett"/>
+        <Id>ID_1383FD01-56D1-49E1-A0F0-F95F8255E7FA</Id>
+      </LegemiddelVirkestoff>
+    </Forskrivning>
+  </ReseptDokLegemiddel>
+  <OppdatertFest>2021-07-01T01:02:03</OppdatertFest>
+</Resept>

@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "8bbeb49e-5edf-43b4-a66a-6994f0e6a408",
+  "id": "52af98b7-8a9f-463a-b42e-907c980d9f9a",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:8bbeb49e-5edf-43b4-a66a-6994f0e6a408"
+    "value": "urn:uuid:52af98b7-8a9f-463a-b42e-907c980d9f9a"
   },
   "type": "document",
-  "timestamp": "2026-11-22T19:50:47.996+01:00",
+  "timestamp": "2026-12-25T19:02:44.948+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:bfc59b68-4fed-4a4e-ba27-a5c483d570af",
+    "fullUrl": "urn:uuid:cfffab75-7b81-4326-b35e-b43496e8de18",
     "resource": {
       "resourceType": "Composition",
-      "id": "bfc59b68-4fed-4a4e-ba27-a5c483d570af",
+      "id": "cfffab75-7b81-4326-b35e-b43496e8de18",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:bfc59b68-4fed-4a4e-ba27-a5c483d570af"
+        "value": "urn:uuid:cfffab75-7b81-4326-b35e-b43496e8de18"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
+        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
       },
-      "date": "2026-11-22T19:50:48+01:00",
+      "date": "2026-12-25T19:02:44+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -53,10 +53,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> Q87.4 (Q87.4)</p><p><strong>Onset:</strong> 2021-04-15T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2021-04-06T15:56:35+02:00</p><p><strong>Evidence:</strong> Akutt bakteriell rhinosinusitt (ABRS)</p><p><strong>Note:</strong> Operert x 5 på Rikshospitalet</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2020-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Evidence:</strong> Fare for livstruende komplikasjon hvis legemiddel-behandling endres (7)</p><p><strong>Note:</strong> Koronararteriesykdom behandlet med koronar bypasskirurgi (CABG) med fem grafts ved Rikshospitalet.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:5f578862-9e14-44f1-86b1-48306812af94"
+          "reference": "urn:uuid:3c03bb8b-d249-4cb2-91b9-d9dca1203ee6"
         } ]
       }, {
         "title": "Allergies",
@@ -69,10 +69,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2021-07-17T00:00:00Z</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:a1cd4b21-43c5-47c8-a236-92969dea1c30"
+          "reference": "urn:uuid:984cac6c-ac97-4fc7-ac49-165a65f3258f"
         } ]
       }, {
         "title": "Medications",
@@ -85,10 +85,12 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Naramig tab 2,5 mg'</p><p>ATC code: N02CC02</p><p>SNOMED CT code: 322827001 (Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet)</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Naramig tab 2,5 mg'</p><p>ATC code: N02CC02</p><p>SNOMED CT code: 322827001 (Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet)</p><div><p>Medication 'Ropinirol depottab 4 mg'</p><p>ATC code: N04BC04</p><p>SNOMED CT code: 437870000 (Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:5ef7e8ab-f027-4a71-b6f5-22a4c0652f4e"
+          "reference": "urn:uuid:43f7a3bc-ba81-481f-a33b-04f45a8334ec"
+        }, {
+          "reference": "urn:uuid:11409147-1da9-4772-9812-b843a15342c8"
         } ]
       }, {
         "title": "Immunizations",
@@ -106,8 +108,8 @@
         "emptyReason": {
           "coding": [ {
             "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
-            "code": "notstarted",
-            "display": "Not Started"
+            "code": "unavailable",
+            "display": "Unavailable"
           } ]
         }
       }, {
@@ -141,10 +143,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2021-03-09T00:00:00+01:00</p><p><strong>Recorded date:</strong> 2021-03-14T12:43:58+01:00</p><p><strong>Note:</strong> Daglig dose fra apotek</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Performed:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Note:</strong> Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:e879ca21-b3eb-41a4-8e71-73d52ce05b0f"
+          "reference": "urn:uuid:02a7d4cf-b9fd-4145-b874-7b06da63b54d"
         } ]
       }, {
         "title": "Medical Devices",
@@ -157,18 +159,18 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Timing:</strong> Timing</p><p><strong>Recorded on:</strong> 2021-03-14T12:21:53+01:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (9)</p><p><strong>Note:</strong> Ved akutte spørsmål kan Hjerteklinikken ved OUS - Ullevål sykehus kontaktes på telefon 26 99 99 99.</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (9)</p><p><strong>Note:</strong> Pacemakeren kontrolleres regelmessig på pacemakerklinikken. Ved siste kontroll var enheten funksjonsdyktig, med stabile elektrodeparametre og tilstrekkelig batteritid.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:7a116d63-020f-4b89-a734-ed6423cdfbee"
+          "reference": "urn:uuid:73b1d750-04bc-4c43-885c-de333d1ecdd3"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019",
+    "fullUrl": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7",
     "resource": {
       "resourceType": "Patient",
-      "id": "8e27a294-eac0-4668-83f1-f542f9bd5019",
+      "id": "dfd54bec-4c99-4841-b84a-d0e75e3d30d7",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -187,227 +189,10 @@
       "birthDate": "1982-11-06"
     }
   }, {
-    "fullUrl": "urn:uuid:a1cd4b21-43c5-47c8-a236-92969dea1c30",
-    "resource": {
-      "resourceType": "AllergyIntolerance",
-      "id": "a1cd4b21-43c5-47c8-a236-92969dea1c30",
-      "meta": {
-        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
-      },
-      "text": {
-        "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2021-07-17T00:00:00Z</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
-      },
-      "clinicalStatus": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
-          "code": "active",
-          "display": "Active"
-        } ]
-      },
-      "verificationStatus": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
-          "code": "confirmed",
-          "display": "Confirmed"
-        } ]
-      },
-      "category": [ "medication" ],
-      "criticality": "high",
-      "code": {
-        "coding": [ {
-          "system": "http://www.whocc.no/atc",
-          "code": "J01AA10",
-          "display": "Penimepicycline"
-        } ]
-      },
-      "patient": {
-        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
-      },
-      "onsetDateTime": "2021-07-17T00:00:00Z",
-      "recordedDate": "2021-07-17T15:01:02+02:00",
-      "note": [ {
-        "text": "Akutt hevelse i tunge og svelg, tiltagende pusteproblemer, kvalme og abdominale smerter."
-      } ],
-      "reaction": [ {
-        "manifestation": [ {
-          "coding": [ {
-            "system": "http://snomed.info/sct",
-            "code": "39579001",
-            "display": "Anaphylaxis"
-          } ]
-        } ]
-      } ]
-    }
-  }, {
-    "fullUrl": "urn:uuid:5f578862-9e14-44f1-86b1-48306812af94",
-    "resource": {
-      "resourceType": "Condition",
-      "id": "5f578862-9e14-44f1-86b1-48306812af94",
-      "meta": {
-        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
-      },
-      "text": {
-        "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> Q87.4 (Q87.4)</p><p><strong>Onset:</strong> 2021-04-15T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2021-04-06T15:56:35+02:00</p><p><strong>Evidence:</strong> Akutt bakteriell rhinosinusitt (ABRS)</p><p><strong>Note:</strong> Operert x 5 på Rikshospitalet</p></div>"
-      },
-      "clinicalStatus": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
-          "code": "active",
-          "display": "Active"
-        } ]
-      },
-      "verificationStatus": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
-          "code": "confirmed",
-          "display": "Confirmed"
-        } ]
-      },
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
-          "code": "problem-list-item",
-          "display": "Problem List Item"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://hl7.org/fhir/sid/icd-10",
-          "code": "Q87.4"
-        } ]
-      },
-      "subject": {
-        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
-      },
-      "onsetDateTime": "2021-04-15T00:00:00+02:00",
-      "recordedDate": "2021-04-06T15:56:35+02:00",
-      "evidence": [ {
-        "code": [ {
-          "text": "Akutt bakteriell rhinosinusitt (ABRS)"
-        } ]
-      } ],
-      "note": [ {
-        "text": "Operert x 5 på Rikshospitalet"
-      } ]
-    }
-  }, {
-    "fullUrl": "urn:uuid:7a116d63-020f-4b89-a734-ed6423cdfbee",
-    "resource": {
-      "resourceType": "DeviceUseStatement",
-      "id": "7a116d63-020f-4b89-a734-ed6423cdfbee",
-      "meta": {
-        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
-      },
-      "text": {
-        "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Timing:</strong> Timing</p><p><strong>Recorded on:</strong> 2021-03-14T12:21:53+01:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (9)</p><p><strong>Note:</strong> Ved akutte spørsmål kan Hjerteklinikken ved OUS - Ullevål sykehus kontaktes på telefon 26 99 99 99.</p></div>"
-      },
-      "contained": [ {
-        "resourceType": "PractitionerRole",
-        "id": "recorderRef",
-        "practitioner": {
-          "identifier": {
-            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
-            "value": "565501872"
-          },
-          "display": "GRØNN VITS"
-        },
-        "organization": {
-          "identifier": {
-            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
-            "value": "500000003"
-          },
-          "display": "Nykter legekontor"
-        },
-        "code": [ {
-          "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
-          } ]
-        } ]
-      }, {
-        "resourceType": "Device",
-        "id": "deviceRef",
-        "status": "active",
-        "type": {
-          "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
-            "code": "9",
-            "display": "Pacemaker"
-          } ]
-        },
-        "note": [ {
-          "text": "Medtronic Pacemaker modell Adapta - ADDRS2"
-        } ]
-      } ],
-      "status": "active",
-      "subject": {
-        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
-      },
-      "timingTiming": {
-        "extension": [ {
-          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-          "valueString": "unknown"
-        } ]
-      },
-      "recordedOn": "2021-03-14T12:21:53+01:00",
-      "source": {
-        "reference": "#recorderRef"
-      },
-      "device": {
-        "reference": "#deviceRef"
-      },
-      "note": [ {
-        "text": "Ved akutte spørsmål kan Hjerteklinikken ved OUS - Ullevål sykehus kontaktes på telefon 26 99 99 99."
-      } ]
-    }
-  }, {
-    "fullUrl": "urn:uuid:e879ca21-b3eb-41a4-8e71-73d52ce05b0f",
-    "resource": {
-      "resourceType": "Procedure",
-      "id": "e879ca21-b3eb-41a4-8e71-73d52ce05b0f",
-      "meta": {
-        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
-      },
-      "text": {
-        "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2021-03-09T00:00:00+01:00</p><p><strong>Recorded date:</strong> 2021-03-14T12:43:58+01:00</p><p><strong>Note:</strong> Daglig dose fra apotek</p></div>"
-      },
-      "extension": [ {
-        "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded",
-        "valueDateTime": "2021-03-14T12:43:58+01:00"
-      } ],
-      "status": "in-progress",
-      "category": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "71388002",
-          "display": "Procedure"
-        } ]
-      },
-      "code": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "266707007",
-          "display": "Drug addiction therapy"
-        } ]
-      },
-      "subject": {
-        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
-      },
-      "performedDateTime": "2021-03-09T00:00:00+01:00",
-      "note": [ {
-        "text": "Daglig dose fra apotek"
-      } ]
-    }
-  }, {
-    "fullUrl": "urn:uuid:5ef7e8ab-f027-4a71-b6f5-22a4c0652f4e",
+    "fullUrl": "urn:uuid:43f7a3bc-ba81-481f-a33b-04f45a8334ec",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "5ef7e8ab-f027-4a71-b6f5-22a4c0652f4e",
+      "id": "43f7a3bc-ba81-481f-a33b-04f45a8334ec",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -417,19 +202,19 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:1a9f6f07-54eb-4ce6-aacc-3d97bf6bc93a"
+        "reference": "urn:uuid:ca6c1dcb-7aaa-4d3b-b4dc-6520f77ce788"
       },
       "subject": {
-        "reference": "urn:uuid:8e27a294-eac0-4668-83f1-f542f9bd5019"
+        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
       },
-      "effectiveDateTime": "2026-11-22T19:50:48+01:00",
+      "effectiveDateTime": "2026-12-25T19:02:45+01:00",
       "dosage": [ {
         "text": "1 tablett morgen og 1 tablett kveld daglig"
       }, {
         "timing": {
           "repeat": {
             "boundsPeriod": {
-              "start": "2026-10-15"
+              "start": "2021-07-01"
             },
             "when": [ "MORN" ]
           }
@@ -452,7 +237,7 @@
         "timing": {
           "repeat": {
             "boundsPeriod": {
-              "start": "2026-10-15"
+              "start": "2021-07-01"
             },
             "when": [ "EVE" ]
           }
@@ -474,10 +259,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:1a9f6f07-54eb-4ce6-aacc-3d97bf6bc93a",
+    "fullUrl": "urn:uuid:ca6c1dcb-7aaa-4d3b-b4dc-6520f77ce788",
     "resource": {
       "resourceType": "Medication",
-      "id": "1a9f6f07-54eb-4ce6-aacc-3d97bf6bc93a",
+      "id": "ca6c1dcb-7aaa-4d3b-b4dc-6520f77ce788",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -515,6 +300,299 @@
           "display": "Oral tablet"
         } ]
       }
+    }
+  }, {
+    "fullUrl": "urn:uuid:11409147-1da9-4772-9812-b843a15342c8",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "11409147-1da9-4772-9812-b843a15342c8",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Ropinirol depottab 4 mg'</p><p>ATC code: N04BC04</p><p>SNOMED CT code: 437870000 (Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet)</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:70b19da0-fe8c-4c07-80b5-15f0dc540f9a"
+      },
+      "subject": {
+        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+      },
+      "effectiveDateTime": "2026-12-25T19:02:45+01:00",
+      "dosage": [ {
+        "text": "1 tablett morgen daglig"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2021-07-01"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:70b19da0-fe8c-4c07-80b5-15f0dc540f9a",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "70b19da0-fe8c-4c07-80b5-15f0dc540f9a",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Ropinirol depottab 4 mg'</p><p>ATC code: N04BC04</p><p>SNOMED CT code: 437870000 (Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet)</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "N04BC04"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Ropinirol depottab 4 mg"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "437870000",
+          "display": "Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet"
+        } ]
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:984cac6c-ac97-4fc7-ac49-165a65f3258f",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "984cac6c-ac97-4fc7-ac49-165a65f3258f",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01AA10",
+          "display": "Penimepicycline"
+        } ]
+      },
+      "patient": {
+        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+      },
+      "onsetDateTime": "2021-07-01T11:22:33+02:00",
+      "recordedDate": "2021-07-01T11:22:33+02:00",
+      "note": [ {
+        "text": "Akutt hevelse i tunge og svelg, tiltagende pusteproblemer, kvalme og abdominale smerter."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "39579001",
+            "display": "Anaphylaxis"
+          } ]
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:3c03bb8b-d249-4cb2-91b9-d9dca1203ee6",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "3c03bb8b-d249-4cb2-91b9-d9dca1203ee6",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2020-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Evidence:</strong> Fare for livstruende komplikasjon hvis legemiddel-behandling endres (7)</p><p><strong>Note:</strong> Koronararteriesykdom behandlet med koronar bypasskirurgi (CABG) med fem grafts ved Rikshospitalet.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "I25"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+      },
+      "onsetDateTime": "2020-07-01T11:22:33+02:00",
+      "recordedDate": "2021-07-01T11:22:33+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "7",
+            "display": "Fare for livstruende komplikasjon hvis legemiddel-behandling endres"
+          } ]
+        } ]
+      } ],
+      "note": [ {
+        "text": "Koronararteriesykdom behandlet med koronar bypasskirurgi (CABG) med fem grafts ved Rikshospitalet."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:73b1d750-04bc-4c43-885c-de333d1ecdd3",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "73b1d750-04bc-4c43-885c-de333d1ecdd3",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (9)</p><p><strong>Note:</strong> Pacemakeren kontrolleres regelmessig på pacemakerklinikken. Ved siste kontroll var enheten funksjonsdyktig, med stabile elektrodeparametre og tilstrekkelig batteritid.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "686870859"
+          },
+          "display": "Ask Ebeger"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "381009599"
+          },
+          "display": "Ebeger legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      }, {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "9",
+            "display": "Pacemaker"
+          } ]
+        },
+        "note": [ {
+          "text": "Medtronic Pacemaker modell Micra - MC2AVR1"
+        } ]
+      } ],
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2021-07-01T11:22:33+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      },
+      "note": [ {
+        "text": "Pacemakeren kontrolleres regelmessig på pacemakerklinikken. Ved siste kontroll var enheten funksjonsdyktig, med stabile elektrodeparametre og tilstrekkelig batteritid."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:02a7d4cf-b9fd-4145-b874-7b06da63b54d",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "02a7d4cf-b9fd-4145-b874-7b06da63b54d",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Performed:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Note:</strong> Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm.</p></div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded",
+        "valueDateTime": "2021-07-01T11:22:33+02:00"
+      } ],
+      "status": "in-progress",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "71388002",
+          "display": "Procedure"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+      },
+      "performedDateTime": "2021-07-01T11:22:33+02:00",
+      "note": [ {
+        "text": "Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm."
+      } ]
     }
   } ]
 }

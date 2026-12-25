@@ -1,0 +1,73 @@
+{
+    "resourceType": "Observation",
+    "id": "1fc5cd02-8f40-4128-a17d-9a130a54a6ff",
+    "meta": {
+        "profile": [
+            "http://nhn.no/fhir/nilar/StructureDefinition/nilar-observation"
+        ]
+    },
+    "contained": [
+        {
+            "resourceType": "PractitionerRole",
+            "id": "performerRef",
+            "practitioner": {
+                "identifier": {
+                    "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+                    "value": "686870859"
+                },
+                "display": "Ask Ebeger"
+            },
+            "organization": {
+                "identifier": {
+                    "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+                    "value": "381009599"
+                },
+                "display": "Ebeger legekontor"
+            },
+            "code": [
+                {
+                    "coding": [
+                        {
+                            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+                            "code": "LE",
+                            "display": "Lege"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "extension": [
+        {
+            "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report-ref",
+            "valueReference": {
+                "reference": "DiagnosticReport/434563a9-16c6-4501-b56a-7de5adbceaef"
+            }
+        }
+    ],
+    "status": "registered",
+    "code": {
+        "coding": [
+            {
+                "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+                "code": "NPU28812",
+                "display": "Nyre-estimert GFR (ikke-justert)"
+            }
+        ]
+    },
+    "subject": {
+        "reference": "Patient/patient-1"
+    },
+    "effectiveDateTime": "2021-07-01T11:22:33+02:00",
+    "performer": [
+        {
+            "reference": "#performerRef"
+        }
+    ],
+    "valueQuantity": {
+        "value": 50,
+        "unit": "mL/min",
+        "system": "http://unitsofmeasure.org",
+        "code": "mL/min"
+    }
+}

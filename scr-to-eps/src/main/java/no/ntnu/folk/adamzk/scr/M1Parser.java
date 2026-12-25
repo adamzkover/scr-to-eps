@@ -42,9 +42,12 @@ public final class M1Parser {
         medication.setId(UUID.randomUUID().toString());
         medication.getMeta().addProfile(EpsProfiles.MEDICATION_PROFILE);
 
-        Match legemiddelpakning = findLegemiddelpakning(m1Document);
-        if (!legemiddelpakning.isEmpty()) {
-            parseMedicationPackage(legemiddelpakning, medication);
+        Match legemiddel = findLegemiddelpakning(m1Document);
+        if (legemiddel.isEmpty()) {
+            legemiddel = findLegemiddelVirkestoff(m1Document);
+        }
+        if (!legemiddel.isEmpty()) {
+            parseMedicationDefinition(legemiddel, medication);
         }
         generateNarrative(medication);
 
@@ -67,8 +70,12 @@ public final class M1Parser {
         return document.xpath("//*[local-name()='Forskrivning']/*[local-name()='Legemiddelpakning']").first();
     }
 
-    private void parseMedicationPackage(Match packageElement, Medication medication) {
-        Match atc = findChildElement(packageElement, "Atc");
+    private Match findLegemiddelVirkestoff(Match document) {
+        return document.xpath("//*[local-name()='Forskrivning']/*[local-name()='LegemiddelVirkestoff']").first();
+    }
+
+    private void parseMedicationDefinition(Match medicationElement, Medication medication) {
+        Match atc = findChildElement(medicationElement, "Atc");
         if (!atc.isEmpty()) {
             CodeableConcept classification = new CodeableConcept();
             classification.addCoding()
@@ -79,21 +86,21 @@ public final class M1Parser {
                     .setValue(classification);
         }
 
-        Match nameFormStrength = findChildElement(packageElement, "NavnFormStyrke");
+        Match nameFormStrength = findChildElement(medicationElement, "NavnFormStyrke");
         if (!nameFormStrength.isEmpty()) {
             medication.addExtension()
                     .setUrl(EpsProfiles.EXT_MEDICATION_PRODUCT_NAME)
                     .setValue(new StringType(nameFormStrength.text().trim()));
         }
 
-        Match dosageForm = findChildElement(packageElement, "LegemiddelformKort");
+        Match dosageForm = findChildElement(medicationElement, "LegemiddelformKort");
         if (!dosageForm.isEmpty()) {
             CodeableConcept form = new CodeableConcept();
             form.addCoding(TerminologyService.translate(dosageForm.attr("S"), dosageForm.attr("V")));
             medication.setForm(form);
         }
 
-        Match productNumber = findChildElement(packageElement, "Varenr");
+        Match productNumber = findChildElement(medicationElement, "Varenr");
         if (!productNumber.isEmpty()) {
             String value = productNumber.text().trim();
             if (!value.isEmpty()) {
@@ -101,6 +108,19 @@ public final class M1Parser {
                         .setSystem("https://farmalogg.no/varenummer")
                         .setValue(value);
                 medication.getCode().addCoding(TerminologyService.translate("https://farmalogg.no/varenummer", value));
+            }
+        }
+
+        Match medicationId = findChildElement(medicationElement, "Id");
+        if (!medicationId.isEmpty()) {
+            String value = medicationId.text().trim();
+            if (!value.isEmpty()) {
+                Coding coding = TerminologyService.translate(
+                        TerminologyService.LEGEMIDDEL_VIRKESTOFF_ID_SYSTEM,
+                        value);
+                if (coding != null) {
+                    medication.getCode().addCoding(coding);
+                }
             }
         }
     }

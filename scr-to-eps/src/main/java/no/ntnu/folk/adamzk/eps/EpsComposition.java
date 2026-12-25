@@ -12,11 +12,9 @@ import org.hl7.fhir.r4.model.Composition;
 import org.hl7.fhir.r4.model.Narrative;
 import org.hl7.fhir.r4.model.Narrative.NarrativeStatus;
 
-public final class EpsComposition {
+import no.ntnu.folk.adamzk.terminology.TerminologyService;
 
-    private static final String LOINC_SYSTEM = "http://loinc.org";
-    private static final String EMPTY_REASON_SYSTEM =
-            "http://terminology.hl7.org/CodeSystem/list-empty-reason";
+public final class EpsComposition {
 
     private Composition composition;
 
@@ -43,7 +41,7 @@ public final class EpsComposition {
                 .setValue("urn:uuid:" + compositionId);
 
         composition.getType().addCoding()
-                .setSystem(LOINC_SYSTEM)
+                .setSystem(TerminologyService.LOINC_SYSTEM)
                 .setCode("60591-5")
                 .setDisplay("Patient summary Document");
 
@@ -78,12 +76,12 @@ public final class EpsComposition {
         return new Composition.SectionComponent()
                 .setTitle(section.getTitle())
                 .setCode(new CodeableConcept().addCoding(new Coding()
-                        .setSystem(LOINC_SYSTEM)
+                        .setSystem(TerminologyService.LOINC_SYSTEM)
                         .setCode(section.getCode())
                         .setDisplay(section.getCodeTerm())))
                 .setText(narrative)
                 .setEmptyReason(new CodeableConcept().addCoding(new Coding()
-                        .setSystem(EMPTY_REASON_SYSTEM)
+                        .setSystem(EpsProfiles.LIST_EMPTY_REASON)
                         .setCode("notstarted")
                         .setDisplay("Not Started")));
 

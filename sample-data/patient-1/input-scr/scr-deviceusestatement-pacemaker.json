@@ -1,9 +1,7 @@
 {
     "resourceType": "DeviceUseStatement",
-    "id": "178a5718-77c5-44d5-b69b-f253015adf68",
+    "id": "0adf9f64-ade2-4c68-80b9-52cdedc485a5",
     "meta": {
-        "versionId": "1",
-        "lastUpdated": "2021-03-14T12:21:53.852+01:00",
         "profile": [
             "http://nhn.no/kj/fhir/StructureDefinition/KjDeviceUseStatement"
         ]
@@ -15,16 +13,16 @@
             "practitioner": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.4",
-                    "value": "565501872"
+                    "value": "686870859"
                 },
-                "display": "GRØNN VITS"
+                "display": "Ask Ebeger"
             },
             "organization": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.101",
-                    "value": "500000003"
+                    "value": "381009599"
                 },
-                "display": "Nykter legekontor"
+                "display": "Ebeger legekontor"
             },
             "code": [
                 {
@@ -53,7 +51,7 @@
             },
             "note": [
                 {
-                    "text": "Medtronic Pacemaker modell Adapta - ADDRS2"
+                    "text": "Medtronic Pacemaker modell Micra - MC2AVR1"
                 }
             ]
         }
@@ -61,11 +59,11 @@
     "extension": [
         {
             "url": "http://nhn.no/kj/fhir/StructureDefinition/KjValidUntil",
-            "valueDateTime": "2021-03-24T00:00:00+01:00"
+            "valueDateTime": "2031-07-01T11:22:22+02:00"
         },
         {
             "url": "http://nhn.no/kj/fhir/StructureDefinition/KjImplanted",
-            "valueDateTime": "2017-02-02T00:00:00+01:00"
+            "valueDateTime": "2011-07-01T11:22:33+02:00"
         },
         {
             "url": "http://nhn.no/kj/fhir/StructureDefinition/KjSourceOfInformation",
@@ -78,9 +76,9 @@
     ],
     "status": "active",
     "subject": {
-        "reference": "Patient/07705691643"
+        "reference": "Patient/patient-1"
     },
-    "recordedOn": "2021-03-14T12:21:53+01:00",
+    "recordedOn": "2021-07-01T11:22:33+02:00",
     "source": {
         "reference": "#recorderRef"
     },
@@ -89,7 +87,7 @@
     },
     "note": [
         {
-            "text": "Ved akutte spørsmål kan Hjerteklinikken ved OUS - Ullevål sykehus kontaktes på telefon 26 99 99 99."
+            "text": "Pacemakeren kontrolleres regelmessig på pacemakerklinikken. Ved siste kontroll var enheten funksjonsdyktig, med stabile elektrodeparametre og tilstrekkelig batteritid."
         }
     ]
 }

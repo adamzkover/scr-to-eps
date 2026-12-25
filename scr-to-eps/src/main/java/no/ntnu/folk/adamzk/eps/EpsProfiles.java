@@ -3,6 +3,11 @@ package no.ntnu.folk.adamzk.eps;
 public class EpsProfiles {
 
     /**
+     * The FHIR List Empty Reason code system
+     */
+    public static final String LIST_EMPTY_REASON = "http://terminology.hl7.org/CodeSystem/list-empty-reason";
+
+    /**
      * The EPS Allergy Intolerance profile
      */
     public static final String EPS_ALLERGY_INTOLERANCE_PROFILE = "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core";

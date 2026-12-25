@@ -21,6 +21,8 @@ import javax.xml.parsers.ParserConfigurationException;
 import org.hl7.fhir.instance.model.api.IBaseResource;
 import org.hl7.fhir.r4.model.AllergyIntolerance;
 import org.hl7.fhir.r4.model.Bundle;
+import org.hl7.fhir.r4.model.CodeableConcept;
+import org.hl7.fhir.r4.model.Coding;
 import org.hl7.fhir.r4.model.Composition;
 import org.hl7.fhir.r4.model.Condition;
 import org.hl7.fhir.r4.model.DeviceUseStatement;
@@ -209,6 +211,11 @@ public final class EpsBundle {
         Bundle.BundleEntryComponent entry = bundle.addEntry()
                 .setFullUrl("urn:uuid:" + resourceId)
                 .setResource(resource);
+
+        // Information is not available for the Immunizations section
+        Composition.SectionComponent immunizationsSection = getCompositionSection(EpsSection.IMMUNIZATIONS.getCode());
+        immunizationsSection.setEmptyReason(new CodeableConcept()
+                .addCoding(new Coding(EpsProfiles.LIST_EMPTY_REASON, "unavailable", "Unavailable")));
 
         if (resource instanceof AllergyIntolerance allergyIntolerance) {
             allergyIntolerance.setPatient(getPatientReference());

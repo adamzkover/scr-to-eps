@@ -1,11 +1,10 @@
 package no.ntnu.folk.adamzk.scr;
 
-import java.util.Date;
 import java.util.List;
 
+import org.hl7.fhir.r4.model.CodeType;
 import org.hl7.fhir.r4.model.CodeableConcept;
 import org.hl7.fhir.r4.model.Coding;
-import org.hl7.fhir.r4.model.DateTimeType;
 import org.hl7.fhir.r4.model.Device;
 import org.hl7.fhir.r4.model.DeviceUseStatement;
 import org.hl7.fhir.r4.model.Narrative.NarrativeStatus;
@@ -15,7 +14,6 @@ import org.hl7.fhir.r4.model.Quantity;
 import org.hl7.fhir.r4.model.Range;
 import org.hl7.fhir.r4.model.Reference;
 import org.hl7.fhir.r4.model.Resource;
-import org.hl7.fhir.r4.model.StringType;
 import org.hl7.fhir.r4.model.Timing;
 import org.hl7.fhir.r4.model.Type;
 import org.hl7.fhir.utilities.Utilities;
@@ -50,11 +48,12 @@ public class ScrMedicalDevicesImplantsConverter {
         epsDeviceUseStatement.setDerivedFrom(scrDeviceUseStatement.getDerivedFrom());
 
         // timing can be transferred unchanged
+        // timing is optional in SCR, but required in EPS
         if (scrDeviceUseStatement.getTiming() == null) {
-            epsDeviceUseStatement.setTiming(new Timing());
+            epsDeviceUseStatement.setTiming(new Period());
             epsDeviceUseStatement.getTiming().addExtension()
                     .setUrl(EpsProfiles.EXT_MISSING_DATA)
-                    .setValue(new StringType("unknown"));
+                    .setValue(new CodeType("unknown"));
         } else {
             epsDeviceUseStatement.setTiming(scrDeviceUseStatement.getTiming());
         }
@@ -270,4 +269,5 @@ public class ScrMedicalDevicesImplantsConverter {
                     .append("</p>");
         }
     }
+
 }

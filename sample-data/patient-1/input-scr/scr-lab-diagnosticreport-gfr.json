@@ -1,0 +1,40 @@
+{
+    "resourceType": "DiagnosticReport",
+    "id": "434563a9-16c6-4501-b56a-7de5adbceaef",
+    "meta": {
+        "profile": [
+            "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report"
+        ]
+    },
+    "extension": [
+        {
+            "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-report-date",
+            "valueDateTime": "2021-07-01T11:22:33+02:00"
+        }
+    ],
+    "status": "registered",
+    "category": [
+        {
+            "coding": [
+                {
+                    "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+                    "code": "LAB",
+                    "display": "Laboratoriemedisin"
+                }
+            ]
+        }
+    ],
+    "code": {
+        "coding": [
+            {
+                "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+                "code": "LAB",
+                "display": "Laboratoriemedisin"
+            }
+        ],
+        "text": "Glomerular Filtration Rate"
+    },
+    "subject": {
+        "reference": "Patient/patient-1"
+    }
+}

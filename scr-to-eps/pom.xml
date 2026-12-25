@@ -18,7 +18,7 @@
     <description>Command-line application for converting the Norwegian Summary Care Record to the European Patient Summary</description>
 
     <properties>
-        <hapi.version>8.12.1</hapi.version>
+        <hapi.version>8.12.2</hapi.version>
         <java.version>25</java.version>
     </properties>
 

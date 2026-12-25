@@ -1,9 +1,7 @@
 {
     "resourceType": "Condition",
-    "id": "1480f4a0-0e23-41f5-9c9f-5dd2e2580dc8",
+    "id": "cd8ae01f-ec84-4097-8a10-d6e3be4f9b6b",
     "meta": {
-        "versionId": "2",
-        "lastUpdated": "2021-04-26T11:15:17.955+02:00",
         "profile": [
             "http://nhn.no/kj/fhir/StructureDefinition/KjConditionCriticalMedicalCondition"
         ]
@@ -15,16 +13,16 @@
             "practitioner": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.4",
-                    "value": "222200063"
+                    "value": "686870859"
                 },
-                "display": "GRØNN VITS"
+                "display": "Ask Ebeger"
             },
             "organization": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.101",
-                    "value": "500000003"
+                    "value": "381009599"
                 },
-                "display": "Nykter legekontor"
+                "display": "Ebeger legekontor"
             },
             "code": [
                 {
@@ -44,16 +42,16 @@
             "practitioner": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.4",
-                    "value": "565510101"
+                    "value": "686870859"
                 },
-                "display": "ORDENTLIG FYRSTIKK"
+                "display": "Ask Ebeger"
             },
             "organization": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.101",
-                    "value": "323232323"
+                    "value": "381009599"
                 },
-                "display": "Norsk Helsenett SF Høgronden Testsykehus"
+                "display": "Ebeger legekontor"
             },
             "code": [
                 {
@@ -77,7 +75,7 @@
         },
         {
             "url": "http://nhn.no/kj/fhir/StructureDefinition/KjUpdatedDateTime",
-            "valueDateTime": "2021-04-26T11:15:17+02:00"
+            "valueDateTime": "2021-07-01T11:22:33+02:00"
         },
         {
             "url": "http://nhn.no/kj/fhir/StructureDefinition/KjSourceOfInformation",
@@ -121,37 +119,17 @@
         "coding": [
             {
                 "system": "http://nhn.no/kj/fhir/CodeSystem/ICD-10",
-                "code": "Q87.4",
-                "display": "Marfans syndrom",
+                "code": "I25",
+                "display": "Kronisk iskemisk hjertesykdom",
                 "userSelected": true
-            },
-            {
-                "extension": [
-                    {
-                        "url": "http://nhn.no/kj/fhir/StructureDefinition/CodeInfoText",
-                        "valueReference": {
-                            "reference": "Medfødt bindevevssykdom med svekkelse av kollagen. Kan bl.a medføre forandringer i hjerte-karsystemet. Økt risiko for utvidelse av og ruptur av hovedpulsåren og løse øyelinser."
-                        }
-                    },
-                    {
-                        "url": "http://nhn.no/kj/fhir/StructureDefinition/UrlMoreInformation",
-                        "valueReference": {
-                            "reference": "http://www.helsebiblioteket.no/sok?q=Marfans+syndrom"
-                        }
-                    }
-                ],
-                "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionAbsoluteList",
-                "code": "4",
-                "display": "Marfans syndrom",
-                "userSelected": false
             }
         ]
     },
     "subject": {
-        "reference": "Patient/07705691643"
+        "reference": "Patient/patient-1"
     },
-    "onsetDateTime": "2021-04-15T00:00:00+02:00",
-    "recordedDate": "2021-04-06T15:56:35+02:00",
+    "onsetDateTime": "2020-07-01T11:22:33+02:00",
+    "recordedDate": "2021-07-01T11:22:33+02:00",
     "recorder": {
         "reference": "#recorderRef"
     },
@@ -159,14 +137,20 @@
         {
             "code": [
                 {
-                    "text": "Akutt bakteriell rhinosinusitt (ABRS)"
+                    "coding": [
+                        {
+                            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+                            "code": "7",
+                            "display": "Fare for livstruende komplikasjon hvis legemiddel-behandling endres"
+                        }
+                    ]
                 }
             ]
         }
     ],
     "note": [
         {
-            "text": "Operert x 5 på Rikshospitalet"
+            "text": "Koronararteriesykdom behandlet med koronar bypasskirurgi (CABG) med fem grafts ved Rikshospitalet."
         }
     ]
 }

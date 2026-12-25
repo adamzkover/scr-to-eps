@@ -1,9 +1,7 @@
 {
     "resourceType": "Procedure",
-    "id": "fbf414a9-651f-4965-9ae4-58b3c6baef33",
+    "id": "08aa4e35-cf1b-4d37-8935-94e9c2e013d6",
     "meta": {
-        "versionId": "1",
-        "lastUpdated": "2021-03-14T12:43:58.413+01:00",
         "profile": [
             "http://nhn.no/kj/fhir/StructureDefinition/KjProcedure"
         ]
@@ -15,16 +13,16 @@
             "practitioner": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.4",
-                    "value": "565501872"
+                    "value": "686870859"
                 },
-                "display": "GRØNN VITS"
+                "display": "Ask Ebeger"
             },
             "organization": {
                 "identifier": {
                     "system": "urn:oid:2.16.578.1.12.4.1.4.101",
-                    "value": "500000003"
+                    "value": "381009599"
                 },
-                "display": "Nykter legekontor"
+                "display": "Ebeger legekontor"
             },
             "code": [
                 {
@@ -42,7 +40,7 @@
     "extension": [
         {
             "url": "http://nhn.no/kj/fhir/StructureDefinition/KjRecordedDateTime",
-            "valueDateTime": "2021-03-14T12:43:58+01:00"
+            "valueDateTime": "2021-07-01T11:22:33+02:00"
         },
         {
             "url": "http://nhn.no/kj/fhir/StructureDefinition/KjSourceOfInformation",
@@ -67,22 +65,22 @@
         "coding": [
             {
                 "system": "http://nhn.no/kj/fhir/CodeSystem/OngoingTreatment",
-                "code": "6",
-                "display": "LAR (Legemiddelassistert rehabilitering)"
+                "code": "5",
+                "display": "Dialyse"
             }
         ],
-        "text": "Metadon"
+        "text": "Dialyse"
     },
     "subject": {
-        "reference": "Patient/07705691643"
+        "reference": "Patient/patient-1"
     },
-    "performedDateTime": "2021-03-09T00:00:00+01:00",
+    "performedDateTime": "2021-07-01T11:22:33+02:00",
     "recorder": {
         "reference": "#recorderRef"
     },
     "note": [
         {
-            "text": "Daglig dose fra apotek"
+            "text": "Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm."
         }
     ]
 }

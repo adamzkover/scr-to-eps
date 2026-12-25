@@ -1,8 +1,10 @@
 package no.ntnu.folk.adamzk.terminology;
+
 import java.util.HashMap;
 import java.util.Map;
 
 import org.hl7.fhir.r4.model.Coding;
+
 /**
  * This class represents terminology services.
  */
@@ -21,6 +23,9 @@ public class TerminologyService {
     public static final String UCUM_SYSTEM = "http://unitsofmeasure.org";
 
     public static final String SNOMED_CT_SYSTEM = "http://snomed.info/sct";
+
+    public static final String LEGEMIDDEL_VIRKESTOFF_ID_SYSTEM =
+            "https://farmalogg.no/legemiddelvirkestoff-id";
 
     public static final String SCR_ABS_LIST_SYSTEM = "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionAbsoluteList";
 
@@ -75,6 +80,11 @@ public class TerminologyService {
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
                 .setCode("322827001")
                 .setDisplay("Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet"));
+        terminologyMap.put(
+                LEGEMIDDEL_VIRKESTOFF_ID_SYSTEM + "|ID_1383FD01-56D1-49E1-A0F0-F95F8255E7FA",
+                new Coding().setSystem(SNOMED_CT_SYSTEM)
+                .setCode("437870000")
+                .setDisplay("Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet"));
         terminologyMap.put("2.16.578.1.12.4.1.1.7448|53",
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
                 .setCode("421026006")

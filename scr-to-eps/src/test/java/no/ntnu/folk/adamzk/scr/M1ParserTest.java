@@ -31,6 +31,21 @@ class M1ParserTest {
     }
 
     @Test
+    void parsesLegemiddelVirkestoffAsMedication() throws Exception {
+        Medication medication = parseMedicationElement("LegemiddelVirkestoff",
+                "<Atc V=\"N04BC04\"/>"
+                        + "<NavnFormStyrke>Ropinirol depottab 4 mg</NavnFormStyrke>"
+                        + "<LegemiddelformKort V=\"25\" S=\"2.16.578.1.12.4.1.1.7448\"/>"
+                        + "<Id>ID_1383FD01-56D1-49E1-A0F0-F95F8255E7FA</Id>");
+
+        assertTrue(medication.getText().getDivAsString().contains("ATC code: N04BC04"));
+        assertTrue(medication.getText().getDivAsString().contains("Ropinirol depottab 4 mg"));
+        assertTrue(medication.getText().getDivAsString().contains(
+                "<p>SNOMED CT code: 437870000 "
+                        + "(Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet)</p>"));
+    }
+
+    @Test
     void missingClassificationProducesUnknownInNarrative() throws Exception {
         Medication medication = parseMedication("");
         assertTrue(medication.getText().getDivAsString().contains("ATC code: Unknown"));
@@ -114,5 +129,13 @@ class M1ParserTest {
         var document = DocumentBuilderFactory.newInstance().newDocumentBuilder()
                 .parse(new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
         return new M1Parser().parse($(document));
+    }
+
+    private Medication parseMedicationElement(String elementName, String content) throws Exception {
+        String xml = "<Resept><Forskrivning><" + elementName + ">" + content
+                + "</" + elementName + "></Forskrivning></Resept>";
+        var document = DocumentBuilderFactory.newInstance().newDocumentBuilder()
+                .parse(new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
+        return (Medication) new M1Parser().parse($(document)).get(1);
     }
 }
