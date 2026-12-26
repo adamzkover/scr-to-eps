@@ -57,6 +57,11 @@ public class EpsProfiles {
     public static final String PROCEDURE_PROFILE = "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps";
 
     /**
+     * The EPS Diagnostic Report Note extension
+     */
+    public static final String EXT_DIAGNOSTIC_REPORT_NOTE = "http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.note";
+
+    /**
      * The IHE  Medication Classification Extension
      */
     public static final String EXT_MEDICATION_CLASSIFICATION = "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification";

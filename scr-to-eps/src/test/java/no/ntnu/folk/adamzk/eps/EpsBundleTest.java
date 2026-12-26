@@ -13,8 +13,11 @@ import javax.xml.parsers.DocumentBuilderFactory;
 import org.hl7.fhir.r4.model.Bundle;
 import org.hl7.fhir.r4.model.Composition;
 import org.hl7.fhir.r4.model.Condition;
+import org.hl7.fhir.r4.model.DiagnosticReport;
 import org.hl7.fhir.r4.model.Narrative.NarrativeStatus;
+import org.hl7.fhir.r4.model.Observation;
 import org.hl7.fhir.r4.model.Patient;
+import org.hl7.fhir.r4.model.Reference;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -22,14 +25,73 @@ import ca.uhn.fhir.context.FhirContext;
 import no.ntnu.folk.adamzk.scr.M1Parser;
 import no.ntnu.folk.adamzk.scr.ScrAllergyIntoleranceConverter;
 import no.ntnu.folk.adamzk.scr.ScrCriticalMedicalConditionConverter;
+import no.ntnu.folk.adamzk.scr.ScrDiagnosticReportConverter;
 import no.ntnu.folk.adamzk.scr.ScrMedicalDevicesImplantsConverter;
 import no.ntnu.folk.adamzk.scr.ScrProcedureConverter;
+import no.ntnu.folk.adamzk.scr.ScrObservationConverter;
 import no.ntnu.folk.adamzk.scr.ScrProfiles;
 
 class EpsBundleTest {
 
     @TempDir
     Path temporaryDirectory;
+
+    @Test
+    void linksObservationsToDiagnosticReportsAndRemovesReferenceExtension() throws Exception {
+        FhirContext fhirContext = FhirContext.forR4();
+        Path inputDirectory = Files.createDirectories(temporaryDirectory.resolve("input-scr"));
+        String reportId = UUID.randomUUID().toString();
+        String observationId = UUID.randomUUID().toString();
+
+        Patient patient = new Patient();
+        patient.setId("patient-1");
+        writeResource(fhirContext, patient, temporaryDirectory.resolve("Patient.json"));
+
+        DiagnosticReport report = new DiagnosticReport();
+        report.setId(reportId);
+        report.getMeta().addProfile(ScrProfiles.DIAGNOSTIC_REPORT_PROFILE);
+        writeResource(fhirContext, report, inputDirectory.resolve("report.json"));
+
+        Observation observation = new Observation();
+        observation.setId(observationId);
+        observation.getMeta().addProfile(ScrProfiles.OBSERVATION_PROFILE);
+        observation.addExtension(
+                ScrProfiles.EXT_OBSERVATION_DIAGNOSTIC_REPORT,
+                new Reference("DiagnosticReport/" + reportId));
+        writeResource(fhirContext, observation, inputDirectory.resolve("observation.json"));
+
+        Bundle bundle = EpsBundle.newInstance(
+                fhirContext,
+                DocumentBuilderFactory.newInstance(),
+                new M1Parser(),
+                new ScrAllergyIntoleranceConverter(),
+                new ScrCriticalMedicalConditionConverter(),
+                new ScrDiagnosticReportConverter(),
+                new ScrMedicalDevicesImplantsConverter(),
+                new ScrObservationConverter(),
+                new ScrProcedureConverter())
+                .createBundle()
+                .withComposition(EpsComposition.newInstance().createComposition().addEmptySections().toResource())
+                .withPatient(temporaryDirectory)
+                .populateFrom(inputDirectory)
+                .toResource();
+
+        DiagnosticReport convertedReport = (DiagnosticReport) bundle.getEntry().stream()
+                .map(Bundle.BundleEntryComponent::getResource)
+                .filter(DiagnosticReport.class::isInstance)
+                .findFirst()
+                .orElseThrow();
+        Observation convertedObservation = (Observation) bundle.getEntry().stream()
+                .map(Bundle.BundleEntryComponent::getResource)
+                .filter(Observation.class::isInstance)
+                .findFirst()
+                .orElseThrow();
+
+        assertEquals(1, convertedReport.getResult().size());
+        assertTrue(convertedReport.getResultFirstRep().getReference().startsWith("urn:uuid:"));
+        assertFalse(convertedObservation.hasExtension(
+                ScrProfiles.EXT_OBSERVATION_DIAGNOSTIC_REPORT));
+    }
 
     @Test
     void appendsConditionNarrativeToProblemListSection() throws Exception {
@@ -56,8 +118,11 @@ class EpsBundleTest {
                 new M1Parser(),
                 new ScrAllergyIntoleranceConverter(),
                 new ScrCriticalMedicalConditionConverter(),
-                new ScrProcedureConverter(),
-                new ScrMedicalDevicesImplantsConverter())
+                new ScrDiagnosticReportConverter(),
+                new ScrMedicalDevicesImplantsConverter(),
+                new ScrObservationConverter(),
+                new ScrProcedureConverter()
+                )
                 .createBundle()
                 .withComposition(EpsComposition.newInstance().createComposition().addEmptySections().toResource())
                 .withPatient(temporaryDirectory)
@@ -81,4 +146,5 @@ class EpsBundleTest {
             throws Exception {
         Files.writeString(path, fhirContext.newJsonParser().encodeResourceToString(resource));
     }
+
 }

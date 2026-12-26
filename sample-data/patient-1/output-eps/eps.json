@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "52af98b7-8a9f-463a-b42e-907c980d9f9a",
+  "id": "c33c0ad4-c5ff-48c4-b0c9-7ca903714f18",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:52af98b7-8a9f-463a-b42e-907c980d9f9a"
+    "value": "urn:uuid:c33c0ad4-c5ff-48c4-b0c9-7ca903714f18"
   },
   "type": "document",
-  "timestamp": "2026-12-25T19:02:44.948+01:00",
+  "timestamp": "2026-12-26T15:23:15.740+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:cfffab75-7b81-4326-b35e-b43496e8de18",
+    "fullUrl": "urn:uuid:bab262bc-ad1b-46d7-a3e8-afc493b4cf6f",
     "resource": {
       "resourceType": "Composition",
-      "id": "cfffab75-7b81-4326-b35e-b43496e8de18",
+      "id": "bab262bc-ad1b-46d7-a3e8-afc493b4cf6f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:cfffab75-7b81-4326-b35e-b43496e8de18"
+        "value": "urn:uuid:bab262bc-ad1b-46d7-a3e8-afc493b4cf6f"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
       },
-      "date": "2026-12-25T19:02:44+01:00",
+      "date": "2026-12-26T15:23:15+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,7 +56,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2020-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Evidence:</strong> Fare for livstruende komplikasjon hvis legemiddel-behandling endres (7)</p><p><strong>Note:</strong> Koronararteriesykdom behandlet med koronar bypasskirurgi (CABG) med fem grafts ved Rikshospitalet.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:3c03bb8b-d249-4cb2-91b9-d9dca1203ee6"
+          "reference": "urn:uuid:b99f2629-33ca-4b3a-9297-dd8d90b08112"
         } ]
       }, {
         "title": "Allergies",
@@ -72,7 +72,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:984cac6c-ac97-4fc7-ac49-165a65f3258f"
+          "reference": "urn:uuid:f00298b9-7c5b-4b85-add8-3123a555c5c7"
         } ]
       }, {
         "title": "Medications",
@@ -88,9 +88,9 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Naramig tab 2,5 mg'</p><p>ATC code: N02CC02</p><p>SNOMED CT code: 322827001 (Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet)</p><div><p>Medication 'Ropinirol depottab 4 mg'</p><p>ATC code: N04BC04</p><p>SNOMED CT code: 437870000 (Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:43f7a3bc-ba81-481f-a33b-04f45a8334ec"
+          "reference": "urn:uuid:5d644dea-6e20-4848-9944-0c9c74e7a0ef"
         }, {
-          "reference": "urn:uuid:11409147-1da9-4772-9812-b843a15342c8"
+          "reference": "urn:uuid:419566d9-b6dc-4836-85bf-f2e314ffec90"
         } ]
       }, {
         "title": "Immunizations",
@@ -123,15 +123,13 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Glomerular Filtration Rate (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Performer:</strong> #performerRef</p><p><strong>Value:</strong> 50; mL/min</p></div></div>"
         },
-        "emptyReason": {
-          "coding": [ {
-            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
-            "code": "notstarted",
-            "display": "Not Started"
-          } ]
-        }
+        "entry": [ {
+          "reference": "urn:uuid:434563a9-16c6-4501-b56a-7de5adbceaef"
+        }, {
+          "reference": "urn:uuid:1fc5cd02-8f40-4128-a17d-9a130a54a6ff"
+        } ]
       }, {
         "title": "Procedures",
         "code": {
@@ -143,10 +141,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Performed:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Note:</strong> Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm.</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Renal dialysis (265764009)</p><p><strong>Performed:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Note:</strong> Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:02a7d4cf-b9fd-4145-b874-7b06da63b54d"
+          "reference": "urn:uuid:9f9e94f8-aea8-4030-a50e-03c461a1b7aa"
         } ]
       }, {
         "title": "Medical Devices",
@@ -162,15 +160,15 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (9)</p><p><strong>Note:</strong> Pacemakeren kontrolleres regelmessig på pacemakerklinikken. Ved siste kontroll var enheten funksjonsdyktig, med stabile elektrodeparametre og tilstrekkelig batteritid.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:73b1d750-04bc-4c43-885c-de333d1ecdd3"
+          "reference": "urn:uuid:be6e07b9-3687-4b05-a849-63884ad95cce"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7",
+    "fullUrl": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90",
     "resource": {
       "resourceType": "Patient",
-      "id": "dfd54bec-4c99-4841-b84a-d0e75e3d30d7",
+      "id": "1a70949d-adc4-4c4d-b91b-b18d978c0d90",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -189,10 +187,10 @@
       "birthDate": "1982-11-06"
     }
   }, {
-    "fullUrl": "urn:uuid:43f7a3bc-ba81-481f-a33b-04f45a8334ec",
+    "fullUrl": "urn:uuid:5d644dea-6e20-4848-9944-0c9c74e7a0ef",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "43f7a3bc-ba81-481f-a33b-04f45a8334ec",
+      "id": "5d644dea-6e20-4848-9944-0c9c74e7a0ef",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -202,12 +200,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:ca6c1dcb-7aaa-4d3b-b4dc-6520f77ce788"
+        "reference": "urn:uuid:01d9381c-a562-4e84-9318-46fef4e28e71"
       },
       "subject": {
-        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
       },
-      "effectiveDateTime": "2026-12-25T19:02:45+01:00",
+      "effectiveDateTime": "2026-12-26T15:23:16+01:00",
       "dosage": [ {
         "text": "1 tablett morgen og 1 tablett kveld daglig"
       }, {
@@ -259,10 +257,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:ca6c1dcb-7aaa-4d3b-b4dc-6520f77ce788",
+    "fullUrl": "urn:uuid:01d9381c-a562-4e84-9318-46fef4e28e71",
     "resource": {
       "resourceType": "Medication",
-      "id": "ca6c1dcb-7aaa-4d3b-b4dc-6520f77ce788",
+      "id": "01d9381c-a562-4e84-9318-46fef4e28e71",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -302,10 +300,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:11409147-1da9-4772-9812-b843a15342c8",
+    "fullUrl": "urn:uuid:419566d9-b6dc-4836-85bf-f2e314ffec90",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "11409147-1da9-4772-9812-b843a15342c8",
+      "id": "419566d9-b6dc-4836-85bf-f2e314ffec90",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -315,12 +313,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:70b19da0-fe8c-4c07-80b5-15f0dc540f9a"
+        "reference": "urn:uuid:99a0aaa6-fdc2-422b-a1a9-67c73f5148b1"
       },
       "subject": {
-        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
       },
-      "effectiveDateTime": "2026-12-25T19:02:45+01:00",
+      "effectiveDateTime": "2026-12-26T15:23:16+01:00",
       "dosage": [ {
         "text": "1 tablett morgen daglig"
       }, {
@@ -349,10 +347,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:70b19da0-fe8c-4c07-80b5-15f0dc540f9a",
+    "fullUrl": "urn:uuid:99a0aaa6-fdc2-422b-a1a9-67c73f5148b1",
     "resource": {
       "resourceType": "Medication",
-      "id": "70b19da0-fe8c-4c07-80b5-15f0dc540f9a",
+      "id": "99a0aaa6-fdc2-422b-a1a9-67c73f5148b1",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -381,10 +379,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:984cac6c-ac97-4fc7-ac49-165a65f3258f",
+    "fullUrl": "urn:uuid:f00298b9-7c5b-4b85-add8-3123a555c5c7",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "984cac6c-ac97-4fc7-ac49-165a65f3258f",
+      "id": "f00298b9-7c5b-4b85-add8-3123a555c5c7",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -416,7 +414,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
       },
       "onsetDateTime": "2021-07-01T11:22:33+02:00",
       "recordedDate": "2021-07-01T11:22:33+02:00",
@@ -434,10 +432,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:3c03bb8b-d249-4cb2-91b9-d9dca1203ee6",
+    "fullUrl": "urn:uuid:b99f2629-33ca-4b3a-9297-dd8d90b08112",
     "resource": {
       "resourceType": "Condition",
-      "id": "3c03bb8b-d249-4cb2-91b9-d9dca1203ee6",
+      "id": "b99f2629-33ca-4b3a-9297-dd8d90b08112",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -473,7 +471,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
       },
       "onsetDateTime": "2020-07-01T11:22:33+02:00",
       "recordedDate": "2021-07-01T11:22:33+02:00",
@@ -491,10 +489,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:73b1d750-04bc-4c43-885c-de333d1ecdd3",
+    "fullUrl": "urn:uuid:be6e07b9-3687-4b05-a849-63884ad95cce",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "73b1d750-04bc-4c43-885c-de333d1ecdd3",
+      "id": "be6e07b9-3687-4b05-a849-63884ad95cce",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -543,7 +541,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
       },
       "timingPeriod": {
         "extension": [ {
@@ -563,16 +561,123 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:02a7d4cf-b9fd-4145-b874-7b06da63b54d",
+    "fullUrl": "urn:uuid:434563a9-16c6-4501-b56a-7de5adbceaef",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "434563a9-16c6-4501-b56a-7de5adbceaef",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Glomerular Filtration Rate (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "Glomerular Filtration Rate"
+      },
+      "subject": {
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:1fc5cd02-8f40-4128-a17d-9a130a54a6ff"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:1fc5cd02-8f40-4128-a17d-9a130a54a6ff",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "1fc5cd02-8f40-4128-a17d-9a130a54a6ff",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Performer:</strong> #performerRef</p><p><strong>Value:</strong> 50; mL/min</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "performerRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "686870859"
+          },
+          "display": "Ask Ebeger"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "381009599"
+          },
+          "display": "Ebeger legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "69405-9",
+          "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
+      },
+      "effectiveDateTime": "2021-07-01T11:22:33+02:00",
+      "performer": [ {
+        "reference": "#performerRef"
+      } ],
+      "valueQuantity": {
+        "value": 50,
+        "unit": "mL/min",
+        "system": "http://unitsofmeasure.org",
+        "code": "mL/min"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:9f9e94f8-aea8-4030-a50e-03c461a1b7aa",
     "resource": {
       "resourceType": "Procedure",
-      "id": "02a7d4cf-b9fd-4145-b874-7b06da63b54d",
+      "id": "9f9e94f8-aea8-4030-a50e-03c461a1b7aa",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Performed:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Note:</strong> Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Renal dialysis (265764009)</p><p><strong>Performed:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Recorded date:</strong> 2021-07-01T11:22:33+02:00</p><p><strong>Note:</strong> Pasienten gjennomgår planlagt hemodialyse tre ganger ukentlig via arteriovenøs fistel i venstre underarm.</p></div>"
       },
       "extension": [ {
         "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded",
@@ -586,8 +691,15 @@
           "display": "Procedure"
         } ]
       },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "265764009",
+          "display": "Renal dialysis"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:dfd54bec-4c99-4841-b84a-d0e75e3d30d7"
+        "reference": "urn:uuid:1a70949d-adc4-4c4d-b91b-b18d978c0d90"
       },
       "performedDateTime": "2021-07-01T11:22:33+02:00",
       "note": [ {

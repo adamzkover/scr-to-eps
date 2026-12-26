@@ -16,6 +16,8 @@ public class TerminologyService {
 
     public static final String HL7_CONDITION_CATEGORY = "http://terminology.hl7.org/CodeSystem/condition-category";
 
+    public static final String HL7_OBSERVATION_CATEGORY = "http://terminology.hl7.org/CodeSystem/observation-category";
+
     public static final String ICD_10_SYSTEM = "http://hl7.org/fhir/sid/icd-10";
 
     public static final String LOINC_SYSTEM = "http://loinc.org";
@@ -69,6 +71,11 @@ public class TerminologyService {
         );
 
         // SCR Procedure Codes
+        terminologyMap.put("http://nhn.no/kj/fhir/CodeSystem/OngoingTreatment|5",
+                new Coding().setSystem(SNOMED_CT_SYSTEM)
+                .setCode("265764009")
+                .setDisplay("Renal dialysis")
+        );
         terminologyMap.put("http://nhn.no/kj/fhir/CodeSystem/OngoingTreatment|6",
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
                 .setCode("266707007")
@@ -89,6 +96,25 @@ public class TerminologyService {
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
                 .setCode("421026006")
                 .setDisplay("Oral tablet")
+        );
+
+        // DiagnosticReport
+        terminologyMap.put("http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202|LAB",
+                new Coding().setSystem(LOINC_SYSTEM)
+                .setCode("11502-2")
+                .setDisplay("Laboratory report")
+        );
+
+        // Observation
+        terminologyMap.put("http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202|CLIN",
+                new Coding().setSystem(HL7_OBSERVATION_CATEGORY)
+                .setCode("laboratory")
+                .setDisplay("Laboratory")
+        );
+        terminologyMap.put("http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk|NPU28812",
+                new Coding().setSystem(LOINC_SYSTEM)
+                .setCode("69405-9")
+                .setDisplay("Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M")
         );
 
         // Dosage in MedicationStatement

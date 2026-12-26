@@ -46,6 +46,17 @@
         }
     ],
     "status": "registered",
+    "category": [
+        {
+            "coding": [
+                {
+                    "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+                    "code": "CLIN",
+                    "display": "Medisinsk biokjemi"
+                }
+            ]
+        }
+    ],
     "code": {
         "coding": [
             {
