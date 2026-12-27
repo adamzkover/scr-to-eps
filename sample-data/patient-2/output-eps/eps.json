@@ -1,0 +1,592 @@
+{
+  "resourceType": "Bundle",
+  "id": "4d2fbf27-d368-4333-8f4f-6f6ea6b5b051",
+  "meta": {
+    "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
+  },
+  "identifier": {
+    "system": "urn:ietf:rfc:3986",
+    "value": "urn:uuid:4d2fbf27-d368-4333-8f4f-6f6ea6b5b051"
+  },
+  "type": "document",
+  "timestamp": "2026-12-26T22:01:34.818+01:00",
+  "entry": [ {
+    "fullUrl": "urn:uuid:f5006f58-ab03-4aaf-9b14-71b525ef261b",
+    "resource": {
+      "resourceType": "Composition",
+      "id": "f5006f58-ab03-4aaf-9b14-71b525ef261b",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">EPS Composition</div>"
+      },
+      "identifier": {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:f5006f58-ab03-4aaf-9b14-71b525ef261b"
+      },
+      "status": "final",
+      "type": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "60591-5",
+          "display": "Patient summary Document"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "date": "2026-12-26T22:01:34+01:00",
+      "author": [ {
+        "display": "SCR-to-EPS"
+      } ],
+      "title": "European Patient Summary",
+      "section": [ {
+        "title": "Problem List",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11450-4",
+            "display": "Problem list - Reported"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2016-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Moderate allergisk astma med periodiske eksaserbasjoner ved pollen og treningsutloste symptomer. Stabil med inhalert kortison og behovsstyrt beta-2-agonist.</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:a304d9f9-0f8a-4ec2-959c-ff2683ea6605"
+        } ]
+      }, {
+        "title": "Allergies",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "48765-2",
+            "display": "Allergies and adverse reactions Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2023-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:2af2911d-5499-461c-8867-655302dfd5c3"
+        } ]
+      }, {
+        "title": "Medications",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 372584000 (Atorvastatin 20 mg oral tablet)</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:edec58cc-9bea-4f15-beef-e55cd00d3720"
+        } ]
+      }, {
+        "title": "Immunizations",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11369-6",
+            "display": "History of Immunization note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "unavailable",
+            "display": "Unavailable"
+          } ]
+        }
+      }, {
+        "title": "Results",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "30954-2",
+            "display": "Relevant diagnostic tests/laboratory data note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Hemoglobin A1c (Laboratory report (11502-2))</p><p><strong>Note:</strong> Analysen er godkjent (A), Ingen tekniske avvik</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin A1c (4548-4)</p><p><strong>Effective:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Performer:</strong> #performerRef</p><p><strong>Value:</strong> 48; mmol/mol</p><p><strong>Interpretation:</strong> Over behandlingsmal</p><p><strong>Note:</strong> Kontroller ved tre måneders intervall; vurder medisinsk oppfølging dersom verdi er vedvarende forhøyet.</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:2f05eb67-9f7f-43ec-b8ab-92ce0d40ca52"
+        }, {
+          "reference": "urn:uuid:c3d82c21-bc93-4d5d-9238-58cd7d9dc012"
+        } ]
+      }, {
+        "title": "Procedures",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "47519-4",
+            "display": "History of Procedures Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2023-11-01T00:00:00+01:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Deltar i legemiddelassistert rehabilitering med depotbuprenorfin gjennom kommunal lavterskeltilbud. Ukentlige kontroller og kontinuerlig oppfølging av rusavhengighetsteam.</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:542656fe-0168-471e-b2a1-46c3f9130ca8"
+        } ]
+      }, {
+        "title": "Medical Devices",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "46264-8",
+            "display": "History of medical device use"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Device:</strong> Totalprotese i høyre hofte (Kunstig hofteledd (12))</p><p><strong>Body site:</strong> Right hip joint (449611000)</p><p><strong>Note:</strong> Proteseområdet er symptomfritt. Ingen tegn til loosening eller infektion ved siste kontroll.</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:fc236b63-601c-4557-89c5-bbd2ceb126ec"
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "3d14793d-81f8-431a-b201-0a450bb5906f",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Test Testen</div>"
+      },
+      "identifier": [ {
+        "system": "urn:oid:2.16.578.1.12.4.1.4.1",
+        "value": "22757296377"
+      } ],
+      "name": [ {
+        "text": "Test Testen"
+      } ],
+      "gender": "male",
+      "birthDate": "1972-10-22"
+    }
+  }, {
+    "fullUrl": "urn:uuid:edec58cc-9bea-4f15-beef-e55cd00d3720",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "edec58cc-9bea-4f15-beef-e55cd00d3720",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 372584000 (Atorvastatin 20 mg oral tablet)</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:acb5855f-3dd8-42c8-9813-6d69874c19f2"
+      },
+      "subject": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "effectiveDateTime": "2026-12-26T22:01:35+01:00",
+      "dosage": [ {
+        "text": "1 tablett om kvelden daglig"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2024-02-20"
+            },
+            "when": [ "EVE" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:acb5855f-3dd8-42c8-9813-6d69874c19f2",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "acb5855f-3dd8-42c8-9813-6d69874c19f2",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 372584000 (Atorvastatin 20 mg oral tablet)</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "C10AA05"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Atorvastatin tab 20 mg"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "230540"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "372584000",
+          "display": "Atorvastatin 20 mg oral tablet"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "421026006",
+          "display": "Oral tablet"
+        } ]
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:2af2911d-5499-461c-8867-655302dfd5c3",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "2af2911d-5499-461c-8867-655302dfd5c3",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2023-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01CA04",
+          "display": "Amoxicillin"
+        } ]
+      },
+      "patient": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "onsetDateTime": "2023-05-14T09:30:00+02:00",
+      "recordedDate": "2023-05-14T09:30:00+02:00",
+      "note": [ {
+        "text": "Utviklet generell urtikaria og pustevansker innen tretti minutter etter amoxicillinbehandling for akutt tonsillitt."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "39579001",
+            "display": "Anaphylaxis"
+          } ]
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:a304d9f9-0f8a-4ec2-959c-ff2683ea6605",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "a304d9f9-0f8a-4ec2-959c-ff2683ea6605",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2016-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Moderate allergisk astma med periodiske eksaserbasjoner ved pollen og treningsutloste symptomer. Stabil med inhalert kortison og behovsstyrt beta-2-agonist.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "J45"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "onsetDateTime": "2016-09-12T00:00:00+02:00",
+      "recordedDate": "2024-02-20T14:15:00+01:00",
+      "note": [ {
+        "text": "Moderate allergisk astma med periodiske eksaserbasjoner ved pollen og treningsutloste symptomer. Stabil med inhalert kortison og behovsstyrt beta-2-agonist."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:fc236b63-601c-4557-89c5-bbd2ceb126ec",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "fc236b63-601c-4557-89c5-bbd2ceb126ec",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Device:</strong> Totalprotese i høyre hofte (Kunstig hofteledd (12))</p><p><strong>Body site:</strong> Right hip joint (449611000)</p><p><strong>Note:</strong> Proteseområdet er symptomfritt. Ingen tegn til loosening eller infektion ved siste kontroll.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "12",
+            "display": "Kunstig hofteledd"
+          } ],
+          "text": "Totalprotese i høyre hofte"
+        },
+        "note": [ {
+          "text": "Zweymuller cementfri totalprotese, innoperert ved Haukeland Universitetssjukehus"
+        } ]
+      } ],
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2024-02-20T14:15:00+01:00",
+      "device": {
+        "reference": "#deviceRef"
+      },
+      "bodySite": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "449611000",
+          "display": "Right hip joint"
+        } ]
+      },
+      "note": [ {
+        "text": "Proteseområdet er symptomfritt. Ingen tegn til loosening eller infektion ved siste kontroll."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:2f05eb67-9f7f-43ec-b8ab-92ce0d40ca52",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "2f05eb67-9f7f-43ec-b8ab-92ce0d40ca52",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Hemoglobin A1c (Laboratory report (11502-2))</p><p><strong>Note:</strong> Analysen er godkjent (A), Ingen tekniske avvik</p></div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.note",
+        "valueAnnotation": {
+          "text": "Analysen er godkjent (A), Ingen tekniske avvik"
+        }
+      } ],
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "Hemoglobin A1c"
+      },
+      "subject": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:c3d82c21-bc93-4d5d-9238-58cd7d9dc012"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:c3d82c21-bc93-4d5d-9238-58cd7d9dc012",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "c3d82c21-bc93-4d5d-9238-58cd7d9dc012",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin A1c (4548-4)</p><p><strong>Effective:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Performer:</strong> #performerRef</p><p><strong>Value:</strong> 48; mmol/mol</p><p><strong>Interpretation:</strong> Over behandlingsmal</p><p><strong>Note:</strong> Kontroller ved tre måneders intervall; vurder medisinsk oppfølging dersom verdi er vedvarende forhøyet.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "performerRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4548-4",
+          "display": "Hemoglobin A1c"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "effectiveDateTime": "2024-02-20T14:15:00+01:00",
+      "performer": [ {
+        "reference": "#performerRef"
+      } ],
+      "valueQuantity": {
+        "value": 48,
+        "unit": "mmol/mol",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/mol"
+      },
+      "interpretation": [ {
+        "text": "Over behandlingsmal"
+      } ],
+      "note": [ {
+        "text": "Kontroller ved tre måneders intervall; vurder medisinsk oppfølging dersom verdi er vedvarende forhøyet."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:542656fe-0168-471e-b2a1-46c3f9130ca8",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "542656fe-0168-471e-b2a1-46c3f9130ca8",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2023-11-01T00:00:00+01:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Deltar i legemiddelassistert rehabilitering med depotbuprenorfin gjennom kommunal lavterskeltilbud. Ukentlige kontroller og kontinuerlig oppfølging av rusavhengighetsteam.</p></div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded",
+        "valueDateTime": "2024-02-20T14:15:00+01:00"
+      } ],
+      "status": "in-progress",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "71388002",
+          "display": "Procedure"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "266707007",
+          "display": "Drug addiction therapy"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+      },
+      "performedPeriod": {
+        "start": "2023-11-01T00:00:00+01:00"
+      },
+      "note": [ {
+        "text": "Deltar i legemiddelassistert rehabilitering med depotbuprenorfin gjennom kommunal lavterskeltilbud. Ukentlige kontroller og kontinuerlig oppfølging av rusavhengighetsteam."
+      } ]
+    }
+  } ]
+}

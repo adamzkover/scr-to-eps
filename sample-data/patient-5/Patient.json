@@ -1,0 +1,20 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-5",
+  "meta": {
+    "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Dame Damen</div>"
+  },
+  "identifier": [ {
+    "system": "urn:oid:2.16.578.1.12.4.1.4.1",
+    "value": "21745048428"
+  } ],
+  "name": [ {
+    "text": "Dame Damen"
+  } ],
+  "gender": "female",
+  "birthDate": "1950-09-21"
+}

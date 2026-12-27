@@ -1,0 +1,101 @@
+{
+  "resourceType": "Observation",
+  "id": "c3d82c21-bc93-4d5d-9238-58cd7d9dc012",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-observation"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "performerRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report-ref",
+      "valueReference": {
+        "reference": "DiagnosticReport/2f05eb67-9f7f-43ec-b8ab-92ce0d40ca52"
+      }
+    }
+  ],
+  "status": "registered",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "CLIN",
+          "display": "Medisinsk biokjemi"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+        "code": "NPU19754",
+        "display": "Hemoglobin A1c"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-2"
+  },
+  "effectiveDateTime": "2024-02-20T14:15:00+01:00",
+  "performer": [
+    {
+      "reference": "#performerRef"
+    }
+  ],
+  "valueQuantity": {
+    "value": 48,
+    "unit": "mmol/mol",
+    "system": "http://unitsofmeasure.org",
+    "code": "mmol/mol"
+  },
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "H",
+          "display": "High"
+        }
+      ],
+      "text": "Over behandlingsmal"
+    }
+  ],
+  "note": [
+    {
+      "text": "Kontroller ved tre måneders intervall; vurder medisinsk oppfølging dersom verdi er vedvarende forhøyet."
+    }
+  ]
+}

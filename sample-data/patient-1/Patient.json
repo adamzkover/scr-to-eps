@@ -6,15 +6,15 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Gry Telokk</div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Lykke Liten</div>"
   },
   "identifier": [ {
     "system": "urn:oid:2.16.578.1.12.4.1.4.1",
-    "value": "06768226421"
+    "value": "09719503478"
   } ],
   "name": [ {
-    "text": "Gry Telokk"
+    "text": "Lykke Liten"
   } ],
   "gender": "female",
-  "birthDate": "1982-11-06"
+  "birthDate": "1995-06-09"
 }
