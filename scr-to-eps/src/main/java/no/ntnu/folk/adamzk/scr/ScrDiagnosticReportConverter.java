@@ -92,7 +92,8 @@ public class ScrDiagnosticReportConverter {
                     epsCategory.setText(category.getText());
                 }
                 category.getCoding().forEach(coding -> {
-                    epsCategory.addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode()));
+                    epsCategory.addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                            "DiagnosticReport " + scrDiagnosticReport.getId() + " category"));
                 });
         });
 
@@ -101,7 +102,8 @@ public class ScrDiagnosticReportConverter {
             epsDiagnosticReport.getCode().setText(scrDiagnosticReport.getCode().getText());
         }
         scrDiagnosticReport.getCode().getCoding().forEach(coding -> {
-            epsDiagnosticReport.getCode().addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode()));
+            epsDiagnosticReport.getCode().addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                    "DiagnosticReport " + scrDiagnosticReport.getId() + " code"));
         });
 
         // the subject is handled elsewhere

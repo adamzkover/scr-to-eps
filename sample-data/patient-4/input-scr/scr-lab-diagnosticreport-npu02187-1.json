@@ -1,0 +1,40 @@
+{
+  "resourceType": "DiagnosticReport",
+  "id": "d92eebe7-d8f5-4a2c-9d70-424cf24e24ca",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-report-date",
+      "valueDateTime": "2026-10-03T10:30:00+02:00"
+    }
+  ],
+  "status": "registered",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "LAB",
+          "display": "Laboratoriemedisin"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+        "code": "LAB",
+        "display": "Laboratoriemedisin"
+      }
+    ],
+    "text": "B-Glukose"
+  },
+  "subject": {
+    "reference": "Patient/patient-4"
+  }
+}

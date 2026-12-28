@@ -1,0 +1,786 @@
+{
+  "resourceType": "Bundle",
+  "id": "467946d5-5ae3-47f9-9380-66e6e0cbe201",
+  "meta": {
+    "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
+  },
+  "identifier": {
+    "system": "urn:ietf:rfc:3986",
+    "value": "urn:uuid:467946d5-5ae3-47f9-9380-66e6e0cbe201"
+  },
+  "type": "document",
+  "timestamp": "2026-12-28T14:06:23.117+01:00",
+  "entry": [ {
+    "fullUrl": "urn:uuid:463a921b-9f37-4393-94fe-01a733f9ea56",
+    "resource": {
+      "resourceType": "Composition",
+      "id": "463a921b-9f37-4393-94fe-01a733f9ea56",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">EPS Composition</div>"
+      },
+      "identifier": {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:463a921b-9f37-4393-94fe-01a733f9ea56"
+      },
+      "status": "final",
+      "type": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "60591-5",
+          "display": "Patient summary Document"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "date": "2026-12-28T14:06:23+01:00",
+      "author": [ {
+        "display": "SCR-to-EPS"
+      } ],
+      "title": "European Patient Summary",
+      "section": [ {
+        "title": "Problem List",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11450-4",
+            "display": "Problem list - Reported"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:9c3cdf3b-20c4-41ac-8506-d952871b0c85"
+        } ]
+      }, {
+        "title": "Allergies",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "48765-2",
+            "display": "Allergies and adverse reactions Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:552cafd5-aa9c-4105-9414-2326d8c919f3"
+        } ]
+      }, {
+        "title": "Medications",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: Unknown</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:47e08dc5-acdd-4877-854e-8664cfe43a99"
+        } ]
+      }, {
+        "title": "Immunizations",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11369-6",
+            "display": "History of Immunization note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "unavailable",
+            "display": "Unavailable"
+          } ]
+        }
+      }, {
+        "title": "Results",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "30954-2",
+            "display": "Relevant diagnostic tests/laboratory data note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:189e1f4a-9c51-48dd-b826-2874cbc1d00a"
+        }, {
+          "reference": "urn:uuid:5f0770be-ed3c-49df-8357-372ba8f2f84e"
+        }, {
+          "reference": "urn:uuid:3fe363f0-ebc5-44f3-8be1-dc585f81e16f"
+        }, {
+          "reference": "urn:uuid:b939ee6c-6f15-4644-ab84-f7d5e453a1b1"
+        } ]
+      }, {
+        "title": "Procedures",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "47519-4",
+            "display": "History of Procedures Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "notstarted",
+            "display": "Not Started"
+          } ]
+        }
+      }, {
+        "title": "Medical Devices",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "46264-8",
+            "display": "History of medical device use"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronar stent (13))</p></div><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Veneport (30))</p><p><strong>Note:</strong> Veneport kontrolleres ved oppfølging.</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:5e1bc560-0179-423a-8e28-393d48bc4094"
+        }, {
+          "reference": "urn:uuid:b1cac1f7-e353-4272-8696-120c5bf8431d"
+        }, {
+          "reference": "urn:uuid:32991d0d-f9e5-41a6-9947-17f6583eba10"
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "edc339af-8155-4967-b179-f264cf29306a",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Finn  Urli</div>"
+      },
+      "identifier": [ {
+        "system": "urn:oid:2.16.578.1.12.4.1.4.1",
+        "value": "11767943999"
+      } ],
+      "name": [ {
+        "text": "Finn  Urli"
+      } ],
+      "gender": "male",
+      "birthDate": "1979-11-11"
+    }
+  }, {
+    "fullUrl": "urn:uuid:47e08dc5-acdd-4877-854e-8664cfe43a99",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "47e08dc5-acdd-4877-854e-8664cfe43a99",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:36327167-0978-4923-bd5f-102acc08c80a"
+      },
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "effectiveDateTime": "2026-12-28T14:06:23+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:36327167-0978-4923-bd5f-102acc08c80a",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "36327167-0978-4923-bd5f-102acc08c80a",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "G04BD04"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Oksybutynin NAF intravesikaloppl 0,25 mg/ml"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "350889"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:552cafd5-aa9c-4105-9414-2326d8c919f3",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "552cafd5-aa9c-4105-9414-2326d8c919f3",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "patient": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "note": [ {
+        "text": "Registrert reaksjon knyttet til Cefiksim. Pasienten følges opp ved behandling."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:9c3cdf3b-20c4-41ac-8506-d952871b0c85",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "9c3cdf3b-20c4-41ac-8506-d952871b0c85",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "inactive",
+          "display": "Inactive"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "I10"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "onsetDateTime": "2018-09-12T00:00:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ],
+      "note": [ {
+        "text": "Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:5e1bc560-0179-423a-8e28-393d48bc4094",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "5e1bc560-0179-423a-8e28-393d48bc4094",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "10",
+            "display": "Implantert hjertestarter (ICD)"
+          } ],
+          "text": "Implantert hjertestarter (ICD)"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      },
+      "note": [ {
+        "text": "Implantert hjertestarter (ICD) kontrolleres ved oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:b1cac1f7-e353-4272-8696-120c5bf8431d",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "b1cac1f7-e353-4272-8696-120c5bf8431d",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronar stent (13))</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "13",
+            "display": "Coronar stent"
+          } ],
+          "text": "Coronar stent"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "completed",
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:32991d0d-f9e5-41a6-9947-17f6583eba10",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "32991d0d-f9e5-41a6-9947-17f6583eba10",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Veneport (30))</p><p><strong>Note:</strong> Veneport kontrolleres ved oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "30",
+            "display": "Veneport"
+          } ],
+          "text": "Veneport"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "completed",
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      },
+      "note": [ {
+        "text": "Veneport kontrolleres ved oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:189e1f4a-9c51-48dd-b826-2874cbc1d00a",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "189e1f4a-9c51-48dd-b826-2874cbc1d00a",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "B-Hemoglobin"
+      },
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:3fe363f0-ebc5-44f3-8be1-dc585f81e16f"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:5f0770be-ed3c-49df-8357-372ba8f2f84e",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "5f0770be-ed3c-49df-8357-372ba8f2f84e",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "P-CRP"
+      },
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:b939ee6c-6f15-4644-ab84-f7d5e453a1b1"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:3fe363f0-ebc5-44f3-8be1-dc585f81e16f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "3fe363f0-ebc5-44f3-8be1-dc585f81e16f",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 140,
+        "unit": "g/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/L"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:b939ee6c-6f15-4644-ab84-f7d5e453a1b1",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "b939ee6c-6f15-4644-ab84-f7d5e453a1b1",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 8,
+        "unit": "mg/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      }
+    }
+  } ]
+}

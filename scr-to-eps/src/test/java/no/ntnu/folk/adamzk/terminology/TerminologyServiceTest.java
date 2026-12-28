@@ -1,0 +1,49 @@
+package no.ntnu.folk.adamzk.terminology;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import org.junit.jupiter.api.Test;
+
+class TerminologyServiceTest {
+
+    @Test
+    void translatesKnownCode() {
+        org.hl7.fhir.r4.model.Coding coding =
+                TerminologyService.translate(
+                        "http://nhn.no/kj/fhir/CodeSystem/ATC",
+                        "J01AA10");
+
+        assertEquals(TerminologyService.ATC_SYSTEM, coding.getSystem());
+        assertEquals("J01AA10", coding.getCode());
+    }
+
+    @Test
+    void throwsForUnknownCode() {
+        IllegalArgumentException exception = assertThrows(
+                IllegalArgumentException.class,
+                () -> TerminologyService.translate(
+                        "http://example.org",
+                        "unknown",
+                        "AllergyIntolerance allergy-1"));
+
+        assertTrue(exception.getMessage().contains("http://example.org"));
+        assertTrue(exception.getMessage().contains("unknown"));
+        assertTrue(exception.getMessage().contains("AllergyIntolerance allergy-1"));
+    }
+
+    @Test
+    void throwsForUnknownUnitAndIncludesSource() {
+        IllegalArgumentException exception = assertThrows(
+                IllegalArgumentException.class,
+                () -> TerminologyService.translateUnit(
+                        "7480",
+                        "ampulle",
+                        "M1 Dosering Mengde unit"));
+
+        assertTrue(exception.getMessage().contains("M1 Dosering Mengde unit"));
+        assertTrue(exception.getMessage().contains("7480"));
+        assertTrue(exception.getMessage().contains("ampulle"));
+    }
+}

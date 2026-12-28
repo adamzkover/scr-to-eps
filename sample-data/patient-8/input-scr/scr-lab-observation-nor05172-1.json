@@ -1,0 +1,84 @@
+{
+  "resourceType": "Observation",
+  "id": "12ca124a-9dec-4bd9-b542-78a21109d959",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-observation"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report-ref",
+      "valueReference": {
+        "reference": "DiagnosticReport/f36d6e38-8c46-4a4b-a95e-16827fdb917b"
+      }
+    }
+  ],
+  "status": "preliminary",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "CLIN",
+          "display": "Medisinsk biokjemi"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+        "code": "NOR05172",
+        "display": "B-Hemoglobin"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-8"
+  },
+  "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+  "performer": [
+    {
+      "reference": "#recorderRef"
+    }
+  ],
+  "valueQuantity": {
+    "value": 140,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+  }
+}

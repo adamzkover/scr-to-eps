@@ -96,7 +96,8 @@ public final class M1Parser {
         Match dosageForm = findChildElement(medicationElement, "LegemiddelformKort");
         if (!dosageForm.isEmpty()) {
             CodeableConcept form = new CodeableConcept();
-            form.addCoding(TerminologyService.translate(dosageForm.attr("S"), dosageForm.attr("V")));
+            form.addCoding(TerminologyService.translate(dosageForm.attr("S"), dosageForm.attr("V"),
+                    "M1 Legemiddelpakning or LegemiddelVirkestoff LegemiddelformKort"));
             medication.setForm(form);
         }
 
@@ -107,7 +108,9 @@ public final class M1Parser {
                 medication.addIdentifier()
                         .setSystem("https://farmalogg.no/varenummer")
                         .setValue(value);
-                medication.getCode().addCoding(TerminologyService.translate("https://farmalogg.no/varenummer", value));
+                medication.getCode().addCoding(TerminologyService.translate(
+                        "https://farmalogg.no/varenummer", value,
+                        "M1 Legemiddelpakning Varenr"));
             }
         }
 
@@ -117,10 +120,9 @@ public final class M1Parser {
             if (!value.isEmpty()) {
                 Coding coding = TerminologyService.translate(
                         TerminologyService.LEGEMIDDEL_VIRKESTOFF_ID_SYSTEM,
-                        value);
-                if (coding != null) {
-                    medication.getCode().addCoding(coding);
-                }
+                        value,
+                        "M1 LegemiddelVirkestoff Id");
+                medication.getCode().addCoding(coding);
             }
         }
     }
@@ -173,7 +175,8 @@ public final class M1Parser {
                             dose.setValue(new BigDecimal(amount));
                         }
                         if (!unit.isEmpty()) {
-                            String translatedUnit = TerminologyService.translateUnit("7480", unit);
+                            String translatedUnit = TerminologyService.translateUnit("7480", unit,
+                                    "M1 Dosering Mengde unit");
                             if (translatedUnit != null) {
                                 dose.setUnit(translatedUnit);
                                 dose.setSystem(TerminologyService.UCUM_SYSTEM);
@@ -192,7 +195,8 @@ public final class M1Parser {
                             rate.setValue(new BigDecimal(intervalValue));
                         }
                         if (!intervalUnit.isEmpty()) {
-                            String translatedUnit = TerminologyService.translateUnit("9088", intervalUnit);
+                            String translatedUnit = TerminologyService.translateUnit("9088", intervalUnit,
+                                    "M1 Dosering Intervall unit");
                             if (translatedUnit != null) {
                                 rate.setUnit(translatedUnit);
                                 rate.setSystem(TerminologyService.UCUM_SYSTEM);
@@ -209,7 +213,8 @@ public final class M1Parser {
                 Match tidsomrade = $(doseFastTidspunktInstance).find("Tidsomrade");
                 if (!tidsomrade.isEmpty()) {
                     String value = tidsomrade.attr("V").trim();
-                    Coding whenConding = TerminologyService.translate("8325", value);
+                    Coding whenConding = TerminologyService.translate("8325", value,
+                            "M1 Dosering Tidsomrade");
                     if (whenConding != null) {
                         Timing timing = currentDosage.getTiming();
                         timing.getRepeat().addWhen(EventTiming.valueOf(whenConding.getCode()));

@@ -43,7 +43,8 @@ public class ScrCriticalMedicalConditionConverter {
                 if (TerminologyService.SCR_SUBCATEGORIES_OF_CRITICAL_INFORMATION_SYSTEM.equals(scrCoding.getSystem())
                         && "5".equals(scrCoding.getCode())) {
                     CodeableConcept epsCategory = new CodeableConcept();
-                    epsCategory.addCoding(TerminologyService.translate(scrCoding.getSystem(), scrCoding.getCode()));
+                    epsCategory.addCoding(TerminologyService.translate(scrCoding.getSystem(), scrCoding.getCode(),
+                            "Condition " + scrCondition.getId() + " category"));
                     epsCondition.addCategory(epsCategory);
                 }
             }
@@ -64,7 +65,8 @@ public class ScrCriticalMedicalConditionConverter {
                         .setSystem(TerminologyService.ICD_10_SYSTEM)
                         .setCode(coding.getCode());
                 } else if (TerminologyService.SCR_ABS_LIST_SYSTEM.equals(coding.getSystem())) {
-                    epsCode.addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode()));
+                    epsCode.addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                            "Condition " + scrCondition.getId() + " code"));
                 }
             }
             epsCondition.setCode(epsCode);

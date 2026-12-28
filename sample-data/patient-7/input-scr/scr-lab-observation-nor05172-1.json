@@ -1,0 +1,95 @@
+{
+  "resourceType": "Observation",
+  "id": "3fe363f0-ebc5-44f3-8be1-dc585f81e16f",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-observation"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report-ref",
+      "valueReference": {
+        "reference": "DiagnosticReport/189e1f4a-9c51-48dd-b826-2874cbc1d00a"
+      }
+    }
+  ],
+  "status": "preliminary",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "CLIN",
+          "display": "Medisinsk biokjemi"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+        "code": "NOR05172",
+        "display": "B-Hemoglobin"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-7"
+  },
+  "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+  "performer": [
+    {
+      "reference": "#recorderRef"
+    }
+  ],
+  "valueQuantity": {
+    "value": 140,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+  },
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+        }
+      ]
+    }
+  ]
+}

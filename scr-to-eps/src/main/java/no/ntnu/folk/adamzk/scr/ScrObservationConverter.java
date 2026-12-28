@@ -18,7 +18,6 @@ import org.springframework.stereotype.Component;
 import no.ntnu.folk.adamzk.eps.EpsProfiles;
 import no.ntnu.folk.adamzk.terminology.TerminologyService;
 
-import java.util.Objects;
 
 @Component
 public class ScrObservationConverter {
@@ -60,7 +59,8 @@ public class ScrObservationConverter {
                     epsCategory.setText(category.getText());
                 }
                 category.getCoding().forEach(coding -> {
-                    epsCategory.addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode()));
+                    epsCategory.addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                            "Observation " + scrObservation.getId() + " category"));
                 });
         });
 
@@ -69,7 +69,8 @@ public class ScrObservationConverter {
             epsObservation.getCode().setText(scrObservation.getCode().getText());
         }
         scrObservation.getCode().getCoding().forEach(coding -> {
-            epsObservation.getCode().addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode()));
+            epsObservation.getCode().addCoding(TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                    "Observation " + scrObservation.getId() + " code"));
         });
 
         // subject is handled elsewhere
@@ -117,8 +118,8 @@ public class ScrObservationConverter {
                 epsInterpretation.setText(interpretation.getText());
             }
             interpretation.getCoding().stream()
-                    .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode()))
-                    .filter(Objects::nonNull)
+                    .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                            "Observation " + scrObservation.getId() + " interpretation"))
                     .forEach(epsInterpretation::addCoding);
         });
 
@@ -130,8 +131,8 @@ public class ScrObservationConverter {
 
         // map national codes in method
         scrObservation.getMethod().getCoding().stream()
-                .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode()))
-                .filter(Objects::nonNull)
+                .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                        "Observation " + scrObservation.getId() + " method"))
                 .forEach(epsObservation.getMethod()::addCoding);
 
         // specimen can be transferred unchanged

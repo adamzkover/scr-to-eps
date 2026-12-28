@@ -1,0 +1,40 @@
+{
+  "resourceType": "DiagnosticReport",
+  "id": "905112ec-5608-48be-ba48-9ac517efb344",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-report-date",
+      "valueDateTime": "2026-10-03T10:30:00+02:00"
+    }
+  ],
+  "status": "preliminary",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "LAB",
+          "display": "Laboratoriemedisin"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+        "code": "LAB",
+        "display": "Laboratoriemedisin"
+      }
+    ],
+    "text": "Nyre-estimert GFR (ikke-justert)"
+  },
+  "subject": {
+    "reference": "Patient/patient-9"
+  }
+}

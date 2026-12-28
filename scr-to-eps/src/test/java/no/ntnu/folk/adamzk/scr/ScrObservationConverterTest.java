@@ -1,6 +1,7 @@
 package no.ntnu.folk.adamzk.scr;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.hl7.fhir.r4.model.CodeableConcept;
@@ -25,7 +26,7 @@ class ScrObservationConverterTest {
         source.addNote().setText("Follow-up not required");
 
         Observation converted =
-                new ScrObservationConverter().convert(source);
+                new ScrObservationConverter().parse(source);
 
         assertEquals(NarrativeStatus.GENERATED, converted.getText().getStatus());
         String narrative = converted.getText().getDivAsString();
@@ -38,7 +39,7 @@ class ScrObservationConverterTest {
     }
 
     @Test
-    void mapsEachInterpretationCodeableConceptAndTransfersText() {
+    void mapsInterpretationCodeableConceptAndTransfersText() {
         Observation source = new Observation();
         source.addInterpretation()
                 .setText("First interpretation")
@@ -46,22 +47,31 @@ class ScrObservationConverterTest {
                         "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
                         "NPU28812",
                         "Source display"));
-        source.addInterpretation()
-                .setText("Second interpretation")
-                .addCoding(new Coding("http://example.org", "unmapped", "Unmapped"));
 
         Observation converted =
-                new ScrObservationConverter().convert(source);
+                new ScrObservationConverter().parse(source);
 
-        assertEquals(2, converted.getInterpretation().size());
+        assertEquals(1, converted.getInterpretation().size());
         assertEquals("First interpretation",
                 converted.getInterpretationFirstRep().getText());
         assertEquals("69405-9",
                 converted.getInterpretationFirstRep().getCodingFirstRep().getCode());
         assertEquals(TerminologyService.LOINC_SYSTEM,
                 converted.getInterpretationFirstRep().getCodingFirstRep().getSystem());
-        assertEquals("Second interpretation",
-                converted.getInterpretation().get(1).getText());
-        assertEquals(0, converted.getInterpretation().get(1).getCoding().size());
+    }
+
+    @Test
+    void throwsWhenInterpretationCodeHasNoTranslation() {
+        Observation source = new Observation();
+        source.addInterpretation()
+                .addCoding(new Coding("http://example.org", "unmapped", "Unmapped"));
+
+        IllegalArgumentException exception = assertThrows(
+                IllegalArgumentException.class,
+                () -> new ScrObservationConverter().parse(source));
+
+        assertTrue(exception.getMessage().contains("http://example.org"));
+        assertTrue(exception.getMessage().contains("unmapped"));
+        assertTrue(exception.getMessage().contains("Observation"));
     }
 }

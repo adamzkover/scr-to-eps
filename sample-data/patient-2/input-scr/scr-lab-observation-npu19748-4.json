@@ -1,0 +1,100 @@
+{
+  "resourceType": "Observation",
+  "id": "36d7a206-50e1-4336-8b2e-328aec47ef77",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-observation"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report-ref",
+      "valueReference": {
+        "reference": "DiagnosticReport/7f6d6661-6762-4307-a05a-2be63be77e51"
+      }
+    }
+  ],
+  "status": "registered",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "CLIN",
+          "display": "Medisinsk biokjemi"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+        "code": "NPU19748",
+        "display": "P-CRP"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-2"
+  },
+  "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+  "performer": [
+    {
+      "reference": "#recorderRef"
+    }
+  ],
+  "valueQuantity": {
+    "value": 8,
+    "unit": "mg/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/L"
+  },
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+        }
+      ]
+    }
+  ],
+  "note": [
+    {
+      "text": "P-CRP kontrolleres ved neste planlagte kliniske oppfølging."
+    }
+  ]
+}

@@ -4,11 +4,15 @@ import java.util.HashMap;
 import java.util.Map;
 
 import org.hl7.fhir.r4.model.Coding;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * This class represents terminology services.
  */
 public class TerminologyService {
+
+    private static final Logger logger = LoggerFactory.getLogger(TerminologyService.class);
 
     public static final String ATC_SYSTEM = "http://www.whocc.no/atc";
 
@@ -56,6 +60,11 @@ public class TerminologyService {
                 .setCode("J01AA10")
                 .setDisplay("Penimepicycline")
         );
+        terminologyMap.put("http://nhn.no/kj/fhir/CodeSystem/ATC|J01CA04",
+                new Coding().setSystem(ATC_SYSTEM)
+                .setCode("J01CA04")
+                .setDisplay("Amoxicillin")
+        );
         // Manifestation in AllergyIntolerance
         terminologyMap.put("http://nhn.no/kj/fhir/CodeSystem/TypeOfReaction|1",
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
@@ -87,6 +96,10 @@ public class TerminologyService {
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
                 .setCode("322827001")
                 .setDisplay("Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet"));
+        terminologyMap.put("https://farmalogg.no/varenummer|230540",
+                new Coding().setSystem(SNOMED_CT_SYSTEM)
+                .setCode("372584000")
+                .setDisplay("Atorvastatin 20 mg oral tablet"));
         terminologyMap.put(
                 LEGEMIDDEL_VIRKESTOFF_ID_SYSTEM + "|ID_1383FD01-56D1-49E1-A0F0-F95F8255E7FA",
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
@@ -96,6 +109,11 @@ public class TerminologyService {
                 new Coding().setSystem(SNOMED_CT_SYSTEM)
                 .setCode("421026006")
                 .setDisplay("Oral tablet")
+        );
+        terminologyMap.put("2.16.578.1.12.4.1.1.7448|25",
+                new Coding().setSystem(SNOMED_CT_SYSTEM)
+                .setCode("373864002")
+                .setDisplay("Prolonged-release oral tablet")
         );
 
         // DiagnosticReport
@@ -116,6 +134,11 @@ public class TerminologyService {
                 .setCode("69405-9")
                 .setDisplay("Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M")
         );
+        terminologyMap.put("http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk|NPU19754",
+                new Coding().setSystem(LOINC_SYSTEM)
+                .setCode("4548-4")
+                .setDisplay("Hemoglobin A1c")
+        );
 
         // Dosage in MedicationStatement
         terminologyMap.put("8325|1",
@@ -133,12 +156,38 @@ public class TerminologyService {
     }
 
     public static Coding translate(String system, String code) {
-        return terminologyMap.get(system + "|" + code);
+        return translate(system, code, "unknown source");
+    }
+
+
+    public static Coding translate(String system, String code, String source) {
+        String key = system + "|" + code;
+        Coding translation = terminologyMap.get(key);
+        if (translation == null) {
+            String message = "No terminology translation found for source '" + source
+                    + "', system '" + system + "' and code '" + code + "'";
+            logger.error(message);
+            throw new IllegalArgumentException(message);
+        }
+        return translation;
     }
 
 
     public static String translateUnit(String system, String unit) {
-        return unitMap.get(system + "|" + unit);
+        return translateUnit(system, unit, "unknown source");
+    }
+
+
+    public static String translateUnit(String system, String unit, String source) {
+        String key = system + "|" + unit;
+        String translation = unitMap.get(key);
+        if (translation == null) {
+            String message = "No unit translation found for source '" + source
+                    + "', system '" + system + "' and unit '" + unit + "'";
+            logger.error(message);
+            throw new IllegalArgumentException(message);
+        }
+        return translation;
     }
 
 }

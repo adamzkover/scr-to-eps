@@ -1,0 +1,109 @@
+{
+  "resourceType": "AllergyIntolerance",
+  "id": "eed1387b-699a-402f-ad4f-51cbb9b9f1f4",
+  "meta": {
+    "profile": [
+      "http://nhn.no/kj/fhir/StructureDefinition/KjAllergyIntolerance"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjSourceOfInformation",
+      "valueCoding": {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/SourceOfInformation",
+        "code": "2",
+        "display": "Observert av registrerende helsepersonell"
+      }
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+        "code": "active",
+        "display": "Active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+        "code": "confirmed",
+        "display": "Confirmed"
+      }
+    ]
+  },
+  "category": [
+    "medication"
+  ],
+  "criticality": "high",
+  "code": {
+    "coding": [
+      {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/ATC",
+        "code": "J01CA04",
+        "display": "Amoksicillin"
+      }
+    ]
+  },
+  "patient": {
+    "reference": "Patient/patient-9"
+  },
+  "recordedDate": "2026-10-03T10:30:00+02:00",
+  "recorder": {
+    "reference": "#recorderRef"
+  },
+  "onsetDateTime": "2024-05-14T09:30:00+02:00",
+  "reaction": [
+    {
+      "manifestation": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/TypeOfReaction",
+              "code": "2",
+              "display": "Blodtrykksfall"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": [
+    {
+      "text": "Registrert reaksjon knyttet til Amoksicillin. Pasienten følges opp ved behandling."
+    }
+  ]
+}

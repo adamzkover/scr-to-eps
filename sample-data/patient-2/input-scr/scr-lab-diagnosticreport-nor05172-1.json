@@ -1,0 +1,40 @@
+{
+  "resourceType": "DiagnosticReport",
+  "id": "05f9bec1-1a68-4a87-b875-e8c340f4b30f",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-report-date",
+      "valueDateTime": "2026-10-03T10:30:00+02:00"
+    }
+  ],
+  "status": "registered",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "LAB",
+          "display": "Laboratoriemedisin"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+        "code": "LAB",
+        "display": "Laboratoriemedisin"
+      }
+    ],
+    "text": "B-Hemoglobin"
+  },
+  "subject": {
+    "reference": "Patient/patient-2"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "resourceType": "Observation",
+  "id": "31a4480a-c9a6-4960-864f-32cd05b4a1a2",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-observation"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report-ref",
+      "valueReference": {
+        "reference": "DiagnosticReport/1b1a6fa7-aa14-40a1-b998-7f71e083a632"
+      }
+    }
+  ],
+  "status": "registered",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "CLIN",
+          "display": "Medisinsk biokjemi"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+        "code": "NPU28812",
+        "display": "Nyre-estimert GFR (ikke-justert)"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-2"
+  },
+  "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+  "performer": [
+    {
+      "reference": "#recorderRef"
+    }
+  ],
+  "valueQuantity": {
+    "value": 72,
+    "unit": "mL/min",
+    "system": "http://unitsofmeasure.org",
+    "code": "mL/min"
+  },
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+        }
+      ]
+    }
+  ],
+  "note": [
+    {
+      "text": "Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging."
+    }
+  ]
+}

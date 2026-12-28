@@ -1,0 +1,89 @@
+{
+  "resourceType": "Observation",
+  "id": "d747928f-8a7f-4cca-b568-7ae581da9f4d",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-observation"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report-ref",
+      "valueReference": {
+        "reference": "DiagnosticReport/a98850fe-5f90-4833-b26b-4479230d1ceb"
+      }
+    }
+  ],
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "CLIN",
+          "display": "Medisinsk biokjemi"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+        "code": "NPU19748",
+        "display": "P-CRP"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-9"
+  },
+  "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+  "performer": [
+    {
+      "reference": "#recorderRef"
+    }
+  ],
+  "valueQuantity": {
+    "value": 8,
+    "unit": "mg/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/L"
+  },
+  "note": [
+    {
+      "text": "P-CRP kontrolleres ved neste planlagte kliniske oppfølging."
+    }
+  ]
+}

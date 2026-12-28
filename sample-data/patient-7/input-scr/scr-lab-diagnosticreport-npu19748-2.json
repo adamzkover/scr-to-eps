@@ -1,0 +1,40 @@
+{
+  "resourceType": "DiagnosticReport",
+  "id": "5f0770be-ed3c-49df-8357-372ba8f2f84e",
+  "meta": {
+    "profile": [
+      "http://nhn.no/fhir/nilar/StructureDefinition/nilar-diagnostic-report"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://nhn.no/fhir/nilar/StructureDefinition/nilar-report-date",
+      "valueDateTime": "2026-10-03T10:30:00+02:00"
+    }
+  ],
+  "status": "registered",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+          "code": "LAB",
+          "display": "Laboratoriemedisin"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+        "code": "LAB",
+        "display": "Laboratoriemedisin"
+      }
+    ],
+    "text": "P-CRP"
+  },
+  "subject": {
+    "reference": "Patient/patient-7"
+  }
+}

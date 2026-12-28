@@ -1,0 +1,89 @@
+{
+  "resourceType": "DeviceUseStatement",
+  "id": "af9e97bc-8151-466c-9ef9-8d4e52b833dc",
+  "meta": {
+    "profile": [
+      "http://nhn.no/kj/fhir/StructureDefinition/KjDeviceUseStatement"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "Device",
+      "id": "deviceRef",
+      "meta": {
+        "profile": [
+          "http://nhn.no/kj/fhir/StructureDefinition/KjDevice"
+        ]
+      },
+      "status": "active",
+      "type": {
+        "coding": [
+          {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "30",
+            "display": "Veneport"
+          }
+        ],
+        "text": "Veneport"
+      }
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjImplanted",
+      "valueDateTime": "2022-06-12T08:40:00+02:00"
+    },
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjSourceOfInformation",
+      "valueCoding": {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/SourceOfInformation",
+        "code": "7",
+        "display": "Opplyst av ansvarlig behandler"
+      }
+    },
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjValidUntil",
+      "valueDateTime": "2042-06-12T00:00:00+02:00"
+    }
+  ],
+  "status": "completed",
+  "subject": {
+    "reference": "Patient/patient-2"
+  },
+  "source": {
+    "reference": "#recorderRef"
+  },
+  "recordedOn": "2026-10-03T10:30:00+02:00",
+  "device": {
+    "reference": "#deviceRef"
+  }
+}

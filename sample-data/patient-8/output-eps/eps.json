@@ -1,0 +1,1259 @@
+{
+  "resourceType": "Bundle",
+  "id": "520fb9b6-6589-4701-939a-5099007d68cb",
+  "meta": {
+    "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
+  },
+  "identifier": {
+    "system": "urn:ietf:rfc:3986",
+    "value": "urn:uuid:520fb9b6-6589-4701-939a-5099007d68cb"
+  },
+  "type": "document",
+  "timestamp": "2026-12-28T14:06:27.510+01:00",
+  "entry": [ {
+    "fullUrl": "urn:uuid:7d331ece-18ad-4c47-b3cc-5b568e382ebc",
+    "resource": {
+      "resourceType": "Composition",
+      "id": "7d331ece-18ad-4c47-b3cc-5b568e382ebc",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">EPS Composition</div>"
+      },
+      "identifier": {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:7d331ece-18ad-4c47-b3cc-5b568e382ebc"
+      },
+      "status": "final",
+      "type": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "60591-5",
+          "display": "Patient summary Document"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "date": "2026-12-28T14:06:27+01:00",
+      "author": [ {
+        "display": "SCR-to-EPS"
+      } ],
+      "title": "European Patient Summary",
+      "section": [ {
+        "title": "Problem List",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11450-4",
+            "display": "Problem list - Reported"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> E11 (E11)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2022-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J44 (J44)</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Annen kronisk obstruktiv lungesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:f2490a30-bb60-4938-b605-ac4388a0db5e"
+        }, {
+          "reference": "urn:uuid:e4cb534c-116a-4618-a427-403b9215ff37"
+        }, {
+          "reference": "urn:uuid:2d96ace2-9996-46b2-922f-8396a46b9470"
+        }, {
+          "reference": "urn:uuid:c36e6fa7-e98c-4b0f-91b9-5b623927a8e0"
+        }, {
+          "reference": "urn:uuid:96a892a1-6864-4875-a8f0-774176dc5eb1"
+        } ]
+      }, {
+        "title": "Allergies",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "48765-2",
+            "display": "Allergies and adverse reactions Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:effdf73a-c07c-4b0d-9984-d0860349b55a"
+        }, {
+          "reference": "urn:uuid:138fc355-2425-474b-b37c-5d7a7da57143"
+        }, {
+          "reference": "urn:uuid:ddd9e0d5-4103-4a62-925e-8f20a315fac2"
+        }, {
+          "reference": "urn:uuid:82416af0-b03e-4eec-a7d7-19a952abea5e"
+        }, {
+          "reference": "urn:uuid:d9f6041e-cee0-4289-b48d-4597187e35fe"
+        } ]
+      }, {
+        "title": "Medications",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: Unknown</p><div><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: Unknown</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:357a859f-0fb1-4991-bbb4-6848672b5052"
+        }, {
+          "reference": "urn:uuid:e8372d8e-339c-4344-9b9f-544ab163c74c"
+        }, {
+          "reference": "urn:uuid:37178c2c-3914-4371-9774-bd6795913475"
+        }, {
+          "reference": "urn:uuid:d77a2169-7678-4a6c-9020-10dc4d3f943c"
+        }, {
+          "reference": "urn:uuid:65a54998-c0c9-4146-a7c4-580e294c52ea"
+        } ]
+      }, {
+        "title": "Immunizations",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11369-6",
+            "display": "History of Immunization note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "unavailable",
+            "display": "Unavailable"
+          } ]
+        }
+      }, {
+        "title": "Results",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "30954-2",
+            "display": "Relevant diagnostic tests/laboratory data note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:f36d6e38-8c46-4a4b-a95e-16827fdb917b"
+        }, {
+          "reference": "urn:uuid:12ca124a-9dec-4bd9-b542-78a21109d959"
+        } ]
+      }, {
+        "title": "Procedures",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "47519-4",
+            "display": "History of Procedures Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "notstarted",
+            "display": "Not Started"
+          } ]
+        }
+      }, {
+        "title": "Medical Devices",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "46264-8",
+            "display": "History of medical device use"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:09be70c9-f6b2-49c4-95b9-c0ac008adfa1"
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "45be1d3e-150c-497a-9b1d-8c713cea433d",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Anna Nas</div>"
+      },
+      "identifier": [ {
+        "system": "urn:oid:2.16.578.1.12.4.1.4.1",
+        "value": "04679041601"
+      } ],
+      "name": [ {
+        "text": "Anna Nas"
+      } ],
+      "gender": "female",
+      "birthDate": "1990-02-04"
+    }
+  }, {
+    "fullUrl": "urn:uuid:357a859f-0fb1-4991-bbb4-6848672b5052",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "357a859f-0fb1-4991-bbb4-6848672b5052",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:7dfd1724-3106-472d-9a04-afdc17caf66e"
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:7dfd1724-3106-472d-9a04-afdc17caf66e",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "7dfd1724-3106-472d-9a04-afdc17caf66e",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "N01BB51"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "294914"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:e8372d8e-339c-4344-9b9f-544ab163c74c",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "e8372d8e-339c-4344-9b9f-544ab163c74c",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:d288bafc-113f-459e-a0c5-9e4a38c44c11"
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:d288bafc-113f-459e-a0c5-9e4a38c44c11",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "d288bafc-113f-459e-a0c5-9e4a38c44c11",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "J01EA01"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Trimetoprim tab 160 mg"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "072900"
+      } ],
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "421026006",
+          "display": "Oral tablet"
+        } ]
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:37178c2c-3914-4371-9774-bd6795913475",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "37178c2c-3914-4371-9774-bd6795913475",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:ab9eb8ef-1c6e-4768-9cab-be7a3cf94b42"
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:ab9eb8ef-1c6e-4768-9cab-be7a3cf94b42",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "ab9eb8ef-1c6e-4768-9cab-be7a3cf94b42",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "N07BC02"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Metadon Nordic Drugs mikst oppl 45 mg/flaske"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "578308"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:d77a2169-7678-4a6c-9020-10dc4d3f943c",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "d77a2169-7678-4a6c-9020-10dc4d3f943c",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:7e9c95bb-164a-45a4-994c-f96924e6ff5e"
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:7e9c95bb-164a-45a4-994c-f96924e6ff5e",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "7e9c95bb-164a-45a4-994c-f96924e6ff5e",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "V03AE09"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Veltassa pulv til mikst, susp 8,4 g"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "578950"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:65a54998-c0c9-4146-a7c4-580e294c52ea",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "65a54998-c0c9-4146-a7c4-580e294c52ea",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:8a4224e6-c848-4dba-a8b2-8c9e09468c19"
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:8a4224e6-c848-4dba-a8b2-8c9e09468c19",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "8a4224e6-c848-4dba-a8b2-8c9e09468c19",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "C09DX01"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "527395"
+      } ],
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "421026006",
+          "display": "Oral tablet"
+        } ]
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:effdf73a-c07c-4b0d-9984-d0860349b55a",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "effdf73a-c07c-4b0d-9984-d0860349b55a",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "low",
+      "patient": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "note": [ {
+        "text": "Registrert reaksjon knyttet til Metoprolol. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "39579001",
+            "display": "Anaphylaxis"
+          } ]
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:138fc355-2425-474b-b37c-5d7a7da57143",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "138fc355-2425-474b-b37c-5d7a7da57143",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01AA10",
+          "display": "Penimepicycline"
+        } ]
+      },
+      "patient": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "note": [ {
+        "text": "Registrert reaksjon knyttet til Penimepisyklin. Pasienten følges opp ved behandling."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:ddd9e0d5-4103-4a62-925e-8f20a315fac2",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "ddd9e0d5-4103-4a62-925e-8f20a315fac2",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01CA04",
+          "display": "Amoxicillin"
+        } ]
+      },
+      "patient": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "recordedDate": "2026-10-03T10:30:00+02:00"
+    }
+  }, {
+    "fullUrl": "urn:uuid:82416af0-b03e-4eec-a7d7-19a952abea5e",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "82416af0-b03e-4eec-a7d7-19a952abea5e",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "low",
+      "patient": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "note": [ {
+        "text": "Registrert reaksjon knyttet til Cefiksim. Pasienten følges opp ved behandling."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:d9f6041e-cee0-4289-b48d-4597187e35fe",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "d9f6041e-cee0-4289-b48d-4597187e35fe",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "low",
+      "patient": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "recordedDate": "2026-10-03T10:30:00+02:00"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f2490a30-bb60-4938-b605-ac4388a0db5e",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "f2490a30-bb60-4938-b605-ac4388a0db5e",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> E11 (E11)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "E11"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "onsetDateTime": "2019-09-12T00:00:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ],
+      "note": [ {
+        "text": "Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:e4cb534c-116a-4618-a427-403b9215ff37",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "e4cb534c-116a-4618-a427-403b9215ff37",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2022-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "F20"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "onsetDateTime": "2022-09-12T00:00:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ],
+      "note": [ {
+        "text": "Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:2d96ace2-9996-46b2-922f-8396a46b9470",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "2d96ace2-9996-46b2-922f-8396a46b9470",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "I10"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:c36e6fa7-e98c-4b0f-91b9-5b623927a8e0",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "c36e6fa7-e98c-4b0f-91b9-5b623927a8e0",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "I25"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "onsetDateTime": "2020-09-12T00:00:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ],
+      "note": [ {
+        "text": "Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:96a892a1-6864-4875-a8f0-774176dc5eb1",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "96a892a1-6864-4875-a8f0-774176dc5eb1",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J44 (J44)</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Annen kronisk obstruktiv lungesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "inactive",
+          "display": "Inactive"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "J44"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ],
+      "note": [ {
+        "text": "Annen kronisk obstruktiv lungesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:09be70c9-f6b2-49c4-95b9-c0ac008adfa1",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "09be70c9-f6b2-49c4-95b9-c0ac008adfa1",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "10",
+            "display": "Implantert hjertestarter (ICD)"
+          } ],
+          "text": "Implantert hjertestarter (ICD)"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:f36d6e38-8c46-4a4b-a95e-16827fdb917b",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "f36d6e38-8c46-4a4b-a95e-16827fdb917b",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "B-Hemoglobin"
+      },
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:12ca124a-9dec-4bd9-b542-78a21109d959"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:12ca124a-9dec-4bd9-b542-78a21109d959",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "12ca124a-9dec-4bd9-b542-78a21109d959",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 140,
+        "unit": "g/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/L"
+      }
+    }
+  } ]
+}

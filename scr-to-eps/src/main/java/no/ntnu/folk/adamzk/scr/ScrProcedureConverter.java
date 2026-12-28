@@ -1,5 +1,4 @@
 package no.ntnu.folk.adamzk.scr;
-import java.util.Objects;
 
 import org.hl7.fhir.r4.model.CodeableConcept;
 import org.hl7.fhir.r4.model.Coding;
@@ -72,8 +71,8 @@ public class ScrProcedureConverter {
         // code needs terminology mapping
         epsProcedure.setCode(new CodeableConcept().setCoding(
                 scrProcedure.getCode().getCoding().stream()
-                        .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode()))
-                        .filter(Objects::nonNull)
+                        .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                                "Procedure " + scrProcedure.getId()))
                         .toList()
         ));
 

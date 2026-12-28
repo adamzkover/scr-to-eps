@@ -1,0 +1,914 @@
+{
+  "resourceType": "Bundle",
+  "id": "329f1184-c47f-4599-97b5-64f1adeec31f",
+  "meta": {
+    "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
+  },
+  "identifier": {
+    "system": "urn:ietf:rfc:3986",
+    "value": "urn:uuid:329f1184-c47f-4599-97b5-64f1adeec31f"
+  },
+  "type": "document",
+  "timestamp": "2026-12-28T14:06:32.029+01:00",
+  "entry": [ {
+    "fullUrl": "urn:uuid:b7a4b7de-4ae1-44c6-8337-397ec2caadf5",
+    "resource": {
+      "resourceType": "Composition",
+      "id": "b7a4b7de-4ae1-44c6-8337-397ec2caadf5",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">EPS Composition</div>"
+      },
+      "identifier": {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:b7a4b7de-4ae1-44c6-8337-397ec2caadf5"
+      },
+      "status": "final",
+      "type": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "60591-5",
+          "display": "Patient summary Document"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "date": "2026-12-28T14:06:32+01:00",
+      "author": [ {
+        "display": "SCR-to-EPS"
+      } ],
+      "title": "European Patient Summary",
+      "section": [ {
+        "title": "Problem List",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11450-4",
+            "display": "Problem list - Reported"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "notstarted",
+            "display": "Not Started"
+          } ]
+        }
+      }, {
+        "title": "Allergies",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "48765-2",
+            "display": "Allergies and adverse reactions Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:81ed8661-9374-4532-86ef-a7b89000299e"
+        }, {
+          "reference": "urn:uuid:cb5b739d-9e05-421a-ad93-a56b93f912f2"
+        }, {
+          "reference": "urn:uuid:01131c99-b80c-4b72-9020-bea122f686e9"
+        }, {
+          "reference": "urn:uuid:cb709cb0-5e05-4811-875d-719a0af3bda0"
+        } ]
+      }, {
+        "title": "Medications",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: Unknown</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:fa5125d6-09e7-4dd2-ba4c-45a69cc1a257"
+        } ]
+      }, {
+        "title": "Immunizations",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11369-6",
+            "display": "History of Immunization note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "unavailable",
+            "display": "Unavailable"
+          } ]
+        }
+      }, {
+        "title": "Results",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "30954-2",
+            "display": "Relevant diagnostic tests/laboratory data note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Note:</strong> B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:26a488b9-8183-45e0-92d8-c0dcb39b1f1f"
+        }, {
+          "reference": "urn:uuid:c4c100f2-1198-4cea-92f2-8692cffc9f1f"
+        }, {
+          "reference": "urn:uuid:a98850fe-5f90-4833-b26b-4479230d1ceb"
+        }, {
+          "reference": "urn:uuid:905112ec-5608-48be-ba48-9ac517efb344"
+        }, {
+          "reference": "urn:uuid:21ccd21a-129e-4861-99b1-0338bb3923f0"
+        }, {
+          "reference": "urn:uuid:ce86550c-9906-47ec-b6df-d6d60ddb3682"
+        }, {
+          "reference": "urn:uuid:d747928f-8a7f-4cca-b568-7ae581da9f4d"
+        }, {
+          "reference": "urn:uuid:8c957277-e55a-411a-ba38-8be62173d1c7"
+        } ]
+      }, {
+        "title": "Procedures",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "47519-4",
+            "display": "History of Procedures Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Renal dialysis (265764009)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:f8000663-a016-463e-bf49-2e03029f54b9"
+        } ]
+      }, {
+        "title": "Medical Devices",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "46264-8",
+            "display": "History of medical device use"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
+        },
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "notstarted",
+            "display": "Not Started"
+          } ]
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "188e9e21-7376-48f9-bcbe-79e867a27e5c",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Tore Tang</div>"
+      },
+      "identifier": [ {
+        "system": "urn:oid:2.16.578.1.12.4.1.4.1",
+        "value": "06768025787"
+      } ],
+      "name": [ {
+        "text": "Tore Tang"
+      } ],
+      "gender": "male",
+      "birthDate": "1980-11-06"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fa5125d6-09e7-4dd2-ba4c-45a69cc1a257",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "fa5125d6-09e7-4dd2-ba4c-45a69cc1a257",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:c21d104c-b6c2-4417-bb6e-b72add0f454d"
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "effectiveDateTime": "2026-12-28T14:06:32+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:c21d104c-b6c2-4417-bb6e-b72add0f454d",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "c21d104c-b6c2-4417-bb6e-b72add0f454d",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "L01EK01"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Inlyta tab 1 mg"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "414726"
+      } ],
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "421026006",
+          "display": "Oral tablet"
+        } ]
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:81ed8661-9374-4532-86ef-a7b89000299e",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "81ed8661-9374-4532-86ef-a7b89000299e",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "patient": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "note": [ {
+        "text": "Registrert reaksjon knyttet til Metoprolol. Pasienten følges opp ved behandling."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:cb5b739d-9e05-421a-ad93-a56b93f912f2",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "cb5b739d-9e05-421a-ad93-a56b93f912f2",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01AA10",
+          "display": "Penimepicycline"
+        } ]
+      },
+      "patient": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "39579001",
+            "display": "Anaphylaxis"
+          } ]
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:01131c99-b80c-4b72-9020-bea122f686e9",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "01131c99-b80c-4b72-9020-bea122f686e9",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01CA04",
+          "display": "Amoxicillin"
+        } ]
+      },
+      "patient": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "note": [ {
+        "text": "Registrert reaksjon knyttet til Amoksicillin. Pasienten følges opp ved behandling."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:cb709cb0-5e05-4811-875d-719a0af3bda0",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "cb709cb0-5e05-4811-875d-719a0af3bda0",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "high",
+      "patient": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00"
+    }
+  }, {
+    "fullUrl": "urn:uuid:26a488b9-8183-45e0-92d8-c0dcb39b1f1f",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "26a488b9-8183-45e0-92d8-c0dcb39b1f1f",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "B-Hemoglobin"
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:21ccd21a-129e-4861-99b1-0338bb3923f0"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:c4c100f2-1198-4cea-92f2-8692cffc9f1f",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "c4c100f2-1198-4cea-92f2-8692cffc9f1f",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "B-Glukose"
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:ce86550c-9906-47ec-b6df-d6d60ddb3682"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:a98850fe-5f90-4833-b26b-4479230d1ceb",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "a98850fe-5f90-4833-b26b-4479230d1ceb",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "P-CRP"
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:d747928f-8a7f-4cca-b568-7ae581da9f4d"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:905112ec-5608-48be-ba48-9ac517efb344",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "905112ec-5608-48be-ba48-9ac517efb344",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "Nyre-estimert GFR (ikke-justert)"
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:8c957277-e55a-411a-ba38-8be62173d1c7"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:21ccd21a-129e-4861-99b1-0338bb3923f0",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "21ccd21a-129e-4861-99b1-0338bb3923f0",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Note:</strong> B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 140,
+        "unit": "g/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/L"
+      },
+      "note": [ {
+        "text": "B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:ce86550c-9906-47ec-b6df-d6d60ddb3682",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "ce86550c-9906-47ec-b6df-d6d60ddb3682",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 5.8,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:d747928f-8a7f-4cca-b568-7ae581da9f4d",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "d747928f-8a7f-4cca-b568-7ae581da9f4d",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 8,
+        "unit": "mg/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
+      "note": [ {
+        "text": "P-CRP kontrolleres ved neste planlagte kliniske oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:8c957277-e55a-411a-ba38-8be62173d1c7",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "8c957277-e55a-411a-ba38-8be62173d1c7",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "69405-9",
+          "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 72,
+        "unit": "mL/min",
+        "system": "http://unitsofmeasure.org",
+        "code": "mL/min"
+      },
+      "note": [ {
+        "text": "Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:f8000663-a016-463e-bf49-2e03029f54b9",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "f8000663-a016-463e-bf49-2e03029f54b9",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Renal dialysis (265764009)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p></div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded",
+        "valueDateTime": "2026-10-03T10:30:00+02:00"
+      } ],
+      "status": "completed",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "71388002",
+          "display": "Procedure"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "265764009",
+          "display": "Renal dialysis"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+      },
+      "performedDateTime": "2026-09-20T09:15:00+02:00"
+    }
+  } ]
+}

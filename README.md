@@ -45,6 +45,10 @@ The `FHIR_VALIDATOR_JAR` environment variable should be set to the location of t
 The EPS implementation guide is specified in the `-ig` parameter with a fixed version.
 The validator downloads the IG and its dependencies and installs them to the local FHIR package cache.
 
+```sh
+java -jar $FHIR_VALIDATOR_JAR -version 4.0.1 -ig 'hl7.fhir.eu.eps#1.0.0-ballot' sample-data/patient-2/output-eps/eps.json
+```
+
 ## Validation of SCR
 
 Profiles are available on Simplifier: <https://simplifier.net/kjernejournalr4>.

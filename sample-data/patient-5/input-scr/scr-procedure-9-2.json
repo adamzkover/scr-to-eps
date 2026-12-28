@@ -1,0 +1,85 @@
+{
+  "resourceType": "Procedure",
+  "id": "24357d05-f9c6-44fa-a92b-f109a99049bf",
+  "meta": {
+    "profile": [
+      "http://nhn.no/kj/fhir/StructureDefinition/KjProcedure"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjRecordedDateTime",
+      "valueDateTime": "2026-10-03T10:30:00+02:00"
+    },
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjSourceOfInformation",
+      "valueCoding": {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/SourceOfInformation",
+        "code": "2",
+        "display": "Observert av registrerende helsepersonell"
+      }
+    }
+  ],
+  "status": "completed",
+  "category": {
+    "coding": [
+      {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/SubcategoriesOfCriticalInformation",
+        "code": "6",
+        "display": "Behandling"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/OngoingTreatment",
+        "code": "9",
+        "display": "Pågående poliklinisk behandling - smerteklinikk"
+      }
+    ],
+    "text": "Pågående poliklinisk behandling - smerteklinikk"
+  },
+  "subject": {
+    "reference": "Patient/patient-5"
+  },
+  "recorder": {
+    "reference": "#recorderRef"
+  },
+  "note": [
+    {
+      "text": "Oppfølging av pågående poliklinisk behandling - smerteklinikk er planlagt og dokumentert."
+    }
+  ]
+}

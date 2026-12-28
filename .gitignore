@@ -1,2 +1,3 @@
-/implementation-guides/*
-!/implementation-guides/.gitkeep
+/implementation-guides/scr-profiles
+/implementation-guides/scr-terminology
+/sample-data/fest/fest251.xml

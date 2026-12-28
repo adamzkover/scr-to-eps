@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Resept xmlns="http://www.kith.no/xmlstds/eresept/m1/2013-10-08" xmlns:fs="http://www.kith.no/xmlstds/eresept/forskrivning/2013-10-08">
+  <Forskrivningsdato>2026-10-03</Forskrivningsdato>
+  <Utloper>2027-10-03</Utloper>
+  <ReseptDokLegemiddel>
+    <Varegruppekode DN="Legemiddel" V="L" />
+    <Antall>1</Antall>
+    <Mengde V="50" U="stk" />
+    <fs:Forskrivning>
+      <fs:Bruksomrade>MOT HYDROKORTISON</fs:Bruksomrade>
+      <fs:DosVeiledEnkel>En dose daglig etter behandlingsplan</fs:DosVeiledEnkel>
+      <fs:Bruk DN="Fast" V="1" />
+      <fs:Dosering>
+        <fs:Starttidspunkt V="2026-10-03" />
+        <fs:DoseFastTidspunkt>
+          <fs:Mengde V="1" U="tablett" />
+          <fs:Intervall V="1" U="Døgn" />
+          <fs:Tidsomrade DN="Morgen" V="1" />
+        </fs:DoseFastTidspunkt>
+      </fs:Dosering>
+      <fs:Legemiddelpakning>
+        <fs:Atc V="H02AB09" S="2.16.578.1.12.4.1.1.7180" DN="Hydrokortison" />
+        <fs:NavnFormStyrke>Plenadren tab modif frisetting 20 mg</fs:NavnFormStyrke>
+        <fs:Reseptgruppe V="C" DN="Reseptgruppe C" />
+        <fs:LegemiddelformKort V="449" S="2.16.578.1.12.4.1.1.7448" DN="Tablett med modifisert frisetting" />
+        <fs:Varenr>424199</fs:Varenr>
+      </fs:Legemiddelpakning>
+    </fs:Forskrivning>
+  </ReseptDokLegemiddel>
+  <OppdatertFest>2026-10-03T10:30:00</OppdatertFest>
+</Resept>

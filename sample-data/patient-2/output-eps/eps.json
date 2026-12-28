@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "4d2fbf27-d368-4333-8f4f-6f6ea6b5b051",
+  "id": "9f158f45-7ede-433a-9d1e-e9fa4924ed7c",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:4d2fbf27-d368-4333-8f4f-6f6ea6b5b051"
+    "value": "urn:uuid:9f158f45-7ede-433a-9d1e-e9fa4924ed7c"
   },
   "type": "document",
-  "timestamp": "2026-12-26T22:01:34.818+01:00",
+  "timestamp": "2026-12-28T14:05:58.605+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:f5006f58-ab03-4aaf-9b14-71b525ef261b",
+    "fullUrl": "urn:uuid:5bc3635c-d450-4516-992d-e92309a85bc8",
     "resource": {
       "resourceType": "Composition",
-      "id": "f5006f58-ab03-4aaf-9b14-71b525ef261b",
+      "id": "5bc3635c-d450-4516-992d-e92309a85bc8",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:f5006f58-ab03-4aaf-9b14-71b525ef261b"
+        "value": "urn:uuid:5bc3635c-d450-4516-992d-e92309a85bc8"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
       },
-      "date": "2026-12-26T22:01:34+01:00",
+      "date": "2026-12-28T14:05:58+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -53,10 +53,14 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2016-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Moderate allergisk astma med periodiske eksaserbasjoner ved pollen og treningsutloste symptomer. Stabil med inhalert kortison og behovsstyrt beta-2-agonist.</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> E11 (E11)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J44 (J44)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:a304d9f9-0f8a-4ec2-959c-ff2683ea6605"
+          "reference": "urn:uuid:4993cb7a-ad0f-4a53-9738-557c090d2e04"
+        }, {
+          "reference": "urn:uuid:2129e23d-0cb1-40f3-8b96-2eb06f5d16ae"
+        }, {
+          "reference": "urn:uuid:476297d5-5a1b-4e6b-a316-53a4e7a2813a"
         } ]
       }, {
         "title": "Allergies",
@@ -69,10 +73,14 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2023-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:2af2911d-5499-461c-8867-655302dfd5c3"
+          "reference": "urn:uuid:f569c7c4-3be3-404a-9340-ab5832c17fe3"
+        }, {
+          "reference": "urn:uuid:96f2a5bd-52eb-4823-bc9d-bd12989ac9c5"
+        }, {
+          "reference": "urn:uuid:4dd74749-1ff5-4d0b-bf95-2b549864c056"
         } ]
       }, {
         "title": "Medications",
@@ -85,10 +93,16 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 372584000 (Atorvastatin 20 mg oral tablet)</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: Unknown</p><div><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: Unknown</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:edec58cc-9bea-4f15-beef-e55cd00d3720"
+          "reference": "urn:uuid:0d630401-1374-4b1b-80c0-3d302762f5ac"
+        }, {
+          "reference": "urn:uuid:bd1a64e1-b5a7-4052-9c10-946195b121ec"
+        }, {
+          "reference": "urn:uuid:dd17d30c-5223-40c0-b445-6b6c89786532"
+        }, {
+          "reference": "urn:uuid:08d93a43-24f3-4701-b8cc-ea434b0a60bc"
         } ]
       }, {
         "title": "Immunizations",
@@ -121,12 +135,24 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Hemoglobin A1c (Laboratory report (11502-2))</p><p><strong>Note:</strong> Analysen er godkjent (A), Ingen tekniske avvik</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin A1c (4548-4)</p><p><strong>Effective:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Performer:</strong> #performerRef</p><p><strong>Value:</strong> 48; mmol/mol</p><p><strong>Interpretation:</strong> Over behandlingsmal</p><p><strong>Note:</strong> Kontroller ved tre måneders intervall; vurder medisinsk oppfølging dersom verdi er vedvarende forhøyet.</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:2f05eb67-9f7f-43ec-b8ab-92ce0d40ca52"
+          "reference": "urn:uuid:05f9bec1-1a68-4a87-b875-e8c340f4b30f"
         }, {
-          "reference": "urn:uuid:c3d82c21-bc93-4d5d-9238-58cd7d9dc012"
+          "reference": "urn:uuid:125a4e4b-7aed-48b8-9e92-f3dffd9f9f3b"
+        }, {
+          "reference": "urn:uuid:7f6d6661-6762-4307-a05a-2be63be77e51"
+        }, {
+          "reference": "urn:uuid:1b1a6fa7-aa14-40a1-b998-7f71e083a632"
+        }, {
+          "reference": "urn:uuid:29bf1ce1-cab6-4e28-83cc-c3adb4672fcd"
+        }, {
+          "reference": "urn:uuid:d9985bb4-c470-4acc-8138-77ee7c9c942b"
+        }, {
+          "reference": "urn:uuid:36d7a206-50e1-4336-8b2e-328aec47ef77"
+        }, {
+          "reference": "urn:uuid:31a4480a-c9a6-4960-864f-32cd05b4a1a2"
         } ]
       }, {
         "title": "Procedures",
@@ -139,11 +165,15 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2023-11-01T00:00:00+01:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Deltar i legemiddelassistert rehabilitering med depotbuprenorfin gjennom kommunal lavterskeltilbud. Ukentlige kontroller og kontinuerlig oppfølging av rusavhengighetsteam.</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This section is empty.</div>"
         },
-        "entry": [ {
-          "reference": "urn:uuid:542656fe-0168-471e-b2a1-46c3f9130ca8"
-        } ]
+        "emptyReason": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+            "code": "notstarted",
+            "display": "Not Started"
+          } ]
+        }
       }, {
         "title": "Medical Devices",
         "code": {
@@ -155,18 +185,26 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Device:</strong> Totalprotese i høyre hofte (Kunstig hofteledd (12))</p><p><strong>Body site:</strong> Right hip joint (449611000)</p><p><strong>Note:</strong> Proteseområdet er symptomfritt. Ingen tegn til loosening eller infektion ved siste kontroll.</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronar stent (13))</p></div><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Ortopedisk protese eller implantat (Ortopedisk protese eller implantat (19))</p><p><strong>Note:</strong> Ortopedisk protese eller implantat kontrolleres ved oppfølging.</p></div><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Veneport (30))</p></div><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (Pacemaker (9))</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:fc236b63-601c-4557-89c5-bbd2ceb126ec"
+          "reference": "urn:uuid:5eff9b15-7b0f-45ea-b535-6a450ea3beee"
+        }, {
+          "reference": "urn:uuid:5ff0913e-0613-4683-b8ba-2303290099be"
+        }, {
+          "reference": "urn:uuid:2ae09605-8437-43f9-afb9-87c0e6229273"
+        }, {
+          "reference": "urn:uuid:a73e4038-2dee-4aeb-8390-b6d3322df999"
+        }, {
+          "reference": "urn:uuid:26097cf0-7309-4c59-aff4-cadb72488c8f"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f",
+    "fullUrl": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237",
     "resource": {
       "resourceType": "Patient",
-      "id": "3d14793d-81f8-431a-b201-0a450bb5906f",
+      "id": "8c5754b6-71de-4728-bb57-a8398db94237",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -185,34 +223,34 @@
       "birthDate": "1972-10-22"
     }
   }, {
-    "fullUrl": "urn:uuid:edec58cc-9bea-4f15-beef-e55cd00d3720",
+    "fullUrl": "urn:uuid:0d630401-1374-4b1b-80c0-3d302762f5ac",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "edec58cc-9bea-4f15-beef-e55cd00d3720",
+      "id": "0d630401-1374-4b1b-80c0-3d302762f5ac",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 372584000 (Atorvastatin 20 mg oral tablet)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: Unknown</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:acb5855f-3dd8-42c8-9813-6d69874c19f2"
+        "reference": "urn:uuid:63717549-1f8f-4c1d-a02a-af73d6703a5e"
       },
       "subject": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
       },
-      "effectiveDateTime": "2026-12-26T22:01:35+01:00",
+      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
       "dosage": [ {
-        "text": "1 tablett om kvelden daglig"
+        "text": "En dose daglig etter behandlingsplan"
       }, {
         "timing": {
           "repeat": {
             "boundsPeriod": {
-              "start": "2024-02-20"
+              "start": "2026-10-03"
             },
-            "when": [ "EVE" ]
+            "when": [ "MORN" ]
           }
         },
         "doseAndRate": [ {
@@ -232,16 +270,99 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:acb5855f-3dd8-42c8-9813-6d69874c19f2",
+    "fullUrl": "urn:uuid:63717549-1f8f-4c1d-a02a-af73d6703a5e",
     "resource": {
       "resourceType": "Medication",
-      "id": "acb5855f-3dd8-42c8-9813-6d69874c19f2",
+      "id": "63717549-1f8f-4c1d-a02a-af73d6703a5e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 372584000 (Atorvastatin 20 mg oral tablet)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "G04BE09"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Vardenafil Krka tab 20 mg"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "390634"
+      } ],
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "421026006",
+          "display": "Oral tablet"
+        } ]
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:bd1a64e1-b5a7-4052-9c10-946195b121ec",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "bd1a64e1-b5a7-4052-9c10-946195b121ec",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:a761d284-2cfc-47da-8ada-348e389a64dd"
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:a761d284-2cfc-47da-8ada-348e389a64dd",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "a761d284-2cfc-47da-8ada-348e389a64dd",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: Unknown</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -253,19 +374,12 @@
         }
       }, {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
-        "valueString": "Atorvastatin tab 20 mg"
+        "valueString": "Atorvastatin xiromed tab 20 mg"
       } ],
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
-        "value": "230540"
+        "value": "399997"
       } ],
-      "code": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "372584000",
-          "display": "Atorvastatin 20 mg oral tablet"
-        } ]
-      },
       "form": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -275,16 +389,168 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:2af2911d-5499-461c-8867-655302dfd5c3",
+    "fullUrl": "urn:uuid:dd17d30c-5223-40c0-b445-6b6c89786532",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "dd17d30c-5223-40c0-b445-6b6c89786532",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:fb5cb4cb-0ca7-4358-b1a9-e653392e6d89"
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:fb5cb4cb-0ca7-4358-b1a9-e653392e6d89",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "fb5cb4cb-0ca7-4358-b1a9-e653392e6d89",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "J07BX04"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Qdenga pulv+væske til inj oppl"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "596883"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:08d93a43-24f3-4701-b8cc-ea434b0a60bc",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "08d93a43-24f3-4701-b8cc-ea434b0a60bc",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:ea426dd6-5cb0-416a-9586-15df5b111d77"
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
+      "dosage": [ {
+        "text": "En dose daglig etter behandlingsplan"
+      }, {
+        "timing": {
+          "repeat": {
+            "boundsPeriod": {
+              "start": "2026-10-03"
+            },
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "{tbl}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tbl}"
+          },
+          "rateQuantity": {
+            "value": 1,
+            "unit": "d",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:ea426dd6-5cb0-416a-9586-15df5b111d77",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "ea426dd6-5cb0-416a-9586-15df5b111d77",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: Unknown</p></div>"
+      },
+      "extension": [ {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "V04CL"
+          } ]
+        }
+      }, {
+        "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
+        "valueString": "Alyostal hundegress oppl til prikktest 100 RI/ml"
+      } ],
+      "identifier": [ {
+        "system": "https://farmalogg.no/varenummer",
+        "value": "272135"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:f569c7c4-3be3-404a-9340-ab5832c17fe3",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "2af2911d-5499-461c-8867-655302dfd5c3",
+      "id": "f569c7c4-3be3-404a-9340-ab5832c17fe3",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2023-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -302,6 +568,43 @@
       },
       "category": [ "medication" ],
       "criticality": "high",
+      "patient": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "note": [ {
+        "text": "Registrert reaksjon knyttet til Metoprolol. Pasienten følges opp ved behandling."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:96f2a5bd-52eb-4823-bc9d-bd12989ac9c5",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "96f2a5bd-52eb-4823-bc9d-bd12989ac9c5",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "low",
       "code": {
         "coding": [ {
           "system": "http://www.whocc.no/atc",
@@ -310,12 +613,46 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
       },
-      "onsetDateTime": "2023-05-14T09:30:00+02:00",
-      "recordedDate": "2023-05-14T09:30:00+02:00",
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4dd74749-1ff5-4d0b-bf95-2b549864c056",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "4dd74749-1ff5-4d0b-bf95-2b549864c056",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ "medication" ],
+      "criticality": "low",
+      "patient": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "onsetDateTime": "2024-05-14T09:30:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
-        "text": "Utviklet generell urtikaria og pustevansker innen tretti minutter etter amoxicillinbehandling for akutt tonsillitt."
+        "text": "Registrert reaksjon knyttet til Acetylsalisylsyre. Pasienten følges opp ved behandling."
       } ],
       "reaction": [ {
         "manifestation": [ {
@@ -328,16 +665,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a304d9f9-0f8a-4ec2-959c-ff2683ea6605",
+    "fullUrl": "urn:uuid:4993cb7a-ad0f-4a53-9738-557c090d2e04",
     "resource": {
       "resourceType": "Condition",
-      "id": "a304d9f9-0f8a-4ec2-959c-ff2683ea6605",
+      "id": "4993cb7a-ad0f-4a53-9738-557c090d2e04",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2016-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Moderate allergisk astma med periodiske eksaserbasjoner ved pollen og treningsutloste symptomer. Stabil med inhalert kortison og behovsstyrt beta-2-agonist.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> E11 (E11)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -363,49 +700,193 @@
       "code": {
         "coding": [ {
           "system": "http://hl7.org/fhir/sid/icd-10",
-          "code": "J45"
+          "code": "E11"
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
       },
-      "onsetDateTime": "2016-09-12T00:00:00+02:00",
-      "recordedDate": "2024-02-20T14:15:00+01:00",
+      "onsetDateTime": "2020-09-12T00:00:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ],
       "note": [ {
-        "text": "Moderate allergisk astma med periodiske eksaserbasjoner ved pollen og treningsutloste symptomer. Stabil med inhalert kortison og behovsstyrt beta-2-agonist."
+        "text": "Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov."
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:fc236b63-601c-4557-89c5-bbd2ceb126ec",
+    "fullUrl": "urn:uuid:2129e23d-0cb1-40f3-8b96-2eb06f5d16ae",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "2129e23d-0cb1-40f3-8b96-2eb06f5d16ae",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "I10"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "onsetDateTime": "2018-09-12T00:00:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ],
+      "note": [ {
+        "text": "Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:476297d5-5a1b-4e6b-a316-53a4e7a2813a",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "476297d5-5a1b-4e6b-a316-53a4e7a2813a",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J44 (J44)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p></div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "J44"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "onsetDateTime": "2019-09-12T00:00:00+02:00",
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "evidence": [ {
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
+            "code": "8",
+            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
+          } ]
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:5eff9b15-7b0f-45ea-b535-6a450ea3beee",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "fc236b63-601c-4557-89c5-bbd2ceb126ec",
+      "id": "5eff9b15-7b0f-45ea-b535-6a450ea3beee",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Device:</strong> Totalprotese i høyre hofte (Kunstig hofteledd (12))</p><p><strong>Body site:</strong> Right hip joint (449611000)</p><p><strong>Note:</strong> Proteseområdet er symptomfritt. Ingen tegn til loosening eller infektion ved siste kontroll.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
         "status": "active",
         "type": {
           "coding": [ {
             "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
-            "code": "12",
-            "display": "Kunstig hofteledd"
+            "code": "10",
+            "display": "Implantert hjertestarter (ICD)"
           } ],
-          "text": "Totalprotese i høyre hofte"
+          "text": "Implantert hjertestarter (ICD)"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
         },
-        "note": [ {
-          "text": "Zweymuller cementfri totalprotese, innoperert ved Haukeland Universitetssjukehus"
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
         } ]
       } ],
-      "status": "active",
+      "status": "completed",
       "subject": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
       },
       "timingPeriod": {
         "extension": [ {
@@ -413,39 +894,312 @@
           "valueCode": "unknown"
         } ]
       },
-      "recordedOn": "2024-02-20T14:15:00+01:00",
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
       "device": {
         "reference": "#deviceRef"
       },
-      "bodySite": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "449611000",
-          "display": "Right hip joint"
-        } ]
-      },
       "note": [ {
-        "text": "Proteseområdet er symptomfritt. Ingen tegn til loosening eller infektion ved siste kontroll."
+        "text": "Implantert hjertestarter (ICD) kontrolleres ved oppfølging."
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:2f05eb67-9f7f-43ec-b8ab-92ce0d40ca52",
+    "fullUrl": "urn:uuid:5ff0913e-0613-4683-b8ba-2303290099be",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "5ff0913e-0613-4683-b8ba-2303290099be",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronar stent (13))</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "13",
+            "display": "Coronar stent"
+          } ],
+          "text": "Coronar stent"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "completed",
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:2ae09605-8437-43f9-afb9-87c0e6229273",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "2ae09605-8437-43f9-afb9-87c0e6229273",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Ortopedisk protese eller implantat (Ortopedisk protese eller implantat (19))</p><p><strong>Note:</strong> Ortopedisk protese eller implantat kontrolleres ved oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "19",
+            "display": "Ortopedisk protese eller implantat"
+          } ],
+          "text": "Ortopedisk protese eller implantat"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      },
+      "note": [ {
+        "text": "Ortopedisk protese eller implantat kontrolleres ved oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:a73e4038-2dee-4aeb-8390-b6d3322df999",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "a73e4038-2dee-4aeb-8390-b6d3322df999",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Veneport (30))</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "30",
+            "display": "Veneport"
+          } ],
+          "text": "Veneport"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "completed",
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:26097cf0-7309-4c59-aff4-cadb72488c8f",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "26097cf0-7309-4c59-aff4-cadb72488c8f",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (Pacemaker (9))</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "Device",
+        "id": "deviceRef",
+        "meta": {
+          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+            "code": "9",
+            "display": "Pacemaker"
+          } ],
+          "text": "Pacemaker"
+        }
+      }, {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "timingPeriod": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "recordedOn": "2026-10-03T10:30:00+02:00",
+      "source": {
+        "reference": "#recorderRef"
+      },
+      "device": {
+        "reference": "#deviceRef"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:05f9bec1-1a68-4a87-b875-e8c340f4b30f",
     "resource": {
       "resourceType": "DiagnosticReport",
-      "id": "2f05eb67-9f7f-43ec-b8ab-92ce0d40ca52",
+      "id": "05f9bec1-1a68-4a87-b875-e8c340f4b30f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Hemoglobin A1c (Laboratory report (11502-2))</p><p><strong>Note:</strong> Analysen er godkjent (A), Ingen tekniske avvik</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p></div>"
       },
-      "extension": [ {
-        "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.note",
-        "valueAnnotation": {
-          "text": "Analysen er godkjent (A), Ingen tekniske avvik"
-        }
-      } ],
       "status": "registered",
       "category": [ {
         "coding": [ {
@@ -460,10 +1214,10 @@
           "code": "11502-2",
           "display": "Laboratory report"
         } ],
-        "text": "Hemoglobin A1c"
+        "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -472,24 +1226,330 @@
         } ]
       },
       "result": [ {
-        "reference": "urn:uuid:c3d82c21-bc93-4d5d-9238-58cd7d9dc012"
+        "reference": "urn:uuid:29bf1ce1-cab6-4e28-83cc-c3adb4672fcd"
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:c3d82c21-bc93-4d5d-9238-58cd7d9dc012",
+    "fullUrl": "urn:uuid:125a4e4b-7aed-48b8-9e92-f3dffd9f9f3b",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "125a4e4b-7aed-48b8-9e92-f3dffd9f9f3b",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "B-Glukose"
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:d9985bb4-c470-4acc-8138-77ee7c9c942b"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:7f6d6661-6762-4307-a05a-2be63be77e51",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "7f6d6661-6762-4307-a05a-2be63be77e51",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "P-CRP"
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:36d7a206-50e1-4336-8b2e-328aec47ef77"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:1b1a6fa7-aa14-40a1-b998-7f71e083a632",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "1b1a6fa7-aa14-40a1-b998-7f71e083a632",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/diagnosticReport-eu-eps" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div>"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "11502-2",
+          "display": "Laboratory report"
+        } ],
+        "text": "Nyre-estimert GFR (ikke-justert)"
+      },
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "result": [ {
+        "reference": "urn:uuid:31a4480a-c9a6-4960-864f-32cd05b4a1a2"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:29bf1ce1-cab6-4e28-83cc-c3adb4672fcd",
     "resource": {
       "resourceType": "Observation",
-      "id": "c3d82c21-bc93-4d5d-9238-58cd7d9dc012",
+      "id": "29bf1ce1-cab6-4e28-83cc-c3adb4672fcd",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin A1c (4548-4)</p><p><strong>Effective:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Performer:</strong> #performerRef</p><p><strong>Value:</strong> 48; mmol/mol</p><p><strong>Interpretation:</strong> Over behandlingsmal</p><p><strong>Note:</strong> Kontroller ved tre måneders intervall; vurder medisinsk oppfølging dersom verdi er vedvarende forhøyet.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
-        "id": "performerRef",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 140,
+        "unit": "g/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/L"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:d9985bb4-c470-4acc-8138-77ee7c9c942b",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "d9985bb4-c470-4acc-8138-77ee7c9c942b",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "preliminary",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 5.8,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "note": [ {
+        "text": "B-Glukose kontrolleres ved neste planlagte kliniske oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:36d7a206-50e1-4336-8b2e-328aec47ef77",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "36d7a206-50e1-4336-8b2e-328aec47ef77",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
+        "practitioner": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "935782164"
+          },
+          "display": "Siri Fjell"
+        },
+        "organization": {
+          "identifier": {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "992188431"
+          },
+          "display": "Fjell legekontor"
+        },
+        "code": [ {
+          "coding": [ {
+            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+            "code": "LE",
+            "display": "Lege"
+          } ]
+        } ]
+      } ],
+      "status": "registered",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+      },
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
+      "performer": [ {
+        "reference": "#recorderRef"
+      } ],
+      "valueQuantity": {
+        "value": 8,
+        "unit": "mg/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
+      "note": [ {
+        "text": "P-CRP kontrolleres ved neste planlagte kliniske oppfølging."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:31a4480a-c9a6-4960-864f-32cd05b4a1a2",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "31a4480a-c9a6-4960-864f-32cd05b4a1a2",
+      "meta": {
+        "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+      },
+      "contained": [ {
+        "resourceType": "PractitionerRole",
+        "id": "recorderRef",
         "practitioner": {
           "identifier": {
             "system": "urn:oid:2.16.578.1.12.4.1.4.4",
@@ -523,69 +1583,25 @@
       "code": {
         "coding": [ {
           "system": "http://loinc.org",
-          "code": "4548-4",
-          "display": "Hemoglobin A1c"
+          "code": "69405-9",
+          "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M"
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
+        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
       },
-      "effectiveDateTime": "2024-02-20T14:15:00+01:00",
+      "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
-        "reference": "#performerRef"
+        "reference": "#recorderRef"
       } ],
       "valueQuantity": {
-        "value": 48,
-        "unit": "mmol/mol",
+        "value": 72,
+        "unit": "mL/min",
         "system": "http://unitsofmeasure.org",
-        "code": "mmol/mol"
-      },
-      "interpretation": [ {
-        "text": "Over behandlingsmal"
-      } ],
-      "note": [ {
-        "text": "Kontroller ved tre måneders intervall; vurder medisinsk oppfølging dersom verdi er vedvarende forhøyet."
-      } ]
-    }
-  }, {
-    "fullUrl": "urn:uuid:542656fe-0168-471e-b2a1-46c3f9130ca8",
-    "resource": {
-      "resourceType": "Procedure",
-      "id": "542656fe-0168-471e-b2a1-46c3f9130ca8",
-      "meta": {
-        "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
-      },
-      "text": {
-        "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2023-11-01T00:00:00+01:00</p><p><strong>Recorded date:</strong> 2024-02-20T14:15:00+01:00</p><p><strong>Note:</strong> Deltar i legemiddelassistert rehabilitering med depotbuprenorfin gjennom kommunal lavterskeltilbud. Ukentlige kontroller og kontinuerlig oppfølging av rusavhengighetsteam.</p></div>"
-      },
-      "extension": [ {
-        "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded",
-        "valueDateTime": "2024-02-20T14:15:00+01:00"
-      } ],
-      "status": "in-progress",
-      "category": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "71388002",
-          "display": "Procedure"
-        } ]
-      },
-      "code": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "266707007",
-          "display": "Drug addiction therapy"
-        } ]
-      },
-      "subject": {
-        "reference": "urn:uuid:3d14793d-81f8-431a-b201-0a450bb5906f"
-      },
-      "performedPeriod": {
-        "start": "2023-11-01T00:00:00+01:00"
+        "code": "mL/min"
       },
       "note": [ {
-        "text": "Deltar i legemiddelassistert rehabilitering med depotbuprenorfin gjennom kommunal lavterskeltilbud. Ukentlige kontroller og kontinuerlig oppfølging av rusavhengighetsteam."
+        "text": "Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
     }
   } ]

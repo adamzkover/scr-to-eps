@@ -1,0 +1,86 @@
+{
+  "resourceType": "Procedure",
+  "id": "88c69853-457c-450f-afac-a4843ad35222",
+  "meta": {
+    "profile": [
+      "http://nhn.no/kj/fhir/StructureDefinition/KjProcedure"
+    ]
+  },
+  "contained": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "recorderRef",
+      "practitioner": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+          "value": "935782164"
+        },
+        "display": "Siri Fjell"
+      },
+      "organization": {
+        "identifier": {
+          "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+          "value": "992188431"
+        },
+        "display": "Fjell legekontor"
+      },
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+              "code": "LE",
+              "display": "Lege"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjRecordedDateTime",
+      "valueDateTime": "2026-10-03T10:30:00+02:00"
+    },
+    {
+      "url": "http://nhn.no/kj/fhir/StructureDefinition/KjSourceOfInformation",
+      "valueCoding": {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/SourceOfInformation",
+        "code": "2",
+        "display": "Observert av registrerende helsepersonell"
+      }
+    }
+  ],
+  "status": "in-progress",
+  "category": {
+    "coding": [
+      {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/SubcategoriesOfCriticalInformation",
+        "code": "6",
+        "display": "Behandling"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://nhn.no/kj/fhir/CodeSystem/OngoingTreatment",
+        "code": "6",
+        "display": "LAR (Legemiddelassistert rehabilitering)"
+      }
+    ],
+    "text": "LAR (Legemiddelassistert rehabilitering)"
+  },
+  "subject": {
+    "reference": "Patient/patient-4"
+  },
+  "recorder": {
+    "reference": "#recorderRef"
+  },
+  "performedDateTime": "2026-09-20T09:15:00+02:00",
+  "note": [
+    {
+      "text": "Oppfølging av lar (legemiddelassistert rehabilitering) er planlagt og dokumentert."
+    }
+  ]
+}

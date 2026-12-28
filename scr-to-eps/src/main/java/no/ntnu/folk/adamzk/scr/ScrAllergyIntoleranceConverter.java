@@ -1,7 +1,6 @@
 package no.ntnu.folk.adamzk.scr;
 
 import java.util.List;
-import java.util.Objects;
 
 import org.hl7.fhir.r4.model.AllergyIntolerance;
 import org.hl7.fhir.r4.model.AllergyIntolerance.AllergyIntoleranceReactionComponent;
@@ -53,8 +52,8 @@ public class ScrAllergyIntoleranceConverter {
         // code has to be mapped to international codes
         epsAllergyIntolerance.setCode(new CodeableConcept().setCoding(
                 scrAllergyIntolerance.getCode().getCoding().stream()
-                        .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode()))
-                        .filter(Objects::nonNull)
+                        .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                                "AllergyIntolerance " + scrAllergyIntolerance.getId()))
                         .toList()
         ));
 
@@ -99,8 +98,8 @@ public class ScrAllergyIntoleranceConverter {
             CodeableConcept scrManifestation = scrReaction.getManifestationFirstRep();
             CodeableConcept epsManifestation = epsReaction.addManifestation();
             scrManifestation.getCoding().stream()
-                    .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode()))
-                    .filter(Objects::nonNull)
+                    .map(coding -> TerminologyService.translate(coding.getSystem(), coding.getCode(),
+                            "AllergyIntolerance " + scrAllergyIntolerance.getId() + " reaction manifestation"))
                     .forEach(epsManifestation::addCoding);
             // reaction.description can be transferred unchanged
             epsReaction.setDescription(scrReaction.getDescription());
