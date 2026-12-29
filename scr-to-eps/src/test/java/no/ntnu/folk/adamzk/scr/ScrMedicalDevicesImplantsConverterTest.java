@@ -11,6 +11,8 @@ import org.hl7.fhir.r4.model.Narrative.NarrativeStatus;
 import org.hl7.fhir.r4.model.Reference;
 import org.junit.jupiter.api.Test;
 
+import no.ntnu.folk.adamzk.scr.ScrProfiles;
+
 class ScrMedicalDevicesImplantsConverterTest {
 
     @Test
@@ -41,5 +43,35 @@ class ScrMedicalDevicesImplantsConverterTest {
         assertTrue(narrative.contains("Reason:</strong> Cardiac monitoring"), narrative);
         assertTrue(narrative.contains("Body site:</strong> Chest"), narrative);
         assertTrue(narrative.contains("Check device annually"), narrative);
+    }
+
+    @Test
+    void removesScrDeviceProfileFromContainedDevice() {
+        DeviceUseStatement source = new DeviceUseStatement();
+        source.setStatus(DeviceUseStatement.DeviceUseStatementStatus.ACTIVE);
+        source.setDevice(new Reference("#deviceRef"));
+
+        Device device = new Device();
+        device.setId("deviceRef");
+        device.getMeta().addProfile(ScrProfiles.KJ_DEVICE_PROFILE);
+        device.getMeta().addProfile("http://example.org/fhir/StructureDefinition/other-device");
+        source.addContained(device);
+
+        DeviceUseStatement converted =
+                new ScrMedicalDevicesImplantsConverter().parse(source);
+
+        Device convertedDevice =
+                (Device) converted.getContained().stream()
+                        .filter(resource -> resource instanceof Device)
+                        .findFirst()
+                        .orElseThrow();
+
+        assertTrue(convertedDevice.getMeta().getProfile().stream()
+                .noneMatch(profile -> ScrProfiles.KJ_DEVICE_PROFILE.equals(profile.getValue())));
+        assertEquals(1, convertedDevice.getMeta().getProfile().size());
+        assertEquals("http://example.org/fhir/StructureDefinition/other-device",
+                convertedDevice.getMeta().getProfile().get(0).getValue());
+        assertEquals(ScrProfiles.KJ_DEVICE_PROFILE,
+                ((Device) source.getContained().get(0)).getMeta().getProfile().get(0).getValue());
     }
 }

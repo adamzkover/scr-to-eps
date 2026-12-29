@@ -1,0 +1,332 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "scr-to-eps-coding-map",
+  "url": "http://ntnu.no/fhir/ConceptMap/scr-to-eps-coding-map",
+  "name": "ScrToEpsCodingMap",
+  "title": "SCR to EPS coding map",
+  "status": "active",
+  "sourceUri": "urn:oid:scr",
+  "targetUri": "urn:oid:eps",
+  "group": [
+    {
+      "source": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionAbsoluteList",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "1",
+          "target": [{ "code": "19346006", "display": "Marfan's syndrome", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://nhn.no/kj/fhir/CodeSystem/ATC",
+      "target": "http://www.whocc.no/atc",
+      "element": [
+        {
+          "code": "C07AB02",
+          "target": [{ "code": "C07AB02", "display": "Metoprolol", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "J01AA10",
+          "target": [{ "code": "J01AA10", "display": "Penimepicycline", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "J01CA04",
+          "target": [{ "code": "J01CA04", "display": "Amoxicillin", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "J01DD08",
+          "target": [{ "code": "J01DD08", "display": "Cefixime", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "N02BA01",
+          "target": [{ "code": "N02BA01", "display": "Acetylsalicylic acid", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://nhn.no/kj/fhir/CodeSystem/TypeOfReaction",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "1",
+          "target": [{ "code": "39579001", "display": "Anaphylaxis", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "2",
+          "target": [{ "code": "45007003", "display": "Low blood pressure", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "3",
+          "target": [{ "code": "698247007", "display": "Cardiac arrhythmia", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "10",
+          "target": [{ "code": "366667001", "display": "Skin reaction - finding", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "13",
+          "target": [{ "code": "119292006", "display": "Disorder of gastrointestinal tract", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://nhn.no/kj/fhir/CodeSystem/SubcategoriesOfCriticalInformation",
+      "target": "http://terminology.hl7.org/CodeSystem/condition-category",
+      "element": [
+        {
+          "code": "5",
+          "target": [{ "code": "problem-list-item", "display": "Problem List Item", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://nhn.no/kj/fhir/CodeSystem/OngoingTreatment",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "5",
+          "target": [{ "code": "265764009", "display": "Renal dialysis", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "6",
+          "target": [{ "code": "266707007", "display": "Drug addiction therapy", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "9",
+          "target": [{ "code": "172436006", "display": "Chelation of cornea", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "11",
+          "target": [{ "code": "363346000", "display": "Malignant neoplastic disease", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "14",
+          "target": [{ "code": "71388002", "display": "Procedure", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "https://farmalogg.no/varenummer",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "051550",
+          "target": [{ "code": "1306708003", "display": "Levetiracetam 100 mg/mL concentrate for solution for infusion", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "056196",
+          "target": [{ "code": "1237165004", "display": "Gemtuzumab ozogamicin 5 mg powder for solution for infusion vial", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "072900",
+          "target": [{ "code": "324430000", "display": "Trimethoprim 100 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "090031",
+          "target": [{ "code": "322827001", "display": "Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "095092",
+          "target": [{ "code": "1264360004", "display": "Botulinum toxin type A 200 unit powder for solution for injection vial", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "099022",
+          "target": [{ "code": "765497004", "display": "Methylphenidate hydrochloride 18 mg prolonged-release oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "142266",
+          "target": [{ "code": "783365006", "display": "Ondansetron (as ondansetron hydrochloride) 8 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "201195",
+          "target": [{ "code": "318858008", "display": "Lisinopril 5 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "230540",
+          "target": [{ "code": "372584000", "display": "Atorvastatin 20 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "272135",
+          "target": [{ "code": "411781008", "display": "Cocksfoot diagnostic allergen extract", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "294914",
+          "target": [{ "code": "408035004", "display": "Bupivacaine hydrochloride 2.5 mg/mL and epinephrine (as epinephrine bitartrate) 5 microgram/mL solution for injection", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "348416",
+          "target": [{ "code": "407040005", "display": "Atomoxetine (as atomoxetine hydrochloride) 10 mg oral capsule", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "350889",
+          "target": [{ "code": "777025009", "display": "Oxybutynin only product", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "390634",
+          "target": [{ "code": "783305008", "display": "Vardenafil (as vardenafil hydrochloride) 20 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "399997",
+          "target": [{ "code": "1145420004", "display": "Atorvastatin (as atorvastatin calcium) 20 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "414726",
+          "target": [{ "code": "765732008", "display": "Axitinib 1 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "424199",
+          "target": [{ "code": "325374007", "display": "Hydrocortisone 20 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "527395",
+          "target": [{ "code": "442473003", "display": "Amlodipine (as amlodipine besilate) 5 mg and hydrochlorothiazide 12.5 mg and valsartan 160 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "578308",
+          "target": [{ "code": "779834007", "display": "Methadone only product in oral dose form", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "578950",
+          "target": [{ "code": "780141000", "display": "Patiromer only product in oral dose form", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "588435",
+          "target": [{ "code": "375289002", "display": "Oxycodone hydrochloride 5 mg oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "596883",
+          "target": [{ "code": "840563003", "display": "Dengue virus antigen-containing vaccine product", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "https://farmalogg.no/legemiddelvirkestoff-id",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "ID_1383FD01-56D1-49E1-A0F0-F95F8255E7FA",
+          "target": [{ "code": "437870000", "display": "Ropinirole (as ropinirole hydrochloride) 4 mg prolonged-release oral tablet", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "2.16.578.1.12.4.1.1.7448",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "25",
+          "target": [{ "code": "385060002", "display": "Prolonged-release oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "53",
+          "target": [{ "code": "421026006", "display": "Oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "153",
+          "target": [{ "code": "385108009", "display": "Cutaneous solution", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "184",
+          "target": [{ "code": "385242008", "display": "Intravesical solution", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "224",
+          "target": [{ "code": "385027000", "display": "Powder for oral suspension", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "449",
+          "target": [{ "code": "385061003", "display": "Modified-release oral tablet", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "784",
+          "target": [{ "code": "765065005", "display": "Powder for suspension for infusion", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "789",
+          "target": [{ "code": "385223009", "display": "Powder for solution for injection", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "814",
+          "target": [{ "code": "385223009", "display": "Powder for solution for injection", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "816",
+          "target": [{ "code": "385219001", "display": "Solution for injection", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "842",
+          "target": [{ "code": "385023001", "display": "Oral solution", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "877",
+          "target": [{ "code": "1237267003", "display": "Concentrate for solution for infusion", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "891",
+          "target": [{ "code": "385050006", "display": "Hard capsule", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+      "target": "http://loinc.org",
+      "element": [
+        {
+          "code": "LAB",
+          "target": [{ "code": "11502-2", "display": "Laboratory report", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-8202",
+      "target": "http://terminology.hl7.org/CodeSystem/observation-category",
+      "element": [
+        {
+          "code": "CLIN",
+          "target": [{ "code": "laboratory", "display": "Laboratory", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://ehelse.no/fhir/CodeSystem/no-kodeverk-7280-nlk",
+      "target": "http://loinc.org",
+      "element": [
+        {
+          "code": "NPU28812",
+          "target": [{ "code": "69405-9", "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "NPU19754",
+          "target": [{ "code": "4548-4", "display": "Hemoglobin A1c", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "NOR05172",
+          "target": [{ "code": "718-7", "display": "Hemoglobin [Mass/volume] in Blood", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "NPU02187",
+          "target": [{ "code": "15074-8", "display": "Glucose Bld-sCnc", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "NPU19748",
+          "target": [{ "code": "30522-7", "display": "CRP SerPl HS-mCnc", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "8325",
+      "target": "http://hl7.org/fhir/event-timing",
+      "element": [
+        {
+          "code": "1",
+          "target": [{ "code": "MORN", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "5",
+          "target": [{ "code": "EVE", "equivalence": "equivalent" }]
+        }
+      ]
+    }
+  ]
+}

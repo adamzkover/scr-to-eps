@@ -1,6 +1,7 @@
 package no.ntnu.folk.adamzk.terminology;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -17,6 +18,17 @@ class TerminologyServiceTest {
 
         assertEquals(TerminologyService.ATC_SYSTEM, coding.getSystem());
         assertEquals("J01AA10", coding.getCode());
+    }
+
+    @Test
+    void returnsOriginalCodeForHl7TerminologySystem() {
+        String system = "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical";
+        org.hl7.fhir.r4.model.Coding coding =
+                TerminologyService.translate(system, "active", "AllergyIntolerance status");
+
+        assertEquals(system, coding.getSystem());
+        assertEquals("active", coding.getCode());
+        assertFalse(coding.hasDisplay());
     }
 
     @Test

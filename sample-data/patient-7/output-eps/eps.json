@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "467946d5-5ae3-47f9-9380-66e6e0cbe201",
+  "id": "28472631-d5b9-4bbe-9495-681642a5e9f8",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:467946d5-5ae3-47f9-9380-66e6e0cbe201"
+    "value": "urn:uuid:28472631-d5b9-4bbe-9495-681642a5e9f8"
   },
   "type": "document",
-  "timestamp": "2026-12-28T14:06:23.117+01:00",
+  "timestamp": "2026-12-29T13:55:30.593+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:463a921b-9f37-4393-94fe-01a733f9ea56",
+    "fullUrl": "urn:uuid:6a9b2e5b-29a8-428b-993f-25d9de47921a",
     "resource": {
       "resourceType": "Composition",
-      "id": "463a921b-9f37-4393-94fe-01a733f9ea56",
+      "id": "6a9b2e5b-29a8-428b-993f-25d9de47921a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:463a921b-9f37-4393-94fe-01a733f9ea56"
+        "value": "urn:uuid:6a9b2e5b-29a8-428b-993f-25d9de47921a"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
-      "date": "2026-12-28T14:06:23+01:00",
+      "date": "2026-12-29T13:55:30+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,7 +56,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:9c3cdf3b-20c4-41ac-8506-d952871b0c85"
+          "reference": "urn:uuid:214777ba-4147-4f6e-a0a9-3f13addf5abb"
         } ]
       }, {
         "title": "Allergies",
@@ -69,10 +69,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:552cafd5-aa9c-4105-9414-2326d8c919f3"
+          "reference": "urn:uuid:868badc3-7867-480a-9b19-2fdec9d7e3fa"
         } ]
       }, {
         "title": "Medications",
@@ -85,10 +85,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: Unknown</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: 777025009 (Oxybutynin only product)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:47e08dc5-acdd-4877-854e-8664cfe43a99"
+          "reference": "urn:uuid:8324f9d4-2a2c-414c-b68c-fbc6137e0988"
         } ]
       }, {
         "title": "Immunizations",
@@ -121,7 +121,7 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Interpretation:</strong> N (N)</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Interpretation:</strong> N (N)</p></div></div>"
         },
         "entry": [ {
           "reference": "urn:uuid:189e1f4a-9c51-48dd-b826-2874cbc1d00a"
@@ -166,19 +166,19 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronar stent (13))</p></div><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Veneport (30))</p><p><strong>Note:</strong> Veneport kontrolleres ved oppfølging.</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:5e1bc560-0179-423a-8e28-393d48bc4094"
+          "reference": "urn:uuid:6c139f30-7d64-4f40-bd0c-906bdaf20773"
         }, {
-          "reference": "urn:uuid:b1cac1f7-e353-4272-8696-120c5bf8431d"
+          "reference": "urn:uuid:70141fbf-4cce-4671-a8fc-531bb999a95c"
         }, {
-          "reference": "urn:uuid:32991d0d-f9e5-41a6-9947-17f6583eba10"
+          "reference": "urn:uuid:9207acae-3b8f-4e6c-95bb-95f30c81048a"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a",
+    "fullUrl": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a",
     "resource": {
       "resourceType": "Patient",
-      "id": "edc339af-8155-4967-b179-f264cf29306a",
+      "id": "205036d8-f76b-4d77-9eda-f090b5afa48a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -197,25 +197,25 @@
       "birthDate": "1979-11-11"
     }
   }, {
-    "fullUrl": "urn:uuid:47e08dc5-acdd-4877-854e-8664cfe43a99",
+    "fullUrl": "urn:uuid:8324f9d4-2a2c-414c-b68c-fbc6137e0988",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "47e08dc5-acdd-4877-854e-8664cfe43a99",
+      "id": "8324f9d4-2a2c-414c-b68c-fbc6137e0988",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: 777025009 (Oxybutynin only product)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:36327167-0978-4923-bd5f-102acc08c80a"
+        "reference": "urn:uuid:6681084b-ed80-4bf5-b686-f9f2128d5df1"
       },
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
-      "effectiveDateTime": "2026-12-28T14:06:23+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:30+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -244,16 +244,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:36327167-0978-4923-bd5f-102acc08c80a",
+    "fullUrl": "urn:uuid:6681084b-ed80-4bf5-b686-f9f2128d5df1",
     "resource": {
       "resourceType": "Medication",
-      "id": "36327167-0978-4923-bd5f-102acc08c80a",
+      "id": "6681084b-ed80-4bf5-b686-f9f2128d5df1",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: 777025009 (Oxybutynin only product)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -270,19 +270,33 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "350889"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "777025009",
+          "display": "Oxybutynin only product"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385242008",
+          "display": "Intravesical solution"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:552cafd5-aa9c-4105-9414-2326d8c919f3",
+    "fullUrl": "urn:uuid:868badc3-7867-480a-9b19-2fdec9d7e3fa",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "552cafd5-aa9c-4105-9414-2326d8c919f3",
+      "id": "868badc3-7867-480a-9b19-2fdec9d7e3fa",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -300,20 +314,36 @@
       },
       "category": [ "medication" ],
       "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01DD08",
+          "display": "Cefixime"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
         "text": "Registrert reaksjon knyttet til Cefiksim. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "119292006",
+            "display": "Disorder of gastrointestinal tract"
+          } ]
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:9c3cdf3b-20c4-41ac-8506-d952871b0c85",
+    "fullUrl": "urn:uuid:214777ba-4147-4f6e-a0a9-3f13addf5abb",
     "resource": {
       "resourceType": "Condition",
-      "id": "9c3cdf3b-20c4-41ac-8506-d952871b0c85",
+      "id": "214777ba-4147-4f6e-a0a9-3f13addf5abb",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -349,7 +379,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -367,10 +397,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:5e1bc560-0179-423a-8e28-393d48bc4094",
+    "fullUrl": "urn:uuid:6c139f30-7d64-4f40-bd0c-906bdaf20773",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "5e1bc560-0179-423a-8e28-393d48bc4094",
+      "id": "6c139f30-7d64-4f40-bd0c-906bdaf20773",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -381,9 +411,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -420,7 +447,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "timingPeriod": {
         "extension": [ {
@@ -440,10 +467,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:b1cac1f7-e353-4272-8696-120c5bf8431d",
+    "fullUrl": "urn:uuid:70141fbf-4cce-4671-a8fc-531bb999a95c",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "b1cac1f7-e353-4272-8696-120c5bf8431d",
+      "id": "70141fbf-4cce-4671-a8fc-531bb999a95c",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -454,9 +481,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -493,7 +517,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "timingPeriod": {
         "extension": [ {
@@ -510,10 +534,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:32991d0d-f9e5-41a6-9947-17f6583eba10",
+    "fullUrl": "urn:uuid:9207acae-3b8f-4e6c-95bb-95f30c81048a",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "32991d0d-f9e5-41a6-9947-17f6583eba10",
+      "id": "9207acae-3b8f-4e6c-95bb-95f30c81048a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -524,9 +548,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -563,7 +584,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "timingPeriod": {
         "extension": [ {
@@ -611,7 +632,7 @@
         "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -652,7 +673,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -674,7 +695,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Interpretation:</strong> N (N)</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -709,8 +730,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -721,7 +749,13 @@
         "unit": "g/L",
         "system": "http://unitsofmeasure.org",
         "code": "g/L"
-      }
+      },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ]
     }
   }, {
     "fullUrl": "urn:uuid:b939ee6c-6f15-4644-ab84-f7d5e453a1b1",
@@ -733,7 +767,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Interpretation:</strong> N (N)</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -768,8 +802,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "30522-7",
+          "display": "CRP SerPl HS-mCnc"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:edc339af-8155-4967-b179-f264cf29306a"
+        "reference": "urn:uuid:205036d8-f76b-4d77-9eda-f090b5afa48a"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -780,7 +821,13 @@
         "unit": "mg/L",
         "system": "http://unitsofmeasure.org",
         "code": "mg/L"
-      }
+      },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ]
     }
   } ]
 }

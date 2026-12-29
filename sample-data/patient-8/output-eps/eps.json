@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "520fb9b6-6589-4701-939a-5099007d68cb",
+  "id": "8e3528fc-118c-4efc-9458-38e1d247f19a",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:520fb9b6-6589-4701-939a-5099007d68cb"
+    "value": "urn:uuid:8e3528fc-118c-4efc-9458-38e1d247f19a"
   },
   "type": "document",
-  "timestamp": "2026-12-28T14:06:27.510+01:00",
+  "timestamp": "2026-12-29T13:55:34.861+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:7d331ece-18ad-4c47-b3cc-5b568e382ebc",
+    "fullUrl": "urn:uuid:17e297f3-1f5d-4532-a93e-46f6db68a14f",
     "resource": {
       "resourceType": "Composition",
-      "id": "7d331ece-18ad-4c47-b3cc-5b568e382ebc",
+      "id": "17e297f3-1f5d-4532-a93e-46f6db68a14f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:7d331ece-18ad-4c47-b3cc-5b568e382ebc"
+        "value": "urn:uuid:17e297f3-1f5d-4532-a93e-46f6db68a14f"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
-      "date": "2026-12-28T14:06:27+01:00",
+      "date": "2026-12-29T13:55:34+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,15 +56,15 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> E11 (E11)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2022-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J44 (J44)</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Annen kronisk obstruktiv lungesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:f2490a30-bb60-4938-b605-ac4388a0db5e"
+          "reference": "urn:uuid:b7d85c99-22fd-41b8-904c-2be9cb63a695"
         }, {
-          "reference": "urn:uuid:e4cb534c-116a-4618-a427-403b9215ff37"
+          "reference": "urn:uuid:b96796ce-7f70-4cad-8dff-1b5a8aa47d7b"
         }, {
-          "reference": "urn:uuid:2d96ace2-9996-46b2-922f-8396a46b9470"
+          "reference": "urn:uuid:f6b584e8-ced4-4a98-984b-c0c788c7a697"
         }, {
-          "reference": "urn:uuid:c36e6fa7-e98c-4b0f-91b9-5b623927a8e0"
+          "reference": "urn:uuid:7e639207-19b5-409a-9e69-56086071f371"
         }, {
-          "reference": "urn:uuid:96a892a1-6864-4875-a8f0-774176dc5eb1"
+          "reference": "urn:uuid:53bc971d-962e-4464-83ac-dd18d9d7cc3f"
         } ]
       }, {
         "title": "Allergies",
@@ -77,18 +77,18 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:effdf73a-c07c-4b0d-9984-d0860349b55a"
+          "reference": "urn:uuid:093b2f25-168e-47c2-870e-4758d5e49984"
         }, {
-          "reference": "urn:uuid:138fc355-2425-474b-b37c-5d7a7da57143"
+          "reference": "urn:uuid:775eaa6d-ae65-4e10-988b-48f52019dd89"
         }, {
-          "reference": "urn:uuid:ddd9e0d5-4103-4a62-925e-8f20a315fac2"
+          "reference": "urn:uuid:4bf39bf0-ba83-498e-827f-3b976eab12bf"
         }, {
-          "reference": "urn:uuid:82416af0-b03e-4eec-a7d7-19a952abea5e"
+          "reference": "urn:uuid:0d8add8b-ebc1-4bc3-a604-6291d9d92f9b"
         }, {
-          "reference": "urn:uuid:d9f6041e-cee0-4289-b48d-4597187e35fe"
+          "reference": "urn:uuid:88f76628-5daf-41ef-9cbc-b4aefb62d3d8"
         } ]
       }, {
         "title": "Medications",
@@ -101,18 +101,18 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: Unknown</p><div><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: Unknown</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: 408035004 (Bupivacaine hydrochloride 2.5 mg/mL and epinephrine (as epinephrine bitartrate) 5 microgram/mL solution for injection)</p><div><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: 324430000 (Trimethoprim 100 mg oral tablet)</p></div><div><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: 779834007 (Methadone only product in oral dose form)</p></div><div><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: 780141000 (Patiromer only product in oral dose form)</p></div><div><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: 442473003 (Amlodipine (as amlodipine besilate) 5 mg and hydrochlorothiazide 12.5 mg and valsartan 160 mg oral tablet)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:357a859f-0fb1-4991-bbb4-6848672b5052"
+          "reference": "urn:uuid:e5d717ab-302e-4572-8310-c6dbe0ed9c70"
         }, {
-          "reference": "urn:uuid:e8372d8e-339c-4344-9b9f-544ab163c74c"
+          "reference": "urn:uuid:57eb8f54-b144-45a2-9d9c-71e2955b8948"
         }, {
-          "reference": "urn:uuid:37178c2c-3914-4371-9774-bd6795913475"
+          "reference": "urn:uuid:6e6f274a-6383-4cbb-979a-ecc91d00c56f"
         }, {
-          "reference": "urn:uuid:d77a2169-7678-4a6c-9020-10dc4d3f943c"
+          "reference": "urn:uuid:cc40dba9-697f-4317-a5e8-3da8f5923d4a"
         }, {
-          "reference": "urn:uuid:65a54998-c0c9-4146-a7c4-580e294c52ea"
+          "reference": "urn:uuid:120ba44d-d83a-4b98-b8c2-a35f746c9767"
         } ]
       }, {
         "title": "Immunizations",
@@ -145,7 +145,7 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div></div>"
         },
         "entry": [ {
           "reference": "urn:uuid:f36d6e38-8c46-4a4b-a95e-16827fdb917b"
@@ -186,15 +186,15 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:09be70c9-f6b2-49c4-95b9-c0ac008adfa1"
+          "reference": "urn:uuid:a7407adc-60af-4f9e-b84c-8db3b66ad4ff"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d",
+    "fullUrl": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563",
     "resource": {
       "resourceType": "Patient",
-      "id": "45be1d3e-150c-497a-9b1d-8c713cea433d",
+      "id": "15815c6d-5252-44d0-8ebe-cd8e9a9a9563",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -213,25 +213,25 @@
       "birthDate": "1990-02-04"
     }
   }, {
-    "fullUrl": "urn:uuid:357a859f-0fb1-4991-bbb4-6848672b5052",
+    "fullUrl": "urn:uuid:e5d717ab-302e-4572-8310-c6dbe0ed9c70",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "357a859f-0fb1-4991-bbb4-6848672b5052",
+      "id": "e5d717ab-302e-4572-8310-c6dbe0ed9c70",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: 408035004 (Bupivacaine hydrochloride 2.5 mg/mL and epinephrine (as epinephrine bitartrate) 5 microgram/mL solution for injection)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:7dfd1724-3106-472d-9a04-afdc17caf66e"
+        "reference": "urn:uuid:0f6f797d-1929-4d9a-a7cc-b3a57ddf9c5f"
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
-      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:35+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -260,16 +260,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:7dfd1724-3106-472d-9a04-afdc17caf66e",
+    "fullUrl": "urn:uuid:0f6f797d-1929-4d9a-a7cc-b3a57ddf9c5f",
     "resource": {
       "resourceType": "Medication",
-      "id": "7dfd1724-3106-472d-9a04-afdc17caf66e",
+      "id": "0f6f797d-1929-4d9a-a7cc-b3a57ddf9c5f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Bupicain and adrenaline inj, oppl 2,5 mg/ml/5 mikrog/ml'</p><p>ATC code: N01BB51</p><p>SNOMED CT code: 408035004 (Bupivacaine hydrochloride 2.5 mg/mL and epinephrine (as epinephrine bitartrate) 5 microgram/mL solution for injection)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -286,28 +286,42 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "294914"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "408035004",
+          "display": "Bupivacaine hydrochloride 2.5 mg/mL and epinephrine (as epinephrine bitartrate) 5 microgram/mL solution for injection"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385219001",
+          "display": "Solution for injection"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:e8372d8e-339c-4344-9b9f-544ab163c74c",
+    "fullUrl": "urn:uuid:57eb8f54-b144-45a2-9d9c-71e2955b8948",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "e8372d8e-339c-4344-9b9f-544ab163c74c",
+      "id": "57eb8f54-b144-45a2-9d9c-71e2955b8948",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: 324430000 (Trimethoprim 100 mg oral tablet)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:d288bafc-113f-459e-a0c5-9e4a38c44c11"
+        "reference": "urn:uuid:863f0fdf-9d78-42ae-830c-9efc5c2ee4f6"
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
-      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:35+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -336,16 +350,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:d288bafc-113f-459e-a0c5-9e4a38c44c11",
+    "fullUrl": "urn:uuid:863f0fdf-9d78-42ae-830c-9efc5c2ee4f6",
     "resource": {
       "resourceType": "Medication",
-      "id": "d288bafc-113f-459e-a0c5-9e4a38c44c11",
+      "id": "863f0fdf-9d78-42ae-830c-9efc5c2ee4f6",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Trimetoprim tab 160 mg'</p><p>ATC code: J01EA01</p><p>SNOMED CT code: 324430000 (Trimethoprim 100 mg oral tablet)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -363,6 +377,13 @@
         "system": "https://farmalogg.no/varenummer",
         "value": "072900"
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "324430000",
+          "display": "Trimethoprim 100 mg oral tablet"
+        } ]
+      },
       "form": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -372,25 +393,25 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:37178c2c-3914-4371-9774-bd6795913475",
+    "fullUrl": "urn:uuid:6e6f274a-6383-4cbb-979a-ecc91d00c56f",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "37178c2c-3914-4371-9774-bd6795913475",
+      "id": "6e6f274a-6383-4cbb-979a-ecc91d00c56f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: 779834007 (Methadone only product in oral dose form)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:ab9eb8ef-1c6e-4768-9cab-be7a3cf94b42"
+        "reference": "urn:uuid:0e6efa2a-ed74-4508-8ef2-382017450950"
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
-      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:35+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -419,16 +440,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:ab9eb8ef-1c6e-4768-9cab-be7a3cf94b42",
+    "fullUrl": "urn:uuid:0e6efa2a-ed74-4508-8ef2-382017450950",
     "resource": {
       "resourceType": "Medication",
-      "id": "ab9eb8ef-1c6e-4768-9cab-be7a3cf94b42",
+      "id": "0e6efa2a-ed74-4508-8ef2-382017450950",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Metadon Nordic Drugs mikst oppl 45 mg/flaske'</p><p>ATC code: N07BC02</p><p>SNOMED CT code: 779834007 (Methadone only product in oral dose form)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -445,28 +466,42 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "578308"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "779834007",
+          "display": "Methadone only product in oral dose form"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385023001",
+          "display": "Oral solution"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:d77a2169-7678-4a6c-9020-10dc4d3f943c",
+    "fullUrl": "urn:uuid:cc40dba9-697f-4317-a5e8-3da8f5923d4a",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "d77a2169-7678-4a6c-9020-10dc4d3f943c",
+      "id": "cc40dba9-697f-4317-a5e8-3da8f5923d4a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: 780141000 (Patiromer only product in oral dose form)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:7e9c95bb-164a-45a4-994c-f96924e6ff5e"
+        "reference": "urn:uuid:8c1bdbb1-8b29-465c-a323-59fbf815789e"
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
-      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:35+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -495,16 +530,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:7e9c95bb-164a-45a4-994c-f96924e6ff5e",
+    "fullUrl": "urn:uuid:8c1bdbb1-8b29-465c-a323-59fbf815789e",
     "resource": {
       "resourceType": "Medication",
-      "id": "7e9c95bb-164a-45a4-994c-f96924e6ff5e",
+      "id": "8c1bdbb1-8b29-465c-a323-59fbf815789e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Veltassa pulv til mikst, susp 8,4 g'</p><p>ATC code: V03AE09</p><p>SNOMED CT code: 780141000 (Patiromer only product in oral dose form)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -521,28 +556,42 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "578950"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "780141000",
+          "display": "Patiromer only product in oral dose form"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385027000",
+          "display": "Powder for oral suspension"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:65a54998-c0c9-4146-a7c4-580e294c52ea",
+    "fullUrl": "urn:uuid:120ba44d-d83a-4b98-b8c2-a35f746c9767",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "65a54998-c0c9-4146-a7c4-580e294c52ea",
+      "id": "120ba44d-d83a-4b98-b8c2-a35f746c9767",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: 442473003 (Amlodipine (as amlodipine besilate) 5 mg and hydrochlorothiazide 12.5 mg and valsartan 160 mg oral tablet)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:8a4224e6-c848-4dba-a8b2-8c9e09468c19"
+        "reference": "urn:uuid:d30cc01b-bbde-463a-a5e3-3fdbae82ea23"
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
-      "effectiveDateTime": "2026-12-28T14:06:27+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:35+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -571,16 +620,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:8a4224e6-c848-4dba-a8b2-8c9e09468c19",
+    "fullUrl": "urn:uuid:d30cc01b-bbde-463a-a5e3-3fdbae82ea23",
     "resource": {
       "resourceType": "Medication",
-      "id": "8a4224e6-c848-4dba-a8b2-8c9e09468c19",
+      "id": "d30cc01b-bbde-463a-a5e3-3fdbae82ea23",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Amlodipine/Valsartan/Hydrochlorothiazide Viatris tab 5 mg/160 mg/12,5 mg'</p><p>ATC code: C09DX01</p><p>SNOMED CT code: 442473003 (Amlodipine (as amlodipine besilate) 5 mg and hydrochlorothiazide 12.5 mg and valsartan 160 mg oral tablet)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -598,6 +647,13 @@
         "system": "https://farmalogg.no/varenummer",
         "value": "527395"
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "442473003",
+          "display": "Amlodipine (as amlodipine besilate) 5 mg and hydrochlorothiazide 12.5 mg and valsartan 160 mg oral tablet"
+        } ]
+      },
       "form": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -607,16 +663,16 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:effdf73a-c07c-4b0d-9984-d0860349b55a",
+    "fullUrl": "urn:uuid:093b2f25-168e-47c2-870e-4758d5e49984",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "effdf73a-c07c-4b0d-9984-d0860349b55a",
+      "id": "093b2f25-168e-47c2-870e-4758d5e49984",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -634,8 +690,15 @@
       },
       "category": [ "medication" ],
       "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "C07AB02",
+          "display": "Metoprolol"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
@@ -652,16 +715,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:138fc355-2425-474b-b37c-5d7a7da57143",
+    "fullUrl": "urn:uuid:775eaa6d-ae65-4e10-988b-48f52019dd89",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "138fc355-2425-474b-b37c-5d7a7da57143",
+      "id": "775eaa6d-ae65-4e10-988b-48f52019dd89",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -687,25 +750,34 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
         "text": "Registrert reaksjon knyttet til Penimepisyklin. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "119292006",
+            "display": "Disorder of gastrointestinal tract"
+          } ]
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:ddd9e0d5-4103-4a62-925e-8f20a315fac2",
+    "fullUrl": "urn:uuid:4bf39bf0-ba83-498e-827f-3b976eab12bf",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "ddd9e0d5-4103-4a62-925e-8f20a315fac2",
+      "id": "4bf39bf0-ba83-498e-827f-3b976eab12bf",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -731,21 +803,30 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
-      "recordedDate": "2026-10-03T10:30:00+02:00"
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "698247007",
+            "display": "Cardiac arrhythmia"
+          } ]
+        } ]
+      } ]
     }
   }, {
-    "fullUrl": "urn:uuid:82416af0-b03e-4eec-a7d7-19a952abea5e",
+    "fullUrl": "urn:uuid:0d8add8b-ebc1-4bc3-a604-6291d9d92f9b",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "82416af0-b03e-4eec-a7d7-19a952abea5e",
+      "id": "0d8add8b-ebc1-4bc3-a604-6291d9d92f9b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -763,26 +844,42 @@
       },
       "category": [ "medication" ],
       "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01DD08",
+          "display": "Cefixime"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
         "text": "Registrert reaksjon knyttet til Cefiksim. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "366667001",
+            "display": "Skin reaction - finding"
+          } ]
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:d9f6041e-cee0-4289-b48d-4597187e35fe",
+    "fullUrl": "urn:uuid:88f76628-5daf-41ef-9cbc-b4aefb62d3d8",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "d9f6041e-cee0-4289-b48d-4597187e35fe",
+      "id": "88f76628-5daf-41ef-9cbc-b4aefb62d3d8",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -800,16 +897,32 @@
       },
       "category": [ "medication" ],
       "criticality": "low",
-      "patient": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "N02BA01",
+          "display": "Acetylsalicylic acid"
+        } ]
       },
-      "recordedDate": "2026-10-03T10:30:00+02:00"
+      "patient": {
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
+      },
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "45007003",
+            "display": "Low blood pressure"
+          } ]
+        } ]
+      } ]
     }
   }, {
-    "fullUrl": "urn:uuid:f2490a30-bb60-4938-b605-ac4388a0db5e",
+    "fullUrl": "urn:uuid:b7d85c99-22fd-41b8-904c-2be9cb63a695",
     "resource": {
       "resourceType": "Condition",
-      "id": "f2490a30-bb60-4938-b605-ac4388a0db5e",
+      "id": "b7d85c99-22fd-41b8-904c-2be9cb63a695",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -845,7 +958,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "onsetDateTime": "2019-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -863,10 +976,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:e4cb534c-116a-4618-a427-403b9215ff37",
+    "fullUrl": "urn:uuid:b96796ce-7f70-4cad-8dff-1b5a8aa47d7b",
     "resource": {
       "resourceType": "Condition",
-      "id": "e4cb534c-116a-4618-a427-403b9215ff37",
+      "id": "b96796ce-7f70-4cad-8dff-1b5a8aa47d7b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -902,7 +1015,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "onsetDateTime": "2022-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -920,10 +1033,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:2d96ace2-9996-46b2-922f-8396a46b9470",
+    "fullUrl": "urn:uuid:f6b584e8-ced4-4a98-984b-c0c788c7a697",
     "resource": {
       "resourceType": "Condition",
-      "id": "2d96ace2-9996-46b2-922f-8396a46b9470",
+      "id": "f6b584e8-ced4-4a98-984b-c0c788c7a697",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -959,7 +1072,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "evidence": [ {
@@ -973,10 +1086,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:c36e6fa7-e98c-4b0f-91b9-5b623927a8e0",
+    "fullUrl": "urn:uuid:7e639207-19b5-409a-9e69-56086071f371",
     "resource": {
       "resourceType": "Condition",
-      "id": "c36e6fa7-e98c-4b0f-91b9-5b623927a8e0",
+      "id": "7e639207-19b5-409a-9e69-56086071f371",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -1012,7 +1125,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "onsetDateTime": "2020-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -1030,10 +1143,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:96a892a1-6864-4875-a8f0-774176dc5eb1",
+    "fullUrl": "urn:uuid:53bc971d-962e-4464-83ac-dd18d9d7cc3f",
     "resource": {
       "resourceType": "Condition",
-      "id": "96a892a1-6864-4875-a8f0-774176dc5eb1",
+      "id": "53bc971d-962e-4464-83ac-dd18d9d7cc3f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -1069,7 +1182,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "evidence": [ {
@@ -1086,10 +1199,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:09be70c9-f6b2-49c4-95b9-c0ac008adfa1",
+    "fullUrl": "urn:uuid:a7407adc-60af-4f9e-b84c-8db3b66ad4ff",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "09be70c9-f6b2-49c4-95b9-c0ac008adfa1",
+      "id": "a7407adc-60af-4f9e-b84c-8db3b66ad4ff",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1100,9 +1213,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -1139,7 +1249,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1184,7 +1294,7 @@
         "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1206,7 +1316,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1241,8 +1351,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:45be1d3e-150c-497a-9b1d-8c713cea433d"
+        "reference": "urn:uuid:15815c6d-5252-44d0-8ebe-cd8e9a9a9563"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {

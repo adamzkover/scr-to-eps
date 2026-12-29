@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "9f158f45-7ede-433a-9d1e-e9fa4924ed7c",
+  "id": "56c241b2-082e-4d5c-85af-8603939476f2",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:9f158f45-7ede-433a-9d1e-e9fa4924ed7c"
+    "value": "urn:uuid:56c241b2-082e-4d5c-85af-8603939476f2"
   },
   "type": "document",
-  "timestamp": "2026-12-28T14:05:58.605+01:00",
+  "timestamp": "2026-12-29T13:55:00.723+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:5bc3635c-d450-4516-992d-e92309a85bc8",
+    "fullUrl": "urn:uuid:a419d911-4a68-4345-8461-50425594f6cf",
     "resource": {
       "resourceType": "Composition",
-      "id": "5bc3635c-d450-4516-992d-e92309a85bc8",
+      "id": "a419d911-4a68-4345-8461-50425594f6cf",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:5bc3635c-d450-4516-992d-e92309a85bc8"
+        "value": "urn:uuid:a419d911-4a68-4345-8461-50425594f6cf"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
-      "date": "2026-12-28T14:05:58+01:00",
+      "date": "2026-12-29T13:55:00+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,11 +56,11 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> E11 (E11)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J44 (J44)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:4993cb7a-ad0f-4a53-9738-557c090d2e04"
+          "reference": "urn:uuid:85661552-fdd4-45bc-9e3b-c160a4610314"
         }, {
-          "reference": "urn:uuid:2129e23d-0cb1-40f3-8b96-2eb06f5d16ae"
+          "reference": "urn:uuid:7e032e60-f0cf-4b4e-baad-7da80b3f4ed8"
         }, {
-          "reference": "urn:uuid:476297d5-5a1b-4e6b-a316-53a4e7a2813a"
+          "reference": "urn:uuid:e76112ca-1d05-4891-a831-183287e1cc5a"
         } ]
       }, {
         "title": "Allergies",
@@ -73,14 +73,14 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:f569c7c4-3be3-404a-9340-ab5832c17fe3"
+          "reference": "urn:uuid:a51bd97a-4eb6-4ebf-b8f7-50e4ac5e1661"
         }, {
-          "reference": "urn:uuid:96f2a5bd-52eb-4823-bc9d-bd12989ac9c5"
+          "reference": "urn:uuid:baaf955f-ca48-4064-bdc0-b3cd89625b61"
         }, {
-          "reference": "urn:uuid:4dd74749-1ff5-4d0b-bf95-2b549864c056"
+          "reference": "urn:uuid:543a9696-13e1-4893-a38a-dcb06eb5a4db"
         } ]
       }, {
         "title": "Medications",
@@ -93,16 +93,16 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: Unknown</p><div><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: Unknown</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: 783305008 (Vardenafil (as vardenafil hydrochloride) 20 mg oral tablet)</p><div><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 1145420004 (Atorvastatin (as atorvastatin calcium) 20 mg oral tablet)</p></div><div><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: 840563003 (Dengue virus antigen-containing vaccine product)</p></div><div><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: 411781008 (Cocksfoot diagnostic allergen extract)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:0d630401-1374-4b1b-80c0-3d302762f5ac"
+          "reference": "urn:uuid:8afa429e-f39a-45f4-9c33-61fb2768d50e"
         }, {
-          "reference": "urn:uuid:bd1a64e1-b5a7-4052-9c10-946195b121ec"
+          "reference": "urn:uuid:d0a71580-5ef0-42e1-83de-12b8c395adc7"
         }, {
-          "reference": "urn:uuid:dd17d30c-5223-40c0-b445-6b6c89786532"
+          "reference": "urn:uuid:469dda71-c627-4e7a-b147-40dc3cd0654b"
         }, {
-          "reference": "urn:uuid:08d93a43-24f3-4701-b8cc-ea434b0a60bc"
+          "reference": "urn:uuid:ac48c0d0-437b-46c0-b44b-16500eede743"
         } ]
       }, {
         "title": "Immunizations",
@@ -135,7 +135,7 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Interpretation:</strong> N (N)</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glucose Bld-sCnc (15074-8)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
         },
         "entry": [ {
           "reference": "urn:uuid:05f9bec1-1a68-4a87-b875-e8c340f4b30f"
@@ -188,23 +188,23 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronar stent (13))</p></div><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Ortopedisk protese eller implantat (Ortopedisk protese eller implantat (19))</p><p><strong>Note:</strong> Ortopedisk protese eller implantat kontrolleres ved oppfølging.</p></div><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Veneport (30))</p></div><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (Pacemaker (9))</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:5eff9b15-7b0f-45ea-b535-6a450ea3beee"
+          "reference": "urn:uuid:ee6d6883-79cf-4c1c-84b0-79105c86c37f"
         }, {
-          "reference": "urn:uuid:5ff0913e-0613-4683-b8ba-2303290099be"
+          "reference": "urn:uuid:909e4573-2d1d-412d-8e3c-7110d3f09ccf"
         }, {
-          "reference": "urn:uuid:2ae09605-8437-43f9-afb9-87c0e6229273"
+          "reference": "urn:uuid:3641e237-0710-4096-9789-3f194690c3ee"
         }, {
-          "reference": "urn:uuid:a73e4038-2dee-4aeb-8390-b6d3322df999"
+          "reference": "urn:uuid:f87e9a5a-9e7c-4900-9353-ead8f710f129"
         }, {
-          "reference": "urn:uuid:26097cf0-7309-4c59-aff4-cadb72488c8f"
+          "reference": "urn:uuid:b064ad60-df50-42f7-a8f5-c37d3e5ba961"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237",
+    "fullUrl": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977",
     "resource": {
       "resourceType": "Patient",
-      "id": "8c5754b6-71de-4728-bb57-a8398db94237",
+      "id": "b0329a4d-71a6-490b-bf15-961529c7b977",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -223,25 +223,25 @@
       "birthDate": "1972-10-22"
     }
   }, {
-    "fullUrl": "urn:uuid:0d630401-1374-4b1b-80c0-3d302762f5ac",
+    "fullUrl": "urn:uuid:8afa429e-f39a-45f4-9c33-61fb2768d50e",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "0d630401-1374-4b1b-80c0-3d302762f5ac",
+      "id": "8afa429e-f39a-45f4-9c33-61fb2768d50e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: 783305008 (Vardenafil (as vardenafil hydrochloride) 20 mg oral tablet)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:63717549-1f8f-4c1d-a02a-af73d6703a5e"
+        "reference": "urn:uuid:863870bb-b0e5-4ae0-9259-4be76297dd72"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
-      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:01+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -270,16 +270,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:63717549-1f8f-4c1d-a02a-af73d6703a5e",
+    "fullUrl": "urn:uuid:863870bb-b0e5-4ae0-9259-4be76297dd72",
     "resource": {
       "resourceType": "Medication",
-      "id": "63717549-1f8f-4c1d-a02a-af73d6703a5e",
+      "id": "863870bb-b0e5-4ae0-9259-4be76297dd72",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: 783305008 (Vardenafil (as vardenafil hydrochloride) 20 mg oral tablet)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -297,6 +297,13 @@
         "system": "https://farmalogg.no/varenummer",
         "value": "390634"
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "783305008",
+          "display": "Vardenafil (as vardenafil hydrochloride) 20 mg oral tablet"
+        } ]
+      },
       "form": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -306,25 +313,25 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:bd1a64e1-b5a7-4052-9c10-946195b121ec",
+    "fullUrl": "urn:uuid:d0a71580-5ef0-42e1-83de-12b8c395adc7",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "bd1a64e1-b5a7-4052-9c10-946195b121ec",
+      "id": "d0a71580-5ef0-42e1-83de-12b8c395adc7",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 1145420004 (Atorvastatin (as atorvastatin calcium) 20 mg oral tablet)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:a761d284-2cfc-47da-8ada-348e389a64dd"
+        "reference": "urn:uuid:efbd2e5b-18bf-46ab-b478-91f3cb79dc7e"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
-      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:01+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -353,16 +360,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a761d284-2cfc-47da-8ada-348e389a64dd",
+    "fullUrl": "urn:uuid:efbd2e5b-18bf-46ab-b478-91f3cb79dc7e",
     "resource": {
       "resourceType": "Medication",
-      "id": "a761d284-2cfc-47da-8ada-348e389a64dd",
+      "id": "efbd2e5b-18bf-46ab-b478-91f3cb79dc7e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 1145420004 (Atorvastatin (as atorvastatin calcium) 20 mg oral tablet)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -380,6 +387,13 @@
         "system": "https://farmalogg.no/varenummer",
         "value": "399997"
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "1145420004",
+          "display": "Atorvastatin (as atorvastatin calcium) 20 mg oral tablet"
+        } ]
+      },
       "form": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -389,25 +403,25 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:dd17d30c-5223-40c0-b445-6b6c89786532",
+    "fullUrl": "urn:uuid:469dda71-c627-4e7a-b147-40dc3cd0654b",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "dd17d30c-5223-40c0-b445-6b6c89786532",
+      "id": "469dda71-c627-4e7a-b147-40dc3cd0654b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: 840563003 (Dengue virus antigen-containing vaccine product)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:fb5cb4cb-0ca7-4358-b1a9-e653392e6d89"
+        "reference": "urn:uuid:7d56a73d-cd67-40de-8f4b-120be9288c70"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
-      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:01+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -436,16 +450,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:fb5cb4cb-0ca7-4358-b1a9-e653392e6d89",
+    "fullUrl": "urn:uuid:7d56a73d-cd67-40de-8f4b-120be9288c70",
     "resource": {
       "resourceType": "Medication",
-      "id": "fb5cb4cb-0ca7-4358-b1a9-e653392e6d89",
+      "id": "7d56a73d-cd67-40de-8f4b-120be9288c70",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: 840563003 (Dengue virus antigen-containing vaccine product)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -462,28 +476,42 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "596883"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "840563003",
+          "display": "Dengue virus antigen-containing vaccine product"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385223009",
+          "display": "Powder for solution for injection"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:08d93a43-24f3-4701-b8cc-ea434b0a60bc",
+    "fullUrl": "urn:uuid:ac48c0d0-437b-46c0-b44b-16500eede743",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "08d93a43-24f3-4701-b8cc-ea434b0a60bc",
+      "id": "ac48c0d0-437b-46c0-b44b-16500eede743",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: 411781008 (Cocksfoot diagnostic allergen extract)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:ea426dd6-5cb0-416a-9586-15df5b111d77"
+        "reference": "urn:uuid:6ef0e80c-f0df-4182-b48a-1293bcb0ef86"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
-      "effectiveDateTime": "2026-12-28T14:05:58+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:01+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -512,16 +540,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:ea426dd6-5cb0-416a-9586-15df5b111d77",
+    "fullUrl": "urn:uuid:6ef0e80c-f0df-4182-b48a-1293bcb0ef86",
     "resource": {
       "resourceType": "Medication",
-      "id": "ea426dd6-5cb0-416a-9586-15df5b111d77",
+      "id": "6ef0e80c-f0df-4182-b48a-1293bcb0ef86",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: 411781008 (Cocksfoot diagnostic allergen extract)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -538,19 +566,33 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "272135"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "411781008",
+          "display": "Cocksfoot diagnostic allergen extract"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385108009",
+          "display": "Cutaneous solution"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:f569c7c4-3be3-404a-9340-ab5832c17fe3",
+    "fullUrl": "urn:uuid:a51bd97a-4eb6-4ebf-b8f7-50e4ac5e1661",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "f569c7c4-3be3-404a-9340-ab5832c17fe3",
+      "id": "a51bd97a-4eb6-4ebf-b8f7-50e4ac5e1661",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -568,26 +610,42 @@
       },
       "category": [ "medication" ],
       "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "C07AB02",
+          "display": "Metoprolol"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
         "text": "Registrert reaksjon knyttet til Metoprolol. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "45007003",
+            "display": "Low blood pressure"
+          } ]
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:96f2a5bd-52eb-4823-bc9d-bd12989ac9c5",
+    "fullUrl": "urn:uuid:baaf955f-ca48-4064-bdc0-b3cd89625b61",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "96f2a5bd-52eb-4823-bc9d-bd12989ac9c5",
+      "id": "baaf955f-ca48-4064-bdc0-b3cd89625b61",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -613,22 +671,31 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
-      "recordedDate": "2026-10-03T10:30:00+02:00"
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "45007003",
+            "display": "Low blood pressure"
+          } ]
+        } ]
+      } ]
     }
   }, {
-    "fullUrl": "urn:uuid:4dd74749-1ff5-4d0b-bf95-2b549864c056",
+    "fullUrl": "urn:uuid:543a9696-13e1-4893-a38a-dcb06eb5a4db",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "4dd74749-1ff5-4d0b-bf95-2b549864c056",
+      "id": "543a9696-13e1-4893-a38a-dcb06eb5a4db",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -646,8 +713,15 @@
       },
       "category": [ "medication" ],
       "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "N02BA01",
+          "display": "Acetylsalicylic acid"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -665,10 +739,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:4993cb7a-ad0f-4a53-9738-557c090d2e04",
+    "fullUrl": "urn:uuid:85661552-fdd4-45bc-9e3b-c160a4610314",
     "resource": {
       "resourceType": "Condition",
-      "id": "4993cb7a-ad0f-4a53-9738-557c090d2e04",
+      "id": "85661552-fdd4-45bc-9e3b-c160a4610314",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -704,7 +778,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "onsetDateTime": "2020-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -722,10 +796,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:2129e23d-0cb1-40f3-8b96-2eb06f5d16ae",
+    "fullUrl": "urn:uuid:7e032e60-f0cf-4b4e-baad-7da80b3f4ed8",
     "resource": {
       "resourceType": "Condition",
-      "id": "2129e23d-0cb1-40f3-8b96-2eb06f5d16ae",
+      "id": "7e032e60-f0cf-4b4e-baad-7da80b3f4ed8",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -761,7 +835,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -779,10 +853,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:476297d5-5a1b-4e6b-a316-53a4e7a2813a",
+    "fullUrl": "urn:uuid:e76112ca-1d05-4891-a831-183287e1cc5a",
     "resource": {
       "resourceType": "Condition",
-      "id": "476297d5-5a1b-4e6b-a316-53a4e7a2813a",
+      "id": "e76112ca-1d05-4891-a831-183287e1cc5a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -818,7 +892,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "onsetDateTime": "2019-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -833,10 +907,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:5eff9b15-7b0f-45ea-b535-6a450ea3beee",
+    "fullUrl": "urn:uuid:ee6d6883-79cf-4c1c-84b0-79105c86c37f",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "5eff9b15-7b0f-45ea-b535-6a450ea3beee",
+      "id": "ee6d6883-79cf-4c1c-84b0-79105c86c37f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -847,9 +921,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -886,7 +957,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "timingPeriod": {
         "extension": [ {
@@ -906,10 +977,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:5ff0913e-0613-4683-b8ba-2303290099be",
+    "fullUrl": "urn:uuid:909e4573-2d1d-412d-8e3c-7110d3f09ccf",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "5ff0913e-0613-4683-b8ba-2303290099be",
+      "id": "909e4573-2d1d-412d-8e3c-7110d3f09ccf",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -920,9 +991,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -959,7 +1027,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "timingPeriod": {
         "extension": [ {
@@ -976,10 +1044,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:2ae09605-8437-43f9-afb9-87c0e6229273",
+    "fullUrl": "urn:uuid:3641e237-0710-4096-9789-3f194690c3ee",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "2ae09605-8437-43f9-afb9-87c0e6229273",
+      "id": "3641e237-0710-4096-9789-3f194690c3ee",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -990,9 +1058,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -1029,7 +1094,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1049,10 +1114,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a73e4038-2dee-4aeb-8390-b6d3322df999",
+    "fullUrl": "urn:uuid:f87e9a5a-9e7c-4900-9353-ead8f710f129",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "a73e4038-2dee-4aeb-8390-b6d3322df999",
+      "id": "f87e9a5a-9e7c-4900-9353-ead8f710f129",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1063,9 +1128,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -1102,7 +1164,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1119,10 +1181,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:26097cf0-7309-4c59-aff4-cadb72488c8f",
+    "fullUrl": "urn:uuid:b064ad60-df50-42f7-a8f5-c37d3e5ba961",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "26097cf0-7309-4c59-aff4-cadb72488c8f",
+      "id": "b064ad60-df50-42f7-a8f5-c37d3e5ba961",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1133,9 +1195,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -1172,7 +1231,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1217,7 +1276,7 @@
         "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1258,7 +1317,7 @@
         "text": "B-Glukose"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1299,7 +1358,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1340,7 +1399,7 @@
         "text": "Nyre-estimert GFR (ikke-justert)"
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1362,7 +1421,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Interpretation:</strong> N (N)</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1397,8 +1456,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1409,7 +1475,13 @@
         "unit": "g/L",
         "system": "http://unitsofmeasure.org",
         "code": "g/L"
-      }
+      },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ]
     }
   }, {
     "fullUrl": "urn:uuid:d9985bb4-c470-4acc-8138-77ee7c9c942b",
@@ -1421,7 +1493,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glucose Bld-sCnc (15074-8)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1456,8 +1528,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "15074-8",
+          "display": "Glucose Bld-sCnc"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1469,6 +1548,12 @@
         "system": "http://unitsofmeasure.org",
         "code": "mmol/L"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "B-Glukose kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
@@ -1483,7 +1568,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1518,8 +1603,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "30522-7",
+          "display": "CRP SerPl HS-mCnc"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1531,6 +1623,12 @@
         "system": "http://unitsofmeasure.org",
         "code": "mg/L"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "P-CRP kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
@@ -1545,7 +1643,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1588,7 +1686,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:8c5754b6-71de-4728-bb57-a8398db94237"
+        "reference": "urn:uuid:b0329a4d-71a6-490b-bf15-961529c7b977"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1600,6 +1698,12 @@
         "system": "http://unitsofmeasure.org",
         "code": "mL/min"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging."
       } ]

@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "b790821a-5c4f-40c6-ba24-7b7aef0f3147",
+  "id": "c053155d-f89a-4602-9e15-d38aef7f04b6",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:b790821a-5c4f-40c6-ba24-7b7aef0f3147"
+    "value": "urn:uuid:c053155d-f89a-4602-9e15-d38aef7f04b6"
   },
   "type": "document",
-  "timestamp": "2026-12-28T14:06:04.242+01:00",
+  "timestamp": "2026-12-29T13:55:05.275+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:0210cd7b-1138-415b-90b8-f6b607051c80",
+    "fullUrl": "urn:uuid:29ee1a7b-0780-4312-9a78-22fa660e7460",
     "resource": {
       "resourceType": "Composition",
-      "id": "0210cd7b-1138-415b-90b8-f6b607051c80",
+      "id": "29ee1a7b-0780-4312-9a78-22fa660e7460",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:0210cd7b-1138-415b-90b8-f6b607051c80"
+        "value": "urn:uuid:29ee1a7b-0780-4312-9a78-22fa660e7460"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
-      "date": "2026-12-28T14:06:04+01:00",
+      "date": "2026-12-29T13:55:05+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,11 +56,11 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Astma registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:f4c52c82-f425-4a4f-ad71-368598f17091"
+          "reference": "urn:uuid:efe1f171-e6a8-4407-b15e-b52ade1eefa4"
         }, {
-          "reference": "urn:uuid:f0ce2372-da80-4db9-95af-aac2063a42ef"
+          "reference": "urn:uuid:dc73b9cb-27ac-4090-a8b0-cd292f4b40cc"
         }, {
-          "reference": "urn:uuid:f12e27d0-76f7-4de9-8420-bd3ea3d470b6"
+          "reference": "urn:uuid:3fcdbc19-0b2e-41c6-a2ce-15a007b88c85"
         } ]
       }, {
         "title": "Allergies",
@@ -73,16 +73,16 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:9f74b8af-c16c-4a78-980f-99b056a6ca40"
+          "reference": "urn:uuid:6caa76f6-0227-406e-a04a-39094c847f20"
         }, {
-          "reference": "urn:uuid:a1807768-a5c5-4186-a475-b58c59a5fc96"
+          "reference": "urn:uuid:370b0edb-1234-4cd2-9ebe-dc5fbbbfede8"
         }, {
-          "reference": "urn:uuid:180ad1d6-6d66-42d8-aa30-8710006740fa"
+          "reference": "urn:uuid:34c626c4-2462-4678-b0ec-dc9b8493eb69"
         }, {
-          "reference": "urn:uuid:099f4421-629a-415e-ba1a-f030f7299ae4"
+          "reference": "urn:uuid:0189e7cc-85c5-4d32-9979-f21006474ac0"
         } ]
       }, {
         "title": "Medications",
@@ -95,14 +95,14 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Botox pulv til inj væske, oppl 200 E'</p><p>ATC code: M03AX01</p><p>SNOMED CT code: Unknown</p><div><p>Medication 'Methylphenidate Sandoz depottab 18 mg'</p><p>ATC code: N06BA04</p><p>SNOMED CT code: Unknown</p></div><div><p>Medication 'Keppra kons til inf oppl 100 mg/ml'</p><p>ATC code: N03AX14</p><p>SNOMED CT code: Unknown</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Botox pulv til inj væske, oppl 200 E'</p><p>ATC code: M03AX01</p><p>SNOMED CT code: 1264360004 (Botulinum toxin type A 200 unit powder for solution for injection vial)</p><div><p>Medication 'Methylphenidate Sandoz depottab 18 mg'</p><p>ATC code: N06BA04</p><p>SNOMED CT code: 765497004 (Methylphenidate hydrochloride 18 mg prolonged-release oral tablet)</p></div><div><p>Medication 'Keppra kons til inf oppl 100 mg/ml'</p><p>ATC code: N03AX14</p><p>SNOMED CT code: 1306708003 (Levetiracetam 100 mg/mL concentrate for solution for infusion)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:c9c3ef74-6c8a-480a-9b96-69afc2342a8a"
+          "reference": "urn:uuid:ad4a9acf-c692-4237-8719-0941742f96f4"
         }, {
-          "reference": "urn:uuid:f953b021-55ba-4e27-b78f-dd00b5888608"
+          "reference": "urn:uuid:3b014f2c-462e-460d-a61c-6db3281ee5de"
         }, {
-          "reference": "urn:uuid:859b3f7f-6a50-48d3-83e1-bbb073c29b04"
+          "reference": "urn:uuid:4578459f-5d98-4312-9630-ee5111fa6341"
         } ]
       }, {
         "title": "Immunizations",
@@ -135,7 +135,7 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glucose Bld-sCnc (15074-8)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
         },
         "entry": [ {
           "reference": "urn:uuid:9aed0f31-fe7e-4641-b364-f2a52ce8398c"
@@ -161,10 +161,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Note:</strong> Oppfølging av pågående poliklinisk behandling - smerteklinikk er planlagt og dokumentert.</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Chelation of cornea (172436006)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Note:</strong> Oppfølging av pågående poliklinisk behandling - smerteklinikk er planlagt og dokumentert.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:34bd52bc-5ca1-4606-b900-cca6c0779229"
+          "reference": "urn:uuid:175cf2e6-65e3-46e8-9719-72c96680aede"
         } ]
       }, {
         "title": "Medical Devices",
@@ -180,15 +180,15 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:1ac40416-bb29-4738-890b-f4c187365d7c"
+          "reference": "urn:uuid:e38fe434-830c-41be-b893-fb27e3885882"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78",
+    "fullUrl": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a",
     "resource": {
       "resourceType": "Patient",
-      "id": "ef1428c9-d4c0-412d-80aa-8d147383ad78",
+      "id": "88e06dae-785a-4299-a40f-3daeaeab3e7a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -207,25 +207,25 @@
       "birthDate": "1981-08-15"
     }
   }, {
-    "fullUrl": "urn:uuid:c9c3ef74-6c8a-480a-9b96-69afc2342a8a",
+    "fullUrl": "urn:uuid:ad4a9acf-c692-4237-8719-0941742f96f4",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "c9c3ef74-6c8a-480a-9b96-69afc2342a8a",
+      "id": "ad4a9acf-c692-4237-8719-0941742f96f4",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Botox pulv til inj væske, oppl 200 E'</p><p>ATC code: M03AX01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Botox pulv til inj væske, oppl 200 E'</p><p>ATC code: M03AX01</p><p>SNOMED CT code: 1264360004 (Botulinum toxin type A 200 unit powder for solution for injection vial)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:776d1528-af42-4bf2-ad0f-9330c3c33dab"
+        "reference": "urn:uuid:871db833-0df7-4482-9bf5-87a88496ac88"
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
-      "effectiveDateTime": "2026-12-28T14:06:04+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:05+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -254,16 +254,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:776d1528-af42-4bf2-ad0f-9330c3c33dab",
+    "fullUrl": "urn:uuid:871db833-0df7-4482-9bf5-87a88496ac88",
     "resource": {
       "resourceType": "Medication",
-      "id": "776d1528-af42-4bf2-ad0f-9330c3c33dab",
+      "id": "871db833-0df7-4482-9bf5-87a88496ac88",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Botox pulv til inj væske, oppl 200 E'</p><p>ATC code: M03AX01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Botox pulv til inj væske, oppl 200 E'</p><p>ATC code: M03AX01</p><p>SNOMED CT code: 1264360004 (Botulinum toxin type A 200 unit powder for solution for injection vial)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -280,28 +280,42 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "095092"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "1264360004",
+          "display": "Botulinum toxin type A 200 unit powder for solution for injection vial"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385223009",
+          "display": "Powder for solution for injection"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:f953b021-55ba-4e27-b78f-dd00b5888608",
+    "fullUrl": "urn:uuid:3b014f2c-462e-460d-a61c-6db3281ee5de",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "f953b021-55ba-4e27-b78f-dd00b5888608",
+      "id": "3b014f2c-462e-460d-a61c-6db3281ee5de",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Methylphenidate Sandoz depottab 18 mg'</p><p>ATC code: N06BA04</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Methylphenidate Sandoz depottab 18 mg'</p><p>ATC code: N06BA04</p><p>SNOMED CT code: 765497004 (Methylphenidate hydrochloride 18 mg prolonged-release oral tablet)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:8ba34c3f-fe7a-4363-90bb-e6953cb44812"
+        "reference": "urn:uuid:a3fe437f-998b-4137-9f2a-4dfb98f7e830"
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
-      "effectiveDateTime": "2026-12-28T14:06:04+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:05+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -330,16 +344,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:8ba34c3f-fe7a-4363-90bb-e6953cb44812",
+    "fullUrl": "urn:uuid:a3fe437f-998b-4137-9f2a-4dfb98f7e830",
     "resource": {
       "resourceType": "Medication",
-      "id": "8ba34c3f-fe7a-4363-90bb-e6953cb44812",
+      "id": "a3fe437f-998b-4137-9f2a-4dfb98f7e830",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Methylphenidate Sandoz depottab 18 mg'</p><p>ATC code: N06BA04</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Methylphenidate Sandoz depottab 18 mg'</p><p>ATC code: N06BA04</p><p>SNOMED CT code: 765497004 (Methylphenidate hydrochloride 18 mg prolonged-release oral tablet)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -356,28 +370,42 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "099022"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "765497004",
+          "display": "Methylphenidate hydrochloride 18 mg prolonged-release oral tablet"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "385060002",
+          "display": "Prolonged-release oral tablet"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:859b3f7f-6a50-48d3-83e1-bbb073c29b04",
+    "fullUrl": "urn:uuid:4578459f-5d98-4312-9630-ee5111fa6341",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "859b3f7f-6a50-48d3-83e1-bbb073c29b04",
+      "id": "4578459f-5d98-4312-9630-ee5111fa6341",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Keppra kons til inf oppl 100 mg/ml'</p><p>ATC code: N03AX14</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Keppra kons til inf oppl 100 mg/ml'</p><p>ATC code: N03AX14</p><p>SNOMED CT code: 1306708003 (Levetiracetam 100 mg/mL concentrate for solution for infusion)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:7ca22c41-41b5-451d-9795-ee089d6a0940"
+        "reference": "urn:uuid:d45b5f8c-c146-46e4-be38-108ea86aa79c"
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
-      "effectiveDateTime": "2026-12-28T14:06:04+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:05+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -406,16 +434,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:7ca22c41-41b5-451d-9795-ee089d6a0940",
+    "fullUrl": "urn:uuid:d45b5f8c-c146-46e4-be38-108ea86aa79c",
     "resource": {
       "resourceType": "Medication",
-      "id": "7ca22c41-41b5-451d-9795-ee089d6a0940",
+      "id": "d45b5f8c-c146-46e4-be38-108ea86aa79c",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Keppra kons til inf oppl 100 mg/ml'</p><p>ATC code: N03AX14</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Keppra kons til inf oppl 100 mg/ml'</p><p>ATC code: N03AX14</p><p>SNOMED CT code: 1306708003 (Levetiracetam 100 mg/mL concentrate for solution for infusion)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -432,19 +460,33 @@
       "identifier": [ {
         "system": "https://farmalogg.no/varenummer",
         "value": "051550"
-      } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "1306708003",
+          "display": "Levetiracetam 100 mg/mL concentrate for solution for infusion"
+        } ]
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "1237267003",
+          "display": "Concentrate for solution for infusion"
+        } ]
+      }
     }
   }, {
-    "fullUrl": "urn:uuid:9f74b8af-c16c-4a78-980f-99b056a6ca40",
+    "fullUrl": "urn:uuid:6caa76f6-0227-406e-a04a-39094c847f20",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "9f74b8af-c16c-4a78-980f-99b056a6ca40",
+      "id": "6caa76f6-0227-406e-a04a-39094c847f20",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -462,22 +504,38 @@
       },
       "category": [ "medication" ],
       "criticality": "low",
-      "patient": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "C07AB02",
+          "display": "Metoprolol"
+        } ]
       },
-      "recordedDate": "2026-10-03T10:30:00+02:00"
+      "patient": {
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+      },
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "698247007",
+            "display": "Cardiac arrhythmia"
+          } ]
+        } ]
+      } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a1807768-a5c5-4186-a475-b58c59a5fc96",
+    "fullUrl": "urn:uuid:370b0edb-1234-4cd2-9ebe-dc5fbbbfede8",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "a1807768-a5c5-4186-a475-b58c59a5fc96",
+      "id": "370b0edb-1234-4cd2-9ebe-dc5fbbbfede8",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -503,19 +561,28 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
         "text": "Registrert reaksjon knyttet til Penimepisyklin. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "698247007",
+            "display": "Cardiac arrhythmia"
+          } ]
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:180ad1d6-6d66-42d8-aa30-8710006740fa",
+    "fullUrl": "urn:uuid:34c626c4-2462-4678-b0ec-dc9b8493eb69",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "180ad1d6-6d66-42d8-aa30-8710006740fa",
+      "id": "34c626c4-2462-4678-b0ec-dc9b8493eb69",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -547,7 +614,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -565,16 +632,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:099f4421-629a-415e-ba1a-f030f7299ae4",
+    "fullUrl": "urn:uuid:0189e7cc-85c5-4d32-9979-f21006474ac0",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "099f4421-629a-415e-ba1a-f030f7299ae4",
+      "id": "0189e7cc-85c5-4d32-9979-f21006474ac0",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -592,17 +659,33 @@
       },
       "category": [ "medication" ],
       "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J01DD08",
+          "display": "Cefixime"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
-      "recordedDate": "2026-10-03T10:30:00+02:00"
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "366667001",
+            "display": "Skin reaction - finding"
+          } ]
+        } ]
+      } ]
     }
   }, {
-    "fullUrl": "urn:uuid:f4c52c82-f425-4a4f-ad71-368598f17091",
+    "fullUrl": "urn:uuid:efe1f171-e6a8-4407-b15e-b52ade1eefa4",
     "resource": {
       "resourceType": "Condition",
-      "id": "f4c52c82-f425-4a4f-ad71-368598f17091",
+      "id": "efe1f171-e6a8-4407-b15e-b52ade1eefa4",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -638,7 +721,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "onsetDateTime": "2020-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -656,10 +739,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:f0ce2372-da80-4db9-95af-aac2063a42ef",
+    "fullUrl": "urn:uuid:dc73b9cb-27ac-4090-a8b0-cd292f4b40cc",
     "resource": {
       "resourceType": "Condition",
-      "id": "f0ce2372-da80-4db9-95af-aac2063a42ef",
+      "id": "dc73b9cb-27ac-4090-a8b0-cd292f4b40cc",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -695,7 +778,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -713,10 +796,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:f12e27d0-76f7-4de9-8420-bd3ea3d470b6",
+    "fullUrl": "urn:uuid:3fcdbc19-0b2e-41c6-a2ce-15a007b88c85",
     "resource": {
       "resourceType": "Condition",
-      "id": "f12e27d0-76f7-4de9-8420-bd3ea3d470b6",
+      "id": "3fcdbc19-0b2e-41c6-a2ce-15a007b88c85",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -752,7 +835,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "onsetDateTime": "2019-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -770,10 +853,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:1ac40416-bb29-4738-890b-f4c187365d7c",
+    "fullUrl": "urn:uuid:e38fe434-830c-41be-b893-fb27e3885882",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "1ac40416-bb29-4738-890b-f4c187365d7c",
+      "id": "e38fe434-830c-41be-b893-fb27e3885882",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -784,9 +867,6 @@
       "contained": [ {
         "resourceType": "Device",
         "id": "deviceRef",
-        "meta": {
-          "profile": [ "http://nhn.no/kj/fhir/StructureDefinition/KjDevice" ]
-        },
         "status": "active",
         "type": {
           "coding": [ {
@@ -823,7 +903,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "timingPeriod": {
         "extension": [ {
@@ -871,7 +951,7 @@
         "text": "B-Glukose"
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -912,7 +992,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -953,7 +1033,7 @@
         "text": "Nyre-estimert GFR (ikke-justert)"
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -975,7 +1055,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glucose Bld-sCnc (15074-8)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> B-Glukose kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1010,8 +1090,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "15074-8",
+          "display": "Glucose Bld-sCnc"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1023,6 +1110,12 @@
         "system": "http://unitsofmeasure.org",
         "code": "mmol/L"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "B-Glukose kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
@@ -1037,7 +1130,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1072,8 +1165,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "30522-7",
+          "display": "CRP SerPl HS-mCnc"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1085,6 +1185,12 @@
         "system": "http://unitsofmeasure.org",
         "code": "mg/L"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "P-CRP kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
@@ -1099,7 +1205,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -1142,7 +1248,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1154,21 +1260,27 @@
         "system": "http://unitsofmeasure.org",
         "code": "mL/min"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:34bd52bc-5ca1-4606-b900-cca6c0779229",
+    "fullUrl": "urn:uuid:175cf2e6-65e3-46e8-9719-72c96680aede",
     "resource": {
       "resourceType": "Procedure",
-      "id": "34bd52bc-5ca1-4606-b900-cca6c0779229",
+      "id": "175cf2e6-65e3-46e8-9719-72c96680aede",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Note:</strong> Oppfølging av pågående poliklinisk behandling - smerteklinikk er planlagt og dokumentert.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Chelation of cornea (172436006)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Note:</strong> Oppfølging av pågående poliklinisk behandling - smerteklinikk er planlagt og dokumentert.</p></div>"
       },
       "extension": [ {
         "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded",
@@ -1182,8 +1294,15 @@
           "display": "Procedure"
         } ]
       },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "172436006",
+          "display": "Chelation of cornea"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:ef1428c9-d4c0-412d-80aa-8d147383ad78"
+        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
       },
       "performedDateTime": "2026-09-20T09:15:00+02:00",
       "note": [ {

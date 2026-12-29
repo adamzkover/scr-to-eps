@@ -3,6 +3,11 @@ package no.ntnu.folk.adamzk.scr;
 public class ScrProfiles {
 
     /**
+     * The SCR Device profile.
+     */
+    public static final String KJ_DEVICE_PROFILE = "http://nhn.no/kj/fhir/StructureDefinition/KjDevice";
+
+    /**
      * The SCR AllergyIntolerance profile.
      */
     public static final String ALLERGY_INTOLERANCE_PROFILE = "http://nhn.no/kj/fhir/StructureDefinition/KjAllergyIntolerance";

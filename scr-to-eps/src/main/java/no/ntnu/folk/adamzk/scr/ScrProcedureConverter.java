@@ -1,7 +1,9 @@
 package no.ntnu.folk.adamzk.scr;
 
+import org.hl7.fhir.r4.model.CodeType;
 import org.hl7.fhir.r4.model.CodeableConcept;
 import org.hl7.fhir.r4.model.Coding;
+import org.hl7.fhir.r4.model.DateTimeType;
 import org.hl7.fhir.r4.model.Extension;
 import org.hl7.fhir.r4.model.Narrative.NarrativeStatus;
 import org.hl7.fhir.r4.model.Period;
@@ -85,8 +87,14 @@ public class ScrProcedureConverter {
         epsProcedure.setEncounter(scrProcedure.getEncounter());
 
         // performed can be transferred unchanged
-        // TODO EPS requires this optional SCR element
-        epsProcedure.setPerformed(scrProcedure.getPerformed());
+        if (scrProcedure.hasPerformed()) {
+            epsProcedure.setPerformed(scrProcedure.getPerformed());
+        } else {
+            epsProcedure.setPerformed(new DateTimeType());
+            epsProcedure.getPerformed().addExtension()
+                    .setUrl(EpsProfiles.EXT_MISSING_DATA)
+                    .setValue(new CodeType("unknown"));
+        }
 
         // recorder can be transferred unchanged
         // TODO Handle reference targets

@@ -29,7 +29,7 @@ public class ScrMedicalDevicesImplantsConverter {
         DeviceUseStatement epsDeviceUseStatement = new DeviceUseStatement();
         epsDeviceUseStatement.getMeta().addProfile(EpsProfiles.DEVICE_USE_STATEMENT_PROFILE);
 
-        epsDeviceUseStatement.setContained(scrDeviceUseStatement.getContained());
+        epsDeviceUseStatement.setContained(copyContainedResources(scrDeviceUseStatement.getContained()));
 
         // identifier can be transferred unchanged
         epsDeviceUseStatement.setIdentifier(scrDeviceUseStatement.getIdentifier());
@@ -154,6 +154,23 @@ public class ScrMedicalDevicesImplantsConverter {
             }
         }
         return null;
+    }
+
+    private List<Resource> copyContainedResources(List<Resource> containedResources) {
+        return containedResources.stream()
+                .map(resource -> {
+                    if (resource instanceof Device device) {
+                        Device epsDevice = device.copy();
+                        epsDevice.getMeta().getProfile().removeIf(profile ->
+                                ScrProfiles.KJ_DEVICE_PROFILE.equals(profile.getValue()));
+                        return epsDevice;
+                    }
+                    if (resource instanceof org.hl7.fhir.r4.model.DomainResource domainResource) {
+                        return domainResource.copy();
+                    }
+                    return resource.copy();
+                })
+                .toList();
     }
 
     private void appendCodeableConcept(StringBuilder narrative, String label, CodeableConcept concept) {

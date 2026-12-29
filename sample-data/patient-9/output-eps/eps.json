@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "329f1184-c47f-4599-97b5-64f1adeec31f",
+  "id": "abc0f229-c9c6-4d02-b05f-f58b2763b945",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:329f1184-c47f-4599-97b5-64f1adeec31f"
+    "value": "urn:uuid:abc0f229-c9c6-4d02-b05f-f58b2763b945"
   },
   "type": "document",
-  "timestamp": "2026-12-28T14:06:32.029+01:00",
+  "timestamp": "2026-12-29T13:55:39.371+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:b7a4b7de-4ae1-44c6-8337-397ec2caadf5",
+    "fullUrl": "urn:uuid:b015d892-99ae-491a-b7a1-393991b4e8e4",
     "resource": {
       "resourceType": "Composition",
-      "id": "b7a4b7de-4ae1-44c6-8337-397ec2caadf5",
+      "id": "b015d892-99ae-491a-b7a1-393991b4e8e4",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:b7a4b7de-4ae1-44c6-8337-397ec2caadf5"
+        "value": "urn:uuid:b015d892-99ae-491a-b7a1-393991b4e8e4"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
-      "date": "2026-12-28T14:06:32+01:00",
+      "date": "2026-12-29T13:55:39+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -73,16 +73,16 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:81ed8661-9374-4532-86ef-a7b89000299e"
+          "reference": "urn:uuid:47e9e922-681e-407b-b9cf-6e6a94b97fe7"
         }, {
-          "reference": "urn:uuid:cb5b739d-9e05-421a-ad93-a56b93f912f2"
+          "reference": "urn:uuid:a836dc68-afe2-4927-9244-5c314867cf6a"
         }, {
-          "reference": "urn:uuid:01131c99-b80c-4b72-9020-bea122f686e9"
+          "reference": "urn:uuid:38fe5370-67ec-47c9-b157-d2615c27b92e"
         }, {
-          "reference": "urn:uuid:cb709cb0-5e05-4811-875d-719a0af3bda0"
+          "reference": "urn:uuid:6281be7e-58a3-4e34-bdba-ee4a3a4d71ae"
         } ]
       }, {
         "title": "Medications",
@@ -95,10 +95,10 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: Unknown</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: 765732008 (Axitinib 1 mg oral tablet)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:fa5125d6-09e7-4dd2-ba4c-45a69cc1a257"
+          "reference": "urn:uuid:19f01a77-74d1-47aa-b620-d9aa34225466"
         } ]
       }, {
         "title": "Immunizations",
@@ -131,7 +131,7 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Note:</strong> B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Hemoglobin (Laboratory report (11502-2))</p><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> B-Glukose (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> P-CRP (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory report (11502-2)</p><p><strong>Report:</strong> Nyre-estimert GFR (ikke-justert) (Laboratory report (11502-2))</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glucose Bld-sCnc (15074-8)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p></div><div><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div><div><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div></div>"
         },
         "entry": [ {
           "reference": "urn:uuid:26a488b9-8183-45e0-92d8-c0dcb39b1f1f"
@@ -164,7 +164,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Renal dialysis (265764009)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:f8000663-a016-463e-bf49-2e03029f54b9"
+          "reference": "urn:uuid:8e3d0663-8428-44c1-ad5e-735184c652a1"
         } ]
       }, {
         "title": "Medical Devices",
@@ -189,10 +189,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c",
+    "fullUrl": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e",
     "resource": {
       "resourceType": "Patient",
-      "id": "188e9e21-7376-48f9-bcbe-79e867a27e5c",
+      "id": "ba258f84-c7a1-4a59-81cb-807a234fa12e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -211,25 +211,25 @@
       "birthDate": "1980-11-06"
     }
   }, {
-    "fullUrl": "urn:uuid:fa5125d6-09e7-4dd2-ba4c-45a69cc1a257",
+    "fullUrl": "urn:uuid:19f01a77-74d1-47aa-b620-d9aa34225466",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "fa5125d6-09e7-4dd2-ba4c-45a69cc1a257",
+      "id": "19f01a77-74d1-47aa-b620-d9aa34225466",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: 765732008 (Axitinib 1 mg oral tablet)</p></div>"
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:c21d104c-b6c2-4417-bb6e-b72add0f454d"
+        "reference": "urn:uuid:745ef3f9-7133-4018-a52d-b56108fc18ad"
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
-      "effectiveDateTime": "2026-12-28T14:06:32+01:00",
+      "effectiveDateTime": "2026-12-29T13:55:39+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -258,16 +258,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:c21d104c-b6c2-4417-bb6e-b72add0f454d",
+    "fullUrl": "urn:uuid:745ef3f9-7133-4018-a52d-b56108fc18ad",
     "resource": {
       "resourceType": "Medication",
-      "id": "c21d104c-b6c2-4417-bb6e-b72add0f454d",
+      "id": "745ef3f9-7133-4018-a52d-b56108fc18ad",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: Unknown</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: 765732008 (Axitinib 1 mg oral tablet)</p></div>"
       },
       "extension": [ {
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-classification",
@@ -285,6 +285,13 @@
         "system": "https://farmalogg.no/varenummer",
         "value": "414726"
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "765732008",
+          "display": "Axitinib 1 mg oral tablet"
+        } ]
+      },
       "form": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -294,16 +301,16 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:81ed8661-9374-4532-86ef-a7b89000299e",
+    "fullUrl": "urn:uuid:47e9e922-681e-407b-b9cf-6e6a94b97fe7",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "81ed8661-9374-4532-86ef-a7b89000299e",
+      "id": "47e9e922-681e-407b-b9cf-6e6a94b97fe7",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -321,20 +328,36 @@
       },
       "category": [ "medication" ],
       "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "C07AB02",
+          "display": "Metoprolol"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
         "text": "Registrert reaksjon knyttet til Metoprolol. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "119292006",
+            "display": "Disorder of gastrointestinal tract"
+          } ]
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:cb5b739d-9e05-421a-ad93-a56b93f912f2",
+    "fullUrl": "urn:uuid:a836dc68-afe2-4927-9244-5c314867cf6a",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "cb5b739d-9e05-421a-ad93-a56b93f912f2",
+      "id": "a836dc68-afe2-4927-9244-5c314867cf6a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -366,7 +389,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -381,16 +404,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:01131c99-b80c-4b72-9020-bea122f686e9",
+    "fullUrl": "urn:uuid:38fe5370-67ec-47c9-b157-d2615c27b92e",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "01131c99-b80c-4b72-9020-bea122f686e9",
+      "id": "38fe5370-67ec-47c9-b157-d2615c27b92e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -416,25 +439,34 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "note": [ {
         "text": "Registrert reaksjon knyttet til Amoksicillin. Pasienten følges opp ved behandling."
+      } ],
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "45007003",
+            "display": "Low blood pressure"
+          } ]
+        } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:cb709cb0-5e05-4811-875d-719a0af3bda0",
+    "fullUrl": "urn:uuid:6281be7e-58a3-4e34-bdba-ee4a3a4d71ae",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "cb709cb0-5e05-4811-875d-719a0af3bda0",
+      "id": "6281be7e-58a3-4e34-bdba-ee4a3a4d71ae",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -452,11 +484,27 @@
       },
       "category": [ "medication" ],
       "criticality": "high",
+      "code": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "N02BA01",
+          "display": "Acetylsalicylic acid"
+        } ]
+      },
       "patient": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
-      "recordedDate": "2026-10-03T10:30:00+02:00"
+      "recordedDate": "2026-10-03T10:30:00+02:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "119292006",
+            "display": "Disorder of gastrointestinal tract"
+          } ]
+        } ]
+      } ]
     }
   }, {
     "fullUrl": "urn:uuid:26a488b9-8183-45e0-92d8-c0dcb39b1f1f",
@@ -487,7 +535,7 @@
         "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -528,7 +576,7 @@
         "text": "B-Glukose"
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -569,7 +617,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -610,7 +658,7 @@
         "text": "Nyre-estimert GFR (ikke-justert)"
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -632,7 +680,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Note:</strong> B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Hemoglobin [Mass/volume] in Blood (718-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 140; g/L</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -667,8 +715,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -680,6 +735,12 @@
         "system": "http://unitsofmeasure.org",
         "code": "g/L"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "B-Hemoglobin kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
@@ -694,7 +755,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Registered (registered)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glucose Bld-sCnc (15074-8)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 5.8; mmol/L</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -729,8 +790,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "15074-8",
+          "display": "Glucose Bld-sCnc"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -753,7 +821,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Final (final)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> CRP SerPl HS-mCnc (30522-7)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 8; mg/L</p><p><strong>Note:</strong> P-CRP kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -788,8 +856,15 @@
           "display": "Laboratory"
         } ]
       } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "30522-7",
+          "display": "CRP SerPl HS-mCnc"
+        } ]
+      },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -815,7 +890,7 @@
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Preliminary (preliminary)</p><p><strong>Category:</strong> Laboratory (laboratory)</p><p><strong>Observation:</strong> Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M (69405-9)</p><p><strong>Effective:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Performer:</strong> #recorderRef</p><p><strong>Value:</strong> 72; mL/min</p><p><strong>Interpretation:</strong> N (N)</p><p><strong>Note:</strong> Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "PractitionerRole",
@@ -858,7 +933,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -870,15 +945,21 @@
         "system": "http://unitsofmeasure.org",
         "code": "mL/min"
       },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N"
+        } ]
+      } ],
       "note": [ {
         "text": "Nyre-estimert GFR (ikke-justert) kontrolleres ved neste planlagte kliniske oppfølging."
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:f8000663-a016-463e-bf49-2e03029f54b9",
+    "fullUrl": "urn:uuid:8e3d0663-8428-44c1-ad5e-735184c652a1",
     "resource": {
       "resourceType": "Procedure",
-      "id": "f8000663-a016-463e-bf49-2e03029f54b9",
+      "id": "8e3d0663-8428-44c1-ad5e-735184c652a1",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -906,7 +987,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:188e9e21-7376-48f9-bcbe-79e867a27e5c"
+        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
       },
       "performedDateTime": "2026-09-20T09:15:00+02:00"
     }
