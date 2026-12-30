@@ -58,4 +58,26 @@ class TerminologyServiceTest {
         assertTrue(exception.getMessage().contains("7480"));
         assertTrue(exception.getMessage().contains("ampulle"));
     }
+
+    @Test
+    void translatesCriticalMedicalConditionReasonCodingToEnglish() {
+        org.hl7.fhir.r4.model.Coding coding = new org.hl7.fhir.r4.model.Coding()
+                .setSystem(TerminologyService.SCR_CRITICAL_MEDICAL_CONDITION_REASON_SYSTEM)
+                .setCode("7");
+
+        assertEquals(
+                "Risk of life-threatening complications if medication treatment is changed",
+                TerminologyService.translateCriticalMedicalConditionReason(coding));
+    }
+
+    @Test
+    void throwsForUnknownCriticalMedicalConditionReason() {
+        org.hl7.fhir.r4.model.Coding coding = new org.hl7.fhir.r4.model.Coding()
+                .setSystem(TerminologyService.SCR_CRITICAL_MEDICAL_CONDITION_REASON_SYSTEM)
+                .setCode("99");
+
+        assertThrows(
+                IllegalArgumentException.class,
+                () -> TerminologyService.translateCriticalMedicalConditionReason(coding));
+    }
 }

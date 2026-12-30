@@ -20,6 +20,7 @@ import org.hl7.fhir.utilities.Utilities;
 import org.springframework.stereotype.Component;
 
 import no.ntnu.folk.adamzk.eps.EpsProfiles;
+import no.ntnu.folk.adamzk.terminology.TerminologyService;
 
 @Component
 public class ScrMedicalDevicesImplantsConverter {
@@ -163,6 +164,13 @@ public class ScrMedicalDevicesImplantsConverter {
                         Device epsDevice = device.copy();
                         epsDevice.getMeta().getProfile().removeIf(profile ->
                                 ScrProfiles.KJ_DEVICE_PROFILE.equals(profile.getValue()));
+                        epsDevice.getType().setCoding(
+                                epsDevice.getType().getCoding().stream()
+                                        .map(coding -> TerminologyService.translate(
+                                                coding.getSystem(),
+                                                coding.getCode(),
+                                                "Device " + epsDevice.getId() + " type"))
+                                        .toList());
                         return epsDevice;
                     }
                     if (resource instanceof org.hl7.fhir.r4.model.DomainResource domainResource) {

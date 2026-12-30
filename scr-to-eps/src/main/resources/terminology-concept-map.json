@@ -19,6 +19,42 @@
       ]
     },
     {
+      "source": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "9",
+          "target": [{ "code": "14106009", "display": "Cardiac pacemaker", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "10",
+          "target": [{ "code": "72506001", "display": "Implantable defibrillator", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "13",
+          "target": [{ "code": "705643001", "display": "Coronary artery stent", "equivalence": "equivalent" }]
+        },
+        {
+          "code": "19",
+          "target": [{ "code": "14789005", "display": "Prosthetic implant", "equivalence": "wider" }]
+        },
+        {
+          "code": "30",
+          "target": [{ "code": "398013009", "display": "Implantable venous access port", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
+      "source": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "LE",
+          "target": [{ "code": "309343006", "display": "Physician", "equivalence": "equivalent" }]
+        }
+      ]
+    },
+    {
       "source": "http://nhn.no/kj/fhir/CodeSystem/ATC",
       "target": "http://www.whocc.no/atc",
       "element": [

@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.hl7.fhir.r4.model.CodeableConcept;
+import org.hl7.fhir.r4.model.Coding;
 import org.hl7.fhir.r4.model.DateTimeType;
 import org.hl7.fhir.r4.model.Device;
 import org.hl7.fhir.r4.model.DeviceUseStatement;
@@ -12,8 +13,36 @@ import org.hl7.fhir.r4.model.Reference;
 import org.junit.jupiter.api.Test;
 
 import no.ntnu.folk.adamzk.scr.ScrProfiles;
+import no.ntnu.folk.adamzk.terminology.TerminologyService;
 
 class ScrMedicalDevicesImplantsConverterTest {
+
+    @Test
+    void translatesImplantCodingToSnomedCt() {
+        DeviceUseStatement source = new DeviceUseStatement();
+        source.setDevice(new Reference("#deviceRef"));
+
+        Device device = new Device();
+        device.setId("deviceRef");
+        device.getType().addCoding()
+                .setSystem(TerminologyService.SCR_IMPLANTS_AND_OTHER_FOREIGN_BODIES_SYSTEM)
+                .setCode("9")
+                .setDisplay("Pacemaker");
+        source.addContained(device);
+
+        DeviceUseStatement converted =
+                new ScrMedicalDevicesImplantsConverter().parse(source);
+
+        Device convertedDevice = (Device) converted.getContained().stream()
+                .filter(resource -> resource instanceof Device)
+                .findFirst()
+                .orElseThrow();
+
+        Coding coding = convertedDevice.getType().getCodingFirstRep();
+        assertEquals(TerminologyService.SNOMED_CT_SYSTEM, coding.getSystem());
+        assertEquals("14106009", coding.getCode());
+        assertEquals("Cardiac pacemaker", coding.getDisplay());
+    }
 
     @Test
     void generatesNarrativeFromTransferredDeviceUseStatementData() {

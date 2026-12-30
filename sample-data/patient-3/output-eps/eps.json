@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "c053155d-f89a-4602-9e15-d38aef7f04b6",
+  "id": "b779cf00-ded5-4b15-9060-69ff3677cbdd",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:c053155d-f89a-4602-9e15-d38aef7f04b6"
+    "value": "urn:uuid:b779cf00-ded5-4b15-9060-69ff3677cbdd"
   },
   "type": "document",
-  "timestamp": "2026-12-29T13:55:05.275+01:00",
+  "timestamp": "2026-12-30T15:34:31.368+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:29ee1a7b-0780-4312-9a78-22fa660e7460",
+    "fullUrl": "urn:uuid:c8488d54-d5f8-467a-ba07-2d9dca31f8e3",
     "resource": {
       "resourceType": "Composition",
-      "id": "29ee1a7b-0780-4312-9a78-22fa660e7460",
+      "id": "c8488d54-d5f8-467a-ba07-2d9dca31f8e3",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:29ee1a7b-0780-4312-9a78-22fa660e7460"
+        "value": "urn:uuid:c8488d54-d5f8-467a-ba07-2d9dca31f8e3"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
-      "date": "2026-12-29T13:55:05+01:00",
+      "date": "2026-12-30T15:34:31+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -53,14 +53,14 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Astma registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Astma registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:efe1f171-e6a8-4407-b15e-b52ade1eefa4"
+          "reference": "urn:uuid:4b9cdf85-8447-4a2d-ab5f-2c676c9d0421"
         }, {
-          "reference": "urn:uuid:dc73b9cb-27ac-4090-a8b0-cd292f4b40cc"
+          "reference": "urn:uuid:550bb47b-67f0-40c6-a5ae-2646956666b7"
         }, {
-          "reference": "urn:uuid:3fcdbc19-0b2e-41c6-a2ce-15a007b88c85"
+          "reference": "urn:uuid:debb38bc-1d74-41e9-a245-5a0ca179fa60"
         } ]
       }, {
         "title": "Allergies",
@@ -76,13 +76,13 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Cardiac arrhythmia (698247007)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:6caa76f6-0227-406e-a04a-39094c847f20"
+          "reference": "urn:uuid:7e054748-7b13-4f16-91e8-2e2fc2caa719"
         }, {
-          "reference": "urn:uuid:370b0edb-1234-4cd2-9ebe-dc5fbbbfede8"
+          "reference": "urn:uuid:c9be8f55-fad1-4304-b3d0-f986ea1bcd32"
         }, {
-          "reference": "urn:uuid:34c626c4-2462-4678-b0ec-dc9b8493eb69"
+          "reference": "urn:uuid:5cfb3914-179a-4457-9bf9-18d1739fdb53"
         }, {
-          "reference": "urn:uuid:0189e7cc-85c5-4d32-9979-f21006474ac0"
+          "reference": "urn:uuid:2849a1f4-f7d6-4ead-8358-edcc16bb6b98"
         } ]
       }, {
         "title": "Medications",
@@ -98,11 +98,11 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Botox pulv til inj væske, oppl 200 E'</p><p>ATC code: M03AX01</p><p>SNOMED CT code: 1264360004 (Botulinum toxin type A 200 unit powder for solution for injection vial)</p><div><p>Medication 'Methylphenidate Sandoz depottab 18 mg'</p><p>ATC code: N06BA04</p><p>SNOMED CT code: 765497004 (Methylphenidate hydrochloride 18 mg prolonged-release oral tablet)</p></div><div><p>Medication 'Keppra kons til inf oppl 100 mg/ml'</p><p>ATC code: N03AX14</p><p>SNOMED CT code: 1306708003 (Levetiracetam 100 mg/mL concentrate for solution for infusion)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:ad4a9acf-c692-4237-8719-0941742f96f4"
+          "reference": "urn:uuid:7ebb3556-d645-4f27-9d37-954127d30b35"
         }, {
-          "reference": "urn:uuid:3b014f2c-462e-460d-a61c-6db3281ee5de"
+          "reference": "urn:uuid:4c4129e1-46bc-4284-bb2b-1e7f339b39b0"
         }, {
-          "reference": "urn:uuid:4578459f-5d98-4312-9630-ee5111fa6341"
+          "reference": "urn:uuid:3c56ce20-ee58-478a-83f0-2768f209331e"
         } ]
       }, {
         "title": "Immunizations",
@@ -164,7 +164,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Chelation of cornea (172436006)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Note:</strong> Oppfølging av pågående poliklinisk behandling - smerteklinikk er planlagt og dokumentert.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:175cf2e6-65e3-46e8-9719-72c96680aede"
+          "reference": "urn:uuid:2eba21c2-6e3c-4ad8-a9e8-fd9ccf6163ba"
         } ]
       }, {
         "title": "Medical Devices",
@@ -177,18 +177,18 @@
         },
         "text": {
           "status": "generated",
-          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p></div>"
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantable defibrillator (72506001))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:e38fe434-830c-41be-b893-fb27e3885882"
+          "reference": "urn:uuid:4c412757-011c-40a2-a112-3ec8f84f54c3"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a",
+    "fullUrl": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f",
     "resource": {
       "resourceType": "Patient",
-      "id": "88e06dae-785a-4299-a40f-3daeaeab3e7a",
+      "id": "6b4aea80-8d7e-4066-9079-07ee8b065b5f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -207,10 +207,10 @@
       "birthDate": "1981-08-15"
     }
   }, {
-    "fullUrl": "urn:uuid:ad4a9acf-c692-4237-8719-0941742f96f4",
+    "fullUrl": "urn:uuid:7ebb3556-d645-4f27-9d37-954127d30b35",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "ad4a9acf-c692-4237-8719-0941742f96f4",
+      "id": "7ebb3556-d645-4f27-9d37-954127d30b35",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -220,12 +220,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:871db833-0df7-4482-9bf5-87a88496ac88"
+        "reference": "urn:uuid:4c2b3213-4c14-4796-aba9-6e0dad431fb8"
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
-      "effectiveDateTime": "2026-12-29T13:55:05+01:00",
+      "effectiveDateTime": "2026-12-30T15:34:31+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -240,13 +240,12 @@
         "doseAndRate": [ {
           "doseQuantity": {
             "value": 1,
-            "unit": "{tbl}",
-            "system": "http://unitsofmeasure.org",
-            "code": "{tbl}"
+            "unit": "Oral tablet",
+            "system": "http://snomed.info/sct",
+            "code": "421026006"
           },
           "rateQuantity": {
             "value": 1,
-            "unit": "d",
             "system": "http://unitsofmeasure.org",
             "code": "d"
           }
@@ -254,10 +253,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:871db833-0df7-4482-9bf5-87a88496ac88",
+    "fullUrl": "urn:uuid:4c2b3213-4c14-4796-aba9-6e0dad431fb8",
     "resource": {
       "resourceType": "Medication",
-      "id": "871db833-0df7-4482-9bf5-87a88496ac88",
+      "id": "4c2b3213-4c14-4796-aba9-6e0dad431fb8",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -297,10 +296,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:3b014f2c-462e-460d-a61c-6db3281ee5de",
+    "fullUrl": "urn:uuid:4c4129e1-46bc-4284-bb2b-1e7f339b39b0",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "3b014f2c-462e-460d-a61c-6db3281ee5de",
+      "id": "4c4129e1-46bc-4284-bb2b-1e7f339b39b0",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -310,12 +309,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:a3fe437f-998b-4137-9f2a-4dfb98f7e830"
+        "reference": "urn:uuid:8cc9b0cd-474c-4527-84fc-3476989f8d33"
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
-      "effectiveDateTime": "2026-12-29T13:55:05+01:00",
+      "effectiveDateTime": "2026-12-30T15:34:31+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -330,13 +329,12 @@
         "doseAndRate": [ {
           "doseQuantity": {
             "value": 1,
-            "unit": "{tbl}",
-            "system": "http://unitsofmeasure.org",
-            "code": "{tbl}"
+            "unit": "Oral tablet",
+            "system": "http://snomed.info/sct",
+            "code": "421026006"
           },
           "rateQuantity": {
             "value": 1,
-            "unit": "d",
             "system": "http://unitsofmeasure.org",
             "code": "d"
           }
@@ -344,10 +342,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a3fe437f-998b-4137-9f2a-4dfb98f7e830",
+    "fullUrl": "urn:uuid:8cc9b0cd-474c-4527-84fc-3476989f8d33",
     "resource": {
       "resourceType": "Medication",
-      "id": "a3fe437f-998b-4137-9f2a-4dfb98f7e830",
+      "id": "8cc9b0cd-474c-4527-84fc-3476989f8d33",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -387,10 +385,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:4578459f-5d98-4312-9630-ee5111fa6341",
+    "fullUrl": "urn:uuid:3c56ce20-ee58-478a-83f0-2768f209331e",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "4578459f-5d98-4312-9630-ee5111fa6341",
+      "id": "3c56ce20-ee58-478a-83f0-2768f209331e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -400,12 +398,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:d45b5f8c-c146-46e4-be38-108ea86aa79c"
+        "reference": "urn:uuid:dd53100d-37e8-4dad-88ba-ab62b9880547"
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
-      "effectiveDateTime": "2026-12-29T13:55:05+01:00",
+      "effectiveDateTime": "2026-12-30T15:34:31+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -420,13 +418,12 @@
         "doseAndRate": [ {
           "doseQuantity": {
             "value": 1,
-            "unit": "{tbl}",
-            "system": "http://unitsofmeasure.org",
-            "code": "{tbl}"
+            "unit": "Oral tablet",
+            "system": "http://snomed.info/sct",
+            "code": "421026006"
           },
           "rateQuantity": {
             "value": 1,
-            "unit": "d",
             "system": "http://unitsofmeasure.org",
             "code": "d"
           }
@@ -434,10 +431,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:d45b5f8c-c146-46e4-be38-108ea86aa79c",
+    "fullUrl": "urn:uuid:dd53100d-37e8-4dad-88ba-ab62b9880547",
     "resource": {
       "resourceType": "Medication",
-      "id": "d45b5f8c-c146-46e4-be38-108ea86aa79c",
+      "id": "dd53100d-37e8-4dad-88ba-ab62b9880547",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -477,10 +474,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:6caa76f6-0227-406e-a04a-39094c847f20",
+    "fullUrl": "urn:uuid:7e054748-7b13-4f16-91e8-2e2fc2caa719",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "6caa76f6-0227-406e-a04a-39094c847f20",
+      "id": "7e054748-7b13-4f16-91e8-2e2fc2caa719",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -512,7 +509,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "reaction": [ {
@@ -526,10 +523,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:370b0edb-1234-4cd2-9ebe-dc5fbbbfede8",
+    "fullUrl": "urn:uuid:c9be8f55-fad1-4304-b3d0-f986ea1bcd32",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "370b0edb-1234-4cd2-9ebe-dc5fbbbfede8",
+      "id": "c9be8f55-fad1-4304-b3d0-f986ea1bcd32",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -561,7 +558,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -579,10 +576,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:34c626c4-2462-4678-b0ec-dc9b8493eb69",
+    "fullUrl": "urn:uuid:5cfb3914-179a-4457-9bf9-18d1739fdb53",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "34c626c4-2462-4678-b0ec-dc9b8493eb69",
+      "id": "5cfb3914-179a-4457-9bf9-18d1739fdb53",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -614,7 +611,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -632,10 +629,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:0189e7cc-85c5-4d32-9979-f21006474ac0",
+    "fullUrl": "urn:uuid:2849a1f4-f7d6-4ead-8358-edcc16bb6b98",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "0189e7cc-85c5-4d32-9979-f21006474ac0",
+      "id": "2849a1f4-f7d6-4ead-8358-edcc16bb6b98",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -667,7 +664,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -682,16 +679,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:efe1f171-e6a8-4407-b15e-b52ade1eefa4",
+    "fullUrl": "urn:uuid:4b9cdf85-8447-4a2d-ab5f-2c676c9d0421",
     "resource": {
       "resourceType": "Condition",
-      "id": "efe1f171-e6a8-4407-b15e-b52ade1eefa4",
+      "id": "4b9cdf85-8447-4a2d-ab5f-2c676c9d0421",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> F20 (F20)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Schizofreni registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -721,17 +718,13 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "onsetDateTime": "2020-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "evidence": [ {
-        "code": [ {
-          "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
-            "code": "8",
-            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
-          } ]
+        "detail": [ {
+          "display": "Diagnosis is covered by the definition of critical condition"
         } ]
       } ],
       "note": [ {
@@ -739,16 +732,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:dc73b9cb-27ac-4090-a8b0-cd292f4b40cc",
+    "fullUrl": "urn:uuid:550bb47b-67f0-40c6-a5ae-2646956666b7",
     "resource": {
       "resourceType": "Condition",
-      "id": "dc73b9cb-27ac-4090-a8b0-cd292f4b40cc",
+      "id": "550bb47b-67f0-40c6-a5ae-2646956666b7",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I25 (I25)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Kronisk iskemisk hjertesykdom registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -778,17 +771,13 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "evidence": [ {
-        "code": [ {
-          "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
-            "code": "8",
-            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
-          } ]
+        "detail": [ {
+          "display": "Diagnosis is covered by the definition of critical condition"
         } ]
       } ],
       "note": [ {
@@ -796,16 +785,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:3fcdbc19-0b2e-41c6-a2ce-15a007b88c85",
+    "fullUrl": "urn:uuid:debb38bc-1d74-41e9-a245-5a0ca179fa60",
     "resource": {
       "resourceType": "Condition",
-      "id": "3fcdbc19-0b2e-41c6-a2ce-15a007b88c85",
+      "id": "debb38bc-1d74-41e9-a245-5a0ca179fa60",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence:</strong> Diagnosen omfattes av definisjonen av kritisk tilstand (8)</p><p><strong>Note:</strong> Astma registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Astma registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
       },
       "clinicalStatus": {
         "coding": [ {
@@ -835,17 +824,13 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "onsetDateTime": "2019-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "evidence": [ {
-        "code": [ {
-          "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CriticalMedicalConditionReason",
-            "code": "8",
-            "display": "Diagnosen omfattes av definisjonen av kritisk tilstand"
-          } ]
+        "detail": [ {
+          "display": "Diagnosis is covered by the definition of critical condition"
         } ]
       } ],
       "note": [ {
@@ -853,16 +838,16 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:e38fe434-830c-41be-b893-fb27e3885882",
+    "fullUrl": "urn:uuid:4c412757-011c-40a2-a112-3ec8f84f54c3",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "e38fe434-830c-41be-b893-fb27e3885882",
+      "id": "4c412757-011c-40a2-a112-3ec8f84f54c3",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
       "text": {
         "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantert hjertestarter (ICD) (10))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p></div>"
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantable defibrillator (72506001))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p></div>"
       },
       "contained": [ {
         "resourceType": "Device",
@@ -870,9 +855,9 @@
         "status": "active",
         "type": {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/ImplantsAndOtherForeignBodies",
-            "code": "10",
-            "display": "Implantert hjertestarter (ICD)"
+            "system": "http://snomed.info/sct",
+            "code": "72506001",
+            "display": "Implantable defibrillator"
           } ],
           "text": "Implantert hjertestarter (ICD)"
         }
@@ -895,15 +880,15 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "timingPeriod": {
         "extension": [ {
@@ -951,7 +936,7 @@
         "text": "B-Glukose"
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -992,7 +977,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1033,7 +1018,7 @@
         "text": "Nyre-estimert GFR (ikke-justert)"
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1076,9 +1061,9 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
@@ -1098,7 +1083,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1151,9 +1136,9 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
@@ -1173,7 +1158,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1226,9 +1211,9 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
@@ -1248,7 +1233,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1271,10 +1256,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:175cf2e6-65e3-46e8-9719-72c96680aede",
+    "fullUrl": "urn:uuid:2eba21c2-6e3c-4ad8-a9e8-fd9ccf6163ba",
     "resource": {
       "resourceType": "Procedure",
-      "id": "175cf2e6-65e3-46e8-9719-72c96680aede",
+      "id": "2eba21c2-6e3c-4ad8-a9e8-fd9ccf6163ba",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -1302,7 +1287,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:88e06dae-785a-4299-a40f-3daeaeab3e7a"
+        "reference": "urn:uuid:6b4aea80-8d7e-4066-9079-07ee8b065b5f"
       },
       "performedDateTime": "2026-09-20T09:15:00+02:00",
       "note": [ {

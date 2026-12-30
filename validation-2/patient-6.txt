@@ -1,0 +1,59 @@
+adam@Telemark ntnu-master-scr2eps % java -jar $FHIR_VALIDATOR_JAR -version 4.0.1 -ig 'hl7.fhir.eu.eps#1.0.0-ballot' sample-data/patient-6/output-eps/eps.json
+FHIR Validation tool Version 7.0.10 (Git# a483447cc40f). Built 2026-12-09T05:29:31.693Z (21 days old)
+  Java:   25.0.1 from /Users/adam/Development/Tools/zulu25.30.17-ca-jdk25.0.1-macosx_aarch64/zulu-25.jdk/Contents/Home on aarch64 (64bit). 4096MB available
+  Paths:  Current = /Users/adam/Development/EHealth/ntnu-master-scr2eps, Package Cache = /Users/adam/.fhir/packages
+  Params: -version 4.0.1 -ig hl7.fhir.eu.eps#1.0.0-ballot sample-data/patient-6/output-eps/eps.json
+  Locale: United States/US
+  Jurisdiction: United States of America
+Loading
+  Loading FHIR v4.0.1 from hl7.fhir.r4.core#4.0.1
+  Load hl7.terminology.r4#6.2.0 - 4288 resources (00:03.065)
+  Load hl7.fhir.uv.extensions.r4#5.2.0 - 759 resources (00:00.642)
+  Loaded FHIR - 8265 resources (00:00.000)
+  Terminology Cache at /var/folders/bd/zmdqpgbd0gdf369yy7gtmw4w0000gn/T/default-tx-cache/r4
+  Terminology server https://tx.fhir.org - Version Connected to Terminology Server at https://tx.fhir.org (00:01.056)
+  Load hl7.terminology#7.6.0 - 4217 resources (00:00.760)
+  Load hl7.terminology.r5#7.5.0 - 4190 resources (00:00.282)
+  Load hl7.fhir.uv.extensions#5.4.1 - 885 resources (00:00.322)
+  Load hl7.terminology.r4#7.1.0 - 4072 resources (00:00.070)
+  Load hl7.fhir.uv.extensions.r4#5.3.0 - 885 resources (00:00.387)
+  Load hl7.terminology.r4#6.5.0 - 4357 resources (00:00.098)
+  Load hl7.fhir.uv.smart-app-launch#2.0.0 - 1 resources (00:00.003)
+  Load hl7.fhir.uv.ipa#1.1.0 - 16 resources (00:00.000)
+  Load hl7.fhir.uv.ips#2.0.0 - 71 resources (00:00.002)
+  Load hl7.fhir.uv.xver-r5.r4#0.1.0 - 4707 resources (00:00.077)
+  Load hl7.fhir.eu.extensions.r4#1.3.0 - 11 resources (00:00.001)
+  Load hl7.terminology.r4#6.3.0 - 4339 resources (00:00.112)
+  Load ihe.pharm.mpd.r4#1.0.0-comment-2 - 40 resources (00:00.001)
+  Load hl7.fhir.eu.base#2.0.0 - 31 resources (00:00.000)
+  Load hl7.fhir.eu.eps#1.0.0-ballot - 25 resources (00:00.000)
+  Package Summary: [hl7.fhir.r4.core#4.0.1, hl7.fhir.xver-extensions#0.1.0, hl7.terminology.r4#6.2.0, hl7.fhir.uv.extensions.r4#5.2.0, hl7.terminology#7.6.0, hl7.terminology.r5#7.5.0, hl7.fhir.uv.extensions#5.4.1, hl7.terminology.r4#7.1.0, hl7.fhir.uv.extensions.r4#5.3.0, hl7.terminology.r4#6.5.0, hl7.fhir.uv.smart-app-launch#2.0.0, hl7.fhir.uv.ipa#1.1.0, hl7.fhir.uv.ips#2.0.0, hl7.fhir.uv.xver-r5.r4#0.1.0, hl7.fhir.eu.extensions.r4#1.3.0, hl7.terminology.r4#6.3.0, ihe.pharm.mpd.r4#1.0.0-comment-2, hl7.fhir.eu.base#2.0.0, hl7.fhir.eu.eps#1.0.0-ballot]
+  Get set... 
+  ...go! (00:02.491)
+Cached new session. Cache size = 1
+Sources to validate: sample-data/patient-6/output-eps/eps.json
+Validating
+  Validate sample-data/patient-6/output-eps/eps.json
+ 00:01.859
+Done. Times: Loading: 00:09.409, validation: 00:01.859. Memory = 747Mb
+
+Success: 0 errors, 0 warnings, 17 notes
+  Information @ Bundle.entry[4].resource/*AllergyIntolerance/1ce10ef9-571a-4fe1-8def-51bae8ed6afd*/.code (line 318, col8): None of the codings provided are in the value set 'Allergies & Intolerances - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips|2.0.0), and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#C07AB02), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[4].resource/*AllergyIntolerance/1ce10ef9-571a-4fe1-8def-51bae8ed6afd*/.code (line 318, col8): None of the codings provided are in the value set 'eHDSI Allergen No Drug' (http://terminology.ehdsi.eu/ValueSet/eHDSIAllergenNoDrug|0.2.0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#C07AB02), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[5].resource/*AllergyIntolerance/e2e494ee-f14f-4f9c-af8c-7902228d8609*/.code (line 368, col8): None of the codings provided are in the value set 'Allergies & Intolerances - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips|2.0.0), and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#J01AA10), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[5].resource/*AllergyIntolerance/e2e494ee-f14f-4f9c-af8c-7902228d8609*/.code (line 368, col8): None of the codings provided are in the value set 'eHDSI Allergen No Drug' (http://terminology.ehdsi.eu/ValueSet/eHDSIAllergenNoDrug|0.2.0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#J01AA10), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[6].resource/*AllergyIntolerance/c2ecfc06-595d-4d48-a0f4-3fe224d963c5*/.code (line 417, col8): None of the codings provided are in the value set 'Allergies & Intolerances - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips|2.0.0), and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#J01CA04), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[6].resource/*AllergyIntolerance/c2ecfc06-595d-4d48-a0f4-3fe224d963c5*/.code (line 417, col8): None of the codings provided are in the value set 'eHDSI Allergen No Drug' (http://terminology.ehdsi.eu/ValueSet/eHDSIAllergenNoDrug|0.2.0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#J01CA04), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[7].resource/*AllergyIntolerance/3f5e9e8b-77b7-4555-8acc-bd6f076306ad*/.code (line 467, col8): None of the codings provided are in the value set 'Allergies & Intolerances - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips|2.0.0), and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#N02BA01), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[7].resource/*AllergyIntolerance/3f5e9e8b-77b7-4555-8acc-bd6f076306ad*/.code (line 467, col8): None of the codings provided are in the value set 'eHDSI Allergen No Drug' (http://terminology.ehdsi.eu/ValueSet/eHDSIAllergenNoDrug|0.2.0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://www.whocc.no/atc#N02BA01), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[7].resource/*AllergyIntolerance/3f5e9e8b-77b7-4555-8acc-bd6f076306ad*/.reaction[0].manifestation[0] (line 480, col10): None of the codings provided are in the value set 'Allergy Reaction - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/allergy-reaction-uv-ips|2.0.0), and a coding is recommended to come from this value set (codes = http://snomed.info/sct#45007003), validating against International Patient Summary Implementation Guide v2.0.0
+  Information @ Bundle.entry[7].resource/*AllergyIntolerance/3f5e9e8b-77b7-4555-8acc-bd6f076306ad*/.reaction[0].manifestation[0] (line 480, col10): None of the codings provided are in the value set 'eHDSI Reaction Allergy' (http://terminology.ehdsi.eu/ValueSet/eHDSIReactionAllergy|0.2.0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://snomed.info/sct#45007003), validating against International Patient Summary Implementation Guide v2.0.0
+  Information @ Bundle.entry[8].resource/*Condition/224c3e97-c174-4cb1-86fa-dfdb04406031*/.code (line 522, col8): None of the codings provided are in the value set 'Problems - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips|2.0.0), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/sid/icd-10#I10), validating against HL7 Europe Base and Core FHIR IG v2.0.0
+  Information @ Bundle.entry[9].resource/*DeviceUseStatement/04ca8b29-fffa-4bc3-8d0c-6ce21dcdb169*/.timing.ofType(Period) (line 592, col8): This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice), validating against International Patient Summary Implementation Guide v2.0.0
+  Information @ Bundle.entry[10].resource/*DeviceUseStatement/e3de1582-b26f-4d04-bb7c-3e835427a3bb*/.timing.ofType(Period) (line 659, col8): This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice), validating against International Patient Summary Implementation Guide v2.0.0
+  Information @ Bundle.entry[11].resource/*DeviceUseStatement/310a1654-c429-499f-9ef7-8a4e0f70f02d*/.timing.ofType(Period) (line 729, col8): This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice), validating against International Patient Summary Implementation Guide v2.0.0
+  Information @ Bundle.entry[12].resource/*DeviceUseStatement/d96030cd-3ad9-4aff-bf10-db9f1ace6a51*/.timing.ofType(Period) (line 796, col8): This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice), validating against International Patient Summary Implementation Guide v2.0.0
+  Information @ Bundle.entry[13].resource/*Procedure/3811244e-a26f-4fc5-850e-a1f57df597a3*/ (line 812, col6): 28726007 ('Corneal structure') can be on either side, but no side is given - in the code, the body site, or a laterality
+  Information @ Bundle.entry[3].resource/*Medication/6838cd1a-8871-4361-99a2-f1d26f74bb84*/.form (line 282, col8): None of the codings provided are in the value set 'SNOMED CT Form Codes' (http://hl7.org/fhir/ValueSet/medication-form-codes|4.0.1), and a coding is recommended to come from this value set (codes = http://snomed.info/sct#421026006), validating against International Patient Summary Implementation Guide v2.0.0
+Done. Times: Loading: 00:09.409, validation: 00:01.859. Max Memory = 4Gb
+adam@Telemark ntnu-master-scr2eps % 

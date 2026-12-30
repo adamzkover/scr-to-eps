@@ -53,6 +53,7 @@ import no.ntnu.folk.adamzk.scr.ScrMedicalDevicesImplantsConverter;
 import no.ntnu.folk.adamzk.scr.ScrObservationConverter;
 import no.ntnu.folk.adamzk.scr.ScrProcedureConverter;
 import no.ntnu.folk.adamzk.scr.ScrProfiles;
+import no.ntnu.folk.adamzk.terminology.TerminologyPostProcessor;
 import no.ntnu.folk.adamzk.terminology.TerminologyService;
 
 public final class EpsBundle {
@@ -190,6 +191,7 @@ public final class EpsBundle {
         }
 
         linkObservationsToDiagnosticReports();
+        TerminologyPostProcessor.process(bundle);
 
         return this;
     }

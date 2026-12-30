@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "abc0f229-c9c6-4d02-b05f-f58b2763b945",
+  "id": "a3902143-3474-44fa-acf4-19fdf7e7c928",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:abc0f229-c9c6-4d02-b05f-f58b2763b945"
+    "value": "urn:uuid:a3902143-3474-44fa-acf4-19fdf7e7c928"
   },
   "type": "document",
-  "timestamp": "2026-12-29T13:55:39.371+01:00",
+  "timestamp": "2026-12-30T15:42:19.471+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:b015d892-99ae-491a-b7a1-393991b4e8e4",
+    "fullUrl": "urn:uuid:c9a31842-057a-4497-b333-53e38700ad5d",
     "resource": {
       "resourceType": "Composition",
-      "id": "b015d892-99ae-491a-b7a1-393991b4e8e4",
+      "id": "c9a31842-057a-4497-b333-53e38700ad5d",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:b015d892-99ae-491a-b7a1-393991b4e8e4"
+        "value": "urn:uuid:c9a31842-057a-4497-b333-53e38700ad5d"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
-      "date": "2026-12-29T13:55:39+01:00",
+      "date": "2026-12-30T15:42:19+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -76,13 +76,13 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:47e9e922-681e-407b-b9cf-6e6a94b97fe7"
+          "reference": "urn:uuid:d8ea29fc-8649-4c90-a1d8-47497196010c"
         }, {
-          "reference": "urn:uuid:a836dc68-afe2-4927-9244-5c314867cf6a"
+          "reference": "urn:uuid:51204d0f-4050-403e-bf0d-580da2e6d139"
         }, {
-          "reference": "urn:uuid:38fe5370-67ec-47c9-b157-d2615c27b92e"
+          "reference": "urn:uuid:8f760561-cb04-44c9-8785-4781318a65a1"
         }, {
-          "reference": "urn:uuid:6281be7e-58a3-4e34-bdba-ee4a3a4d71ae"
+          "reference": "urn:uuid:b678bd81-5acf-43b3-b374-5f4bc2ce3374"
         } ]
       }, {
         "title": "Medications",
@@ -98,7 +98,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Inlyta tab 1 mg'</p><p>ATC code: L01EK01</p><p>SNOMED CT code: 765732008 (Axitinib 1 mg oral tablet)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:19f01a77-74d1-47aa-b620-d9aa34225466"
+          "reference": "urn:uuid:be3b99eb-6f43-4d96-a68d-081a15ca8a7d"
         } ]
       }, {
         "title": "Immunizations",
@@ -164,7 +164,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Renal dialysis (265764009)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:8e3d0663-8428-44c1-ad5e-735184c652a1"
+          "reference": "urn:uuid:307ef28e-d24a-4bd8-b507-b12d9ea06d77"
         } ]
       }, {
         "title": "Medical Devices",
@@ -189,10 +189,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e",
+    "fullUrl": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d",
     "resource": {
       "resourceType": "Patient",
-      "id": "ba258f84-c7a1-4a59-81cb-807a234fa12e",
+      "id": "e56e8cae-0371-4b09-a9ac-a3164a3d803d",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -211,10 +211,10 @@
       "birthDate": "1980-11-06"
     }
   }, {
-    "fullUrl": "urn:uuid:19f01a77-74d1-47aa-b620-d9aa34225466",
+    "fullUrl": "urn:uuid:be3b99eb-6f43-4d96-a68d-081a15ca8a7d",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "19f01a77-74d1-47aa-b620-d9aa34225466",
+      "id": "be3b99eb-6f43-4d96-a68d-081a15ca8a7d",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -224,12 +224,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:745ef3f9-7133-4018-a52d-b56108fc18ad"
+        "reference": "urn:uuid:f108f36e-ea56-47cb-afd8-dd130bf92e9c"
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
-      "effectiveDateTime": "2026-12-29T13:55:39+01:00",
+      "effectiveDateTime": "2026-12-30T15:42:19+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -244,13 +244,12 @@
         "doseAndRate": [ {
           "doseQuantity": {
             "value": 1,
-            "unit": "{tbl}",
-            "system": "http://unitsofmeasure.org",
-            "code": "{tbl}"
+            "unit": "Oral tablet",
+            "system": "http://snomed.info/sct",
+            "code": "421026006"
           },
           "rateQuantity": {
             "value": 1,
-            "unit": "d",
             "system": "http://unitsofmeasure.org",
             "code": "d"
           }
@@ -258,10 +257,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:745ef3f9-7133-4018-a52d-b56108fc18ad",
+    "fullUrl": "urn:uuid:f108f36e-ea56-47cb-afd8-dd130bf92e9c",
     "resource": {
       "resourceType": "Medication",
-      "id": "745ef3f9-7133-4018-a52d-b56108fc18ad",
+      "id": "f108f36e-ea56-47cb-afd8-dd130bf92e9c",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -301,10 +300,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:47e9e922-681e-407b-b9cf-6e6a94b97fe7",
+    "fullUrl": "urn:uuid:d8ea29fc-8649-4c90-a1d8-47497196010c",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "47e9e922-681e-407b-b9cf-6e6a94b97fe7",
+      "id": "d8ea29fc-8649-4c90-a1d8-47497196010c",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -336,7 +335,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -354,10 +353,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a836dc68-afe2-4927-9244-5c314867cf6a",
+    "fullUrl": "urn:uuid:51204d0f-4050-403e-bf0d-580da2e6d139",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "a836dc68-afe2-4927-9244-5c314867cf6a",
+      "id": "51204d0f-4050-403e-bf0d-580da2e6d139",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -389,7 +388,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -404,10 +403,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:38fe5370-67ec-47c9-b157-d2615c27b92e",
+    "fullUrl": "urn:uuid:8f760561-cb04-44c9-8785-4781318a65a1",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "38fe5370-67ec-47c9-b157-d2615c27b92e",
+      "id": "8f760561-cb04-44c9-8785-4781318a65a1",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -439,7 +438,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -457,10 +456,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:6281be7e-58a3-4e34-bdba-ee4a3a4d71ae",
+    "fullUrl": "urn:uuid:b678bd81-5acf-43b3-b374-5f4bc2ce3374",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "6281be7e-58a3-4e34-bdba-ee4a3a4d71ae",
+      "id": "b678bd81-5acf-43b3-b374-5f4bc2ce3374",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -492,7 +491,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -535,7 +534,7 @@
         "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -576,7 +575,7 @@
         "text": "B-Glukose"
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -617,7 +616,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -658,7 +657,7 @@
         "text": "Nyre-estimert GFR (ikke-justert)"
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -701,9 +700,9 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
@@ -723,7 +722,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -776,9 +775,9 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
@@ -798,7 +797,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -842,9 +841,9 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
@@ -864,7 +863,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -911,9 +910,9 @@
         },
         "code": [ {
           "coding": [ {
-            "system": "http://nhn.no/kj/fhir/CodeSystem/CategoriesOfHealthProfessionals",
-            "code": "LE",
-            "display": "Lege"
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
           } ]
         } ]
       } ],
@@ -933,7 +932,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -956,10 +955,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:8e3d0663-8428-44c1-ad5e-735184c652a1",
+    "fullUrl": "urn:uuid:307ef28e-d24a-4bd8-b507-b12d9ea06d77",
     "resource": {
       "resourceType": "Procedure",
-      "id": "8e3d0663-8428-44c1-ad5e-735184c652a1",
+      "id": "307ef28e-d24a-4bd8-b507-b12d9ea06d77",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -987,7 +986,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:ba258f84-c7a1-4a59-81cb-807a234fa12e"
+        "reference": "urn:uuid:e56e8cae-0371-4b09-a9ac-a3164a3d803d"
       },
       "performedDateTime": "2026-09-20T09:15:00+02:00"
     }

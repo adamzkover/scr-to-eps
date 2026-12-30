@@ -175,12 +175,12 @@ public final class M1Parser {
                             dose.setValue(new BigDecimal(amount));
                         }
                         if (!unit.isEmpty()) {
-                            String translatedUnit = TerminologyService.translateUnit("7480", unit,
+                            Coding translatedUnit = TerminologyService.translateUnit("7480", unit,
                                     "M1 Dosering Mengde unit");
                             if (translatedUnit != null) {
-                                dose.setUnit(translatedUnit);
-                                dose.setSystem(TerminologyService.UCUM_SYSTEM);
-                                dose.setCode(translatedUnit);
+                                dose.setUnit(translatedUnit.getDisplay());
+                                dose.setSystem(translatedUnit.getSystem());
+                                dose.setCode(translatedUnit.getCode());
                             } else {
                                 dose.setUnit(unit);
                             }
@@ -195,12 +195,12 @@ public final class M1Parser {
                             rate.setValue(new BigDecimal(intervalValue));
                         }
                         if (!intervalUnit.isEmpty()) {
-                            String translatedUnit = TerminologyService.translateUnit("9088", intervalUnit,
+                            Coding translatedUnit = TerminologyService.translateUnit("9088", intervalUnit,
                                     "M1 Dosering Intervall unit");
                             if (translatedUnit != null) {
-                                rate.setUnit(translatedUnit);
-                                rate.setSystem(TerminologyService.UCUM_SYSTEM);
-                                rate.setCode(translatedUnit);
+                                rate.setUnit(translatedUnit.getDisplay());
+                                rate.setSystem(translatedUnit.getSystem());
+                                rate.setCode(translatedUnit.getCode());
                             } else {
                                 rate.setUnit(intervalUnit);
                             }

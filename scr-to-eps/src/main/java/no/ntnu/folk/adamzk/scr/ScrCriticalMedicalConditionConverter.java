@@ -101,12 +101,17 @@ public class ScrCriticalMedicalConditionConverter {
         // stage can be transferred unchanged
         epsCondition.setStage(scrCondition.getStage());
 
-        // evidence needs terminology mapping
-        // TODO
+        // Evidence reason codes are translated to English and stored as evidence details.
         for (var evidence : scrCondition.getEvidence()) {
             var epsEvidence = epsCondition.addEvidence();
-            epsEvidence.setCode(evidence.getCode());
             epsEvidence.setDetail(evidence.getDetail());
+
+            for (var evidenceCode : evidence.getCode()) {
+                for (var coding : evidenceCode.getCoding()) {
+                    epsEvidence.addDetail(new Reference().setDisplay(
+                            TerminologyService.translateCriticalMedicalConditionReason(coding)));
+                }
+            }
         }
 
         // note can be transferred unchanged
