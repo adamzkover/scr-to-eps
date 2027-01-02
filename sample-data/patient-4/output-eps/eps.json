@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "13c86e25-9c6e-43d0-a9a1-2465cd2c2985",
+  "id": "98afe2ea-8623-48d4-a62e-d9db5ff897e4",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:13c86e25-9c6e-43d0-a9a1-2465cd2c2985"
+    "value": "urn:uuid:98afe2ea-8623-48d4-a62e-d9db5ff897e4"
   },
   "type": "document",
-  "timestamp": "2026-12-30T15:35:56.291+01:00",
+  "timestamp": "2027-01-01T21:27:04.399+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:b8a43556-8d2d-4d30-a1f9-d6fd7e151294",
+    "fullUrl": "urn:uuid:f5cb42fe-fd8a-4944-8fc3-270e9263ec8b",
     "resource": {
       "resourceType": "Composition",
-      "id": "b8a43556-8d2d-4d30-a1f9-d6fd7e151294",
+      "id": "f5cb42fe-fd8a-4944-8fc3-270e9263ec8b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:b8a43556-8d2d-4d30-a1f9-d6fd7e151294"
+        "value": "urn:uuid:f5cb42fe-fd8a-4944-8fc3-270e9263ec8b"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
-      "date": "2026-12-30T15:35:56+01:00",
+      "date": "2027-01-01T21:27:04+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,7 +56,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J45 (J45)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Astma registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:5efd1a71-d884-4798-a128-2143a0ce9c9f"
+          "reference": "urn:uuid:77fad2b3-95bd-4e65-8380-29e73d13f2ed"
         } ]
       }, {
         "title": "Allergies",
@@ -72,15 +72,15 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Skin reaction - finding (366667001)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:4ac9635c-aa88-419e-9f63-a0d0a4fc96c0"
+          "reference": "urn:uuid:b9d438a5-0324-48e1-9cf7-26afa2cb13ed"
         }, {
-          "reference": "urn:uuid:1518add3-569c-49b3-80d1-0cab8033f44a"
+          "reference": "urn:uuid:5114afd1-3a1e-4c64-9c1a-63a025713d52"
         }, {
-          "reference": "urn:uuid:733c8d96-39b5-44d5-b8f3-c76bf349935f"
+          "reference": "urn:uuid:ca88f702-fed1-4fa3-86e1-3697c1481b13"
         }, {
-          "reference": "urn:uuid:68e6d399-e83c-4fa0-9a2e-12836a1ec8ad"
+          "reference": "urn:uuid:edd1f851-3941-417b-8dfd-244af190c209"
         }, {
-          "reference": "urn:uuid:08581349-6666-432e-a740-cb39dc7c764f"
+          "reference": "urn:uuid:8411fa50-5440-4cb4-99d1-0c56ce83a919"
         } ]
       }, {
         "title": "Medications",
@@ -96,15 +96,15 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Ondansetron Bluefish tab 8 mg'</p><p>ATC code: A04AA01</p><p>SNOMED CT code: 783365006 (Ondansetron (as ondansetron hydrochloride) 8 mg oral tablet)</p><div><p>Medication 'Mylotarg pulv til kons til inf væske, oppl 5 mg'</p><p>ATC code: L01FX02</p><p>SNOMED CT code: 1237165004 (Gemtuzumab ozogamicin 5 mg powder for solution for infusion vial)</p></div><div><p>Medication 'Atomoxetin puren kaps 10 mg'</p><p>ATC code: N06BA09</p><p>SNOMED CT code: 407040005 (Atomoxetine (as atomoxetine hydrochloride) 10 mg oral capsule)</p></div><div><p>Medication 'Plenadren tab modif frisetting 20 mg'</p><p>ATC code: H02AB09</p><p>SNOMED CT code: 325374007 (Hydrocortisone 20 mg oral tablet)</p></div><div><p>Medication 'Reltebon Depot depottab 5 mg'</p><p>ATC code: N02AA05</p><p>SNOMED CT code: 375289002 (Oxycodone hydrochloride 5 mg oral tablet)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:5eb2169c-ed39-4165-9d4a-62dbe3972562"
+          "reference": "urn:uuid:12776f99-3aa3-4076-b819-e0c952ca8493"
         }, {
-          "reference": "urn:uuid:1390f240-131a-4402-a0b0-ed81ebce786b"
+          "reference": "urn:uuid:db9fbfbb-0528-4eaa-a7d4-0f88bc5d7ded"
         }, {
-          "reference": "urn:uuid:a6391532-d573-48fd-86c5-76fb0eded9f8"
+          "reference": "urn:uuid:9001d305-ac7f-486b-a458-66311fa6889b"
         }, {
-          "reference": "urn:uuid:29db3af4-beb3-45ec-a4fb-2215ebe5cee4"
+          "reference": "urn:uuid:b2221779-28ff-4746-ba08-c41510f89691"
         }, {
-          "reference": "urn:uuid:348fb383-763e-473d-b7d5-dda72b601b84"
+          "reference": "urn:uuid:225183fc-4f73-430f-9ed5-1a2e5382b238"
         } ]
       }, {
         "title": "Immunizations",
@@ -158,11 +158,11 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Procedure (71388002)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Note:</strong> Oppfølging av annen viktig behandling er planlagt og dokumentert.</p><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Renal dialysis (265764009)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p></div><div><p><strong>Status:</strong> In progress (in-progress)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Drug addiction therapy (266707007)</p><p><strong>Performed:</strong> 2026-09-20T09:15:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Note:</strong> Oppfølging av lar (legemiddelassistert rehabilitering) er planlagt og dokumentert.</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:805c6378-6bd2-4f90-82e8-281d60e635be"
+          "reference": "urn:uuid:a73dc0ea-3de3-4053-8abd-9627a62c878e"
         }, {
-          "reference": "urn:uuid:8cb0e3f7-0c8f-4ab3-bf95-a8b50687e99f"
+          "reference": "urn:uuid:ee7cc5e7-3f75-4a33-8c84-faeb75a5700b"
         }, {
-          "reference": "urn:uuid:cd8468de-12a0-4a4e-b9d2-cd490aa82aef"
+          "reference": "urn:uuid:9563d1cf-3c9a-4279-8632-7652d7f8bde4"
         } ]
       }, {
         "title": "Medical Devices",
@@ -178,15 +178,15 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronary artery stent (705643001))</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:d08300da-9f24-4a5b-93b3-ecaf571d02f4"
+          "reference": "urn:uuid:feb547ea-069e-4656-aa40-c5ca756021da"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65",
+    "fullUrl": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc",
     "resource": {
       "resourceType": "Patient",
-      "id": "c67d2d09-4f51-45ff-b490-681d9439ed65",
+      "id": "17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -205,10 +205,10 @@
       "birthDate": "2000-11-07"
     }
   }, {
-    "fullUrl": "urn:uuid:5eb2169c-ed39-4165-9d4a-62dbe3972562",
+    "fullUrl": "urn:uuid:12776f99-3aa3-4076-b819-e0c952ca8493",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "5eb2169c-ed39-4165-9d4a-62dbe3972562",
+      "id": "12776f99-3aa3-4076-b819-e0c952ca8493",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -218,12 +218,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:cfff5e2d-a780-40a0-909c-dca7862c9426"
+        "reference": "urn:uuid:28c16f97-dd46-4069-9efe-adc382ab7d52"
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
-      "effectiveDateTime": "2026-12-30T15:35:56+01:00",
+      "effectiveDateTime": "2027-01-01T21:27:04+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -251,10 +251,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:cfff5e2d-a780-40a0-909c-dca7862c9426",
+    "fullUrl": "urn:uuid:28c16f97-dd46-4069-9efe-adc382ab7d52",
     "resource": {
       "resourceType": "Medication",
-      "id": "cfff5e2d-a780-40a0-909c-dca7862c9426",
+      "id": "28c16f97-dd46-4069-9efe-adc382ab7d52",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -274,10 +274,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Ondansetron Bluefish tab 8 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "142266"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -294,10 +290,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:1390f240-131a-4402-a0b0-ed81ebce786b",
+    "fullUrl": "urn:uuid:db9fbfbb-0528-4eaa-a7d4-0f88bc5d7ded",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "1390f240-131a-4402-a0b0-ed81ebce786b",
+      "id": "db9fbfbb-0528-4eaa-a7d4-0f88bc5d7ded",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -307,12 +303,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:bc4fef51-3a0a-42ae-a02d-83162b3c3f6b"
+        "reference": "urn:uuid:dd6dd808-d480-42c0-a9ee-e474a20f2324"
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
-      "effectiveDateTime": "2026-12-30T15:35:56+01:00",
+      "effectiveDateTime": "2027-01-01T21:27:04+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -340,10 +336,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:bc4fef51-3a0a-42ae-a02d-83162b3c3f6b",
+    "fullUrl": "urn:uuid:dd6dd808-d480-42c0-a9ee-e474a20f2324",
     "resource": {
       "resourceType": "Medication",
-      "id": "bc4fef51-3a0a-42ae-a02d-83162b3c3f6b",
+      "id": "dd6dd808-d480-42c0-a9ee-e474a20f2324",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -363,10 +359,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Mylotarg pulv til kons til inf væske, oppl 5 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "056196"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -383,10 +375,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:a6391532-d573-48fd-86c5-76fb0eded9f8",
+    "fullUrl": "urn:uuid:9001d305-ac7f-486b-a458-66311fa6889b",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "a6391532-d573-48fd-86c5-76fb0eded9f8",
+      "id": "9001d305-ac7f-486b-a458-66311fa6889b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -396,12 +388,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:2452fcf0-49a9-426d-ae00-5cc914d8f465"
+        "reference": "urn:uuid:2eba7d1e-2d3c-44ca-b6ed-6944879e7521"
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
-      "effectiveDateTime": "2026-12-30T15:35:56+01:00",
+      "effectiveDateTime": "2027-01-01T21:27:04+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -429,10 +421,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:2452fcf0-49a9-426d-ae00-5cc914d8f465",
+    "fullUrl": "urn:uuid:2eba7d1e-2d3c-44ca-b6ed-6944879e7521",
     "resource": {
       "resourceType": "Medication",
-      "id": "2452fcf0-49a9-426d-ae00-5cc914d8f465",
+      "id": "2eba7d1e-2d3c-44ca-b6ed-6944879e7521",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -452,10 +444,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Atomoxetin puren kaps 10 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "348416"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -472,10 +460,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:29db3af4-beb3-45ec-a4fb-2215ebe5cee4",
+    "fullUrl": "urn:uuid:b2221779-28ff-4746-ba08-c41510f89691",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "29db3af4-beb3-45ec-a4fb-2215ebe5cee4",
+      "id": "b2221779-28ff-4746-ba08-c41510f89691",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -485,12 +473,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:6bdf2d6c-94cf-4e59-8cc4-4cb7afdefef1"
+        "reference": "urn:uuid:bcadad76-a1f0-496c-bb7b-4f25c673c649"
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
-      "effectiveDateTime": "2026-12-30T15:35:56+01:00",
+      "effectiveDateTime": "2027-01-01T21:27:04+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -518,10 +506,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:6bdf2d6c-94cf-4e59-8cc4-4cb7afdefef1",
+    "fullUrl": "urn:uuid:bcadad76-a1f0-496c-bb7b-4f25c673c649",
     "resource": {
       "resourceType": "Medication",
-      "id": "6bdf2d6c-94cf-4e59-8cc4-4cb7afdefef1",
+      "id": "bcadad76-a1f0-496c-bb7b-4f25c673c649",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -541,10 +529,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Plenadren tab modif frisetting 20 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "424199"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -561,10 +545,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:348fb383-763e-473d-b7d5-dda72b601b84",
+    "fullUrl": "urn:uuid:225183fc-4f73-430f-9ed5-1a2e5382b238",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "348fb383-763e-473d-b7d5-dda72b601b84",
+      "id": "225183fc-4f73-430f-9ed5-1a2e5382b238",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -574,12 +558,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:26638c30-57ba-4156-8a44-45a8a77e7526"
+        "reference": "urn:uuid:a2adbc10-4901-4507-8f5a-c41bcaea3a47"
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
-      "effectiveDateTime": "2026-12-30T15:35:56+01:00",
+      "effectiveDateTime": "2027-01-01T21:27:04+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -607,10 +591,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:26638c30-57ba-4156-8a44-45a8a77e7526",
+    "fullUrl": "urn:uuid:a2adbc10-4901-4507-8f5a-c41bcaea3a47",
     "resource": {
       "resourceType": "Medication",
-      "id": "26638c30-57ba-4156-8a44-45a8a77e7526",
+      "id": "a2adbc10-4901-4507-8f5a-c41bcaea3a47",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -630,10 +614,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Reltebon Depot depottab 5 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "588435"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -650,10 +630,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:4ac9635c-aa88-419e-9f63-a0d0a4fc96c0",
+    "fullUrl": "urn:uuid:b9d438a5-0324-48e1-9cf7-26afa2cb13ed",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "4ac9635c-aa88-419e-9f63-a0d0a4fc96c0",
+      "id": "b9d438a5-0324-48e1-9cf7-26afa2cb13ed",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -685,7 +665,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -700,10 +680,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:1518add3-569c-49b3-80d1-0cab8033f44a",
+    "fullUrl": "urn:uuid:5114afd1-3a1e-4c64-9c1a-63a025713d52",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "1518add3-569c-49b3-80d1-0cab8033f44a",
+      "id": "5114afd1-3a1e-4c64-9c1a-63a025713d52",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -735,7 +715,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -753,10 +733,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:733c8d96-39b5-44d5-b8f3-c76bf349935f",
+    "fullUrl": "urn:uuid:ca88f702-fed1-4fa3-86e1-3697c1481b13",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "733c8d96-39b5-44d5-b8f3-c76bf349935f",
+      "id": "ca88f702-fed1-4fa3-86e1-3697c1481b13",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -788,7 +768,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -803,10 +783,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:68e6d399-e83c-4fa0-9a2e-12836a1ec8ad",
+    "fullUrl": "urn:uuid:edd1f851-3941-417b-8dfd-244af190c209",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "68e6d399-e83c-4fa0-9a2e-12836a1ec8ad",
+      "id": "edd1f851-3941-417b-8dfd-244af190c209",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -838,7 +818,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -856,10 +836,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:08581349-6666-432e-a740-cb39dc7c764f",
+    "fullUrl": "urn:uuid:8411fa50-5440-4cb4-99d1-0c56ce83a919",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "08581349-6666-432e-a740-cb39dc7c764f",
+      "id": "8411fa50-5440-4cb4-99d1-0c56ce83a919",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -891,7 +871,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -906,10 +886,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:5efd1a71-d884-4798-a128-2143a0ce9c9f",
+    "fullUrl": "urn:uuid:77fad2b3-95bd-4e65-8380-29e73d13f2ed",
     "resource": {
       "resourceType": "Condition",
-      "id": "5efd1a71-d884-4798-a128-2143a0ce9c9f",
+      "id": "77fad2b3-95bd-4e65-8380-29e73d13f2ed",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -945,7 +925,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -959,10 +939,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:d08300da-9f24-4a5b-93b3-ecaf571d02f4",
+    "fullUrl": "urn:uuid:feb547ea-069e-4656-aa40-c5ca756021da",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "d08300da-9f24-4a5b-93b3-ecaf571d02f4",
+      "id": "feb547ea-069e-4656-aa40-c5ca756021da",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1009,7 +989,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1054,7 +1034,7 @@
         "text": "B-Glukose"
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1119,7 +1099,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1136,10 +1116,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:805c6378-6bd2-4f90-82e8-281d60e635be",
+    "fullUrl": "urn:uuid:a73dc0ea-3de3-4053-8abd-9627a62c878e",
     "resource": {
       "resourceType": "Procedure",
-      "id": "805c6378-6bd2-4f90-82e8-281d60e635be",
+      "id": "a73dc0ea-3de3-4053-8abd-9627a62c878e",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -1167,7 +1147,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "performedDateTime": "2026-09-20T09:15:00+02:00",
       "note": [ {
@@ -1175,10 +1155,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:8cb0e3f7-0c8f-4ab3-bf95-a8b50687e99f",
+    "fullUrl": "urn:uuid:ee7cc5e7-3f75-4a33-8c84-faeb75a5700b",
     "resource": {
       "resourceType": "Procedure",
-      "id": "8cb0e3f7-0c8f-4ab3-bf95-a8b50687e99f",
+      "id": "ee7cc5e7-3f75-4a33-8c84-faeb75a5700b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -1206,15 +1186,15 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "performedDateTime": "2026-09-20T09:15:00+02:00"
     }
   }, {
-    "fullUrl": "urn:uuid:cd8468de-12a0-4a4e-b9d2-cd490aa82aef",
+    "fullUrl": "urn:uuid:9563d1cf-3c9a-4279-8632-7652d7f8bde4",
     "resource": {
       "resourceType": "Procedure",
-      "id": "cd8468de-12a0-4a4e-b9d2-cd490aa82aef",
+      "id": "9563d1cf-3c9a-4279-8632-7652d7f8bde4",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -1242,7 +1222,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:c67d2d09-4f51-45ff-b490-681d9439ed65"
+        "reference": "urn:uuid:17ec8eb3-1a0e-4d6b-a3e3-a05e5ee9e1dc"
       },
       "performedDateTime": "2026-09-20T09:15:00+02:00",
       "note": [ {

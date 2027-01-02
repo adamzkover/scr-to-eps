@@ -1,6 +1,7 @@
 package no.ntnu.folk.adamzk.scr;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -57,6 +58,9 @@ class M1ParserTest {
         List<Resource> resources = parseResources("<Varenr>090031</Varenr>");
         MedicationStatement statement = (MedicationStatement) resources.get(0);
         Medication medication = (Medication) resources.get(1);
+        assertFalse(medication.hasIdentifier());
+        assertEquals(TerminologyService.SNOMED_CT_SYSTEM, medication.getCode().getCodingFirstRep().getSystem());
+        assertEquals("322827001", medication.getCode().getCodingFirstRep().getCode());
         String paragraph = "<p>SNOMED CT code: 322827001 "
                 + "(Naratriptan (as naratriptan hydrochloride) 2.5 mg oral tablet)</p>";
         assertTrue(medication.getText().getDivAsString().contains(paragraph));

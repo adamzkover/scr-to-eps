@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "c85ee637-dcb8-4ace-b9f0-41cc01e90375",
+  "id": "b299000a-c4a7-495a-b551-17c1dabf7431",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:c85ee637-dcb8-4ace-b9f0-41cc01e90375"
+    "value": "urn:uuid:b299000a-c4a7-495a-b551-17c1dabf7431"
   },
   "type": "document",
-  "timestamp": "2026-12-30T15:31:28.916+01:00",
+  "timestamp": "2027-01-01T21:26:55.836+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:cc56d3b9-663d-4e00-99aa-3ed02ddbfe88",
+    "fullUrl": "urn:uuid:13e54ffd-6d27-402b-a38f-fbab4f636db1",
     "resource": {
       "resourceType": "Composition",
-      "id": "cc56d3b9-663d-4e00-99aa-3ed02ddbfe88",
+      "id": "13e54ffd-6d27-402b-a38f-fbab4f636db1",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:cc56d3b9-663d-4e00-99aa-3ed02ddbfe88"
+        "value": "urn:uuid:13e54ffd-6d27-402b-a38f-fbab4f636db1"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
-      "date": "2026-12-30T15:31:28+01:00",
+      "date": "2027-01-01T21:26:55+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,11 +56,11 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> E11 (E11)</p><p><strong>Onset:</strong> 2020-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Diabetes mellitus type 2 registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> J44 (J44)</p><p><strong>Onset:</strong> 2019-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:b3c9e89b-5a8e-466b-9478-0d3fda2ebc9c"
+          "reference": "urn:uuid:3adf44ae-bcd3-43a5-8a29-3d1421597e3d"
         }, {
-          "reference": "urn:uuid:667f7e10-7304-4f8f-843d-d75ba57988dd"
+          "reference": "urn:uuid:2464fab7-a368-44a0-b26b-4c0269d1eeda"
         }, {
-          "reference": "urn:uuid:7d2c30de-09e2-4ba9-8468-0b9d4719dc81"
+          "reference": "urn:uuid:426259ce-a4ad-4ae4-9e85-e4c0d89c6397"
         } ]
       }, {
         "title": "Allergies",
@@ -76,11 +76,11 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:2935c008-e350-4323-b0a9-6e4f0ac897be"
+          "reference": "urn:uuid:44b4a134-9baa-43fd-bfed-9a4bc50d816a"
         }, {
-          "reference": "urn:uuid:ada5730b-acf7-4959-b50d-03a121ec9a93"
+          "reference": "urn:uuid:67a7bd93-15c6-4fb8-aba1-db2d66d6a3b9"
         }, {
-          "reference": "urn:uuid:7f716b65-37f8-443d-9b2c-10e72ba31dd0"
+          "reference": "urn:uuid:96a0097c-e693-4ef5-9526-afdb7704c929"
         } ]
       }, {
         "title": "Medications",
@@ -96,13 +96,13 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Vardenafil Krka tab 20 mg'</p><p>ATC code: G04BE09</p><p>SNOMED CT code: 783305008 (Vardenafil (as vardenafil hydrochloride) 20 mg oral tablet)</p><div><p>Medication 'Atorvastatin xiromed tab 20 mg'</p><p>ATC code: C10AA05</p><p>SNOMED CT code: 1145420004 (Atorvastatin (as atorvastatin calcium) 20 mg oral tablet)</p></div><div><p>Medication 'Qdenga pulv+væske til inj oppl'</p><p>ATC code: J07BX04</p><p>SNOMED CT code: 840563003 (Dengue virus antigen-containing vaccine product)</p></div><div><p>Medication 'Alyostal hundegress oppl til prikktest 100 RI/ml'</p><p>ATC code: V04CL</p><p>SNOMED CT code: 411781008 (Cocksfoot diagnostic allergen extract)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:bf71d559-c3ad-452c-9a88-821bf240f1c6"
+          "reference": "urn:uuid:c60b4514-f1be-4b21-831b-2ec3176a86cf"
         }, {
-          "reference": "urn:uuid:a5ac3dd9-c7ec-49fe-a843-5f80019a55a9"
+          "reference": "urn:uuid:56dd7532-8cbd-472d-b053-5ef4b9983743"
         }, {
-          "reference": "urn:uuid:f48dd706-1ba0-40fc-9644-f8a898c96962"
+          "reference": "urn:uuid:04344bb8-66eb-48d5-a753-24d24128ad37"
         }, {
-          "reference": "urn:uuid:1bd44bf6-275d-46d1-977c-f531f7a8c576"
+          "reference": "urn:uuid:e7d48902-bd50-499c-9613-2670cfae82ce"
         } ]
       }, {
         "title": "Immunizations",
@@ -188,23 +188,23 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantable defibrillator (72506001))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronary artery stent (705643001))</p></div><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Ortopedisk protese eller implantat (Prosthetic implant (14789005))</p><p><strong>Note:</strong> Ortopedisk protese eller implantat kontrolleres ved oppfølging.</p></div><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Implantable venous access port (398013009))</p></div><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Pacemaker (Cardiac pacemaker (14106009))</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:011f46d9-21cd-492d-bde2-77b327501835"
+          "reference": "urn:uuid:ed444a71-444e-4914-9cc9-f3dfd37e3e77"
         }, {
-          "reference": "urn:uuid:4902ef0e-31eb-446d-8095-0c17d85f60d3"
+          "reference": "urn:uuid:46d92c22-5095-4e0a-b8cb-73a2fac9b9d2"
         }, {
-          "reference": "urn:uuid:226abd42-fab8-4588-9a20-0b7fdfa06112"
+          "reference": "urn:uuid:5c9e82fe-14fd-4ca6-bcc9-04f5e1a87b44"
         }, {
-          "reference": "urn:uuid:08574a4a-5c82-4698-8483-1edeb0198890"
+          "reference": "urn:uuid:46003e1e-065a-43f5-96e6-b9279e30db1b"
         }, {
-          "reference": "urn:uuid:66960384-5650-4c5c-b544-992daf4c363e"
+          "reference": "urn:uuid:87b494c5-5836-4485-be3f-fc09a18e8140"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755",
+    "fullUrl": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b",
     "resource": {
       "resourceType": "Patient",
-      "id": "b0d0d989-fdd6-4937-a657-4bbf6216c755",
+      "id": "82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -223,10 +223,10 @@
       "birthDate": "1972-10-22"
     }
   }, {
-    "fullUrl": "urn:uuid:bf71d559-c3ad-452c-9a88-821bf240f1c6",
+    "fullUrl": "urn:uuid:c60b4514-f1be-4b21-831b-2ec3176a86cf",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "bf71d559-c3ad-452c-9a88-821bf240f1c6",
+      "id": "c60b4514-f1be-4b21-831b-2ec3176a86cf",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -236,12 +236,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:1ed37670-d352-465a-a19b-3e7d9868ad03"
+        "reference": "urn:uuid:970a3d47-299c-4a36-b3d7-3b74020b3f0a"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
-      "effectiveDateTime": "2026-12-30T15:31:29+01:00",
+      "effectiveDateTime": "2027-01-01T21:26:56+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -269,10 +269,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:1ed37670-d352-465a-a19b-3e7d9868ad03",
+    "fullUrl": "urn:uuid:970a3d47-299c-4a36-b3d7-3b74020b3f0a",
     "resource": {
       "resourceType": "Medication",
-      "id": "1ed37670-d352-465a-a19b-3e7d9868ad03",
+      "id": "970a3d47-299c-4a36-b3d7-3b74020b3f0a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -292,10 +292,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Vardenafil Krka tab 20 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "390634"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -312,10 +308,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:a5ac3dd9-c7ec-49fe-a843-5f80019a55a9",
+    "fullUrl": "urn:uuid:56dd7532-8cbd-472d-b053-5ef4b9983743",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "a5ac3dd9-c7ec-49fe-a843-5f80019a55a9",
+      "id": "56dd7532-8cbd-472d-b053-5ef4b9983743",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -325,12 +321,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:adb11c0b-c6c4-4841-9364-41cee66b71b5"
+        "reference": "urn:uuid:535d9204-d299-415c-8955-4b6b940fcc9c"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
-      "effectiveDateTime": "2026-12-30T15:31:29+01:00",
+      "effectiveDateTime": "2027-01-01T21:26:56+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -358,10 +354,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:adb11c0b-c6c4-4841-9364-41cee66b71b5",
+    "fullUrl": "urn:uuid:535d9204-d299-415c-8955-4b6b940fcc9c",
     "resource": {
       "resourceType": "Medication",
-      "id": "adb11c0b-c6c4-4841-9364-41cee66b71b5",
+      "id": "535d9204-d299-415c-8955-4b6b940fcc9c",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -381,10 +377,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Atorvastatin xiromed tab 20 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "399997"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -401,10 +393,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:f48dd706-1ba0-40fc-9644-f8a898c96962",
+    "fullUrl": "urn:uuid:04344bb8-66eb-48d5-a753-24d24128ad37",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "f48dd706-1ba0-40fc-9644-f8a898c96962",
+      "id": "04344bb8-66eb-48d5-a753-24d24128ad37",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -414,12 +406,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:e11b0334-e4c5-4a61-ad90-49e4d99313b2"
+        "reference": "urn:uuid:3cabeeff-440c-4dbf-8d3e-c3da9af177d0"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
-      "effectiveDateTime": "2026-12-30T15:31:29+01:00",
+      "effectiveDateTime": "2027-01-01T21:26:56+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -447,10 +439,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:e11b0334-e4c5-4a61-ad90-49e4d99313b2",
+    "fullUrl": "urn:uuid:3cabeeff-440c-4dbf-8d3e-c3da9af177d0",
     "resource": {
       "resourceType": "Medication",
-      "id": "e11b0334-e4c5-4a61-ad90-49e4d99313b2",
+      "id": "3cabeeff-440c-4dbf-8d3e-c3da9af177d0",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -470,10 +462,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Qdenga pulv+væske til inj oppl"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "596883"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -490,10 +478,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:1bd44bf6-275d-46d1-977c-f531f7a8c576",
+    "fullUrl": "urn:uuid:e7d48902-bd50-499c-9613-2670cfae82ce",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "1bd44bf6-275d-46d1-977c-f531f7a8c576",
+      "id": "e7d48902-bd50-499c-9613-2670cfae82ce",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -503,12 +491,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:d98acff5-c368-4eef-97c3-4c8a884471cd"
+        "reference": "urn:uuid:d127483a-392d-4cfc-9756-d0afedae8bd0"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
-      "effectiveDateTime": "2026-12-30T15:31:29+01:00",
+      "effectiveDateTime": "2027-01-01T21:26:56+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -536,10 +524,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:d98acff5-c368-4eef-97c3-4c8a884471cd",
+    "fullUrl": "urn:uuid:d127483a-392d-4cfc-9756-d0afedae8bd0",
     "resource": {
       "resourceType": "Medication",
-      "id": "d98acff5-c368-4eef-97c3-4c8a884471cd",
+      "id": "d127483a-392d-4cfc-9756-d0afedae8bd0",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -559,10 +547,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Alyostal hundegress oppl til prikktest 100 RI/ml"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "272135"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -579,10 +563,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:2935c008-e350-4323-b0a9-6e4f0ac897be",
+    "fullUrl": "urn:uuid:44b4a134-9baa-43fd-bfed-9a4bc50d816a",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "2935c008-e350-4323-b0a9-6e4f0ac897be",
+      "id": "44b4a134-9baa-43fd-bfed-9a4bc50d816a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -614,7 +598,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -632,10 +616,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:ada5730b-acf7-4959-b50d-03a121ec9a93",
+    "fullUrl": "urn:uuid:67a7bd93-15c6-4fb8-aba1-db2d66d6a3b9",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "ada5730b-acf7-4959-b50d-03a121ec9a93",
+      "id": "67a7bd93-15c6-4fb8-aba1-db2d66d6a3b9",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -667,7 +651,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -682,10 +666,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:7f716b65-37f8-443d-9b2c-10e72ba31dd0",
+    "fullUrl": "urn:uuid:96a0097c-e693-4ef5-9526-afdb7704c929",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "7f716b65-37f8-443d-9b2c-10e72ba31dd0",
+      "id": "96a0097c-e693-4ef5-9526-afdb7704c929",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -717,7 +701,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -735,10 +719,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:b3c9e89b-5a8e-466b-9478-0d3fda2ebc9c",
+    "fullUrl": "urn:uuid:3adf44ae-bcd3-43a5-8a29-3d1421597e3d",
     "resource": {
       "resourceType": "Condition",
-      "id": "b3c9e89b-5a8e-466b-9478-0d3fda2ebc9c",
+      "id": "3adf44ae-bcd3-43a5-8a29-3d1421597e3d",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -774,7 +758,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "onsetDateTime": "2020-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -788,10 +772,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:667f7e10-7304-4f8f-843d-d75ba57988dd",
+    "fullUrl": "urn:uuid:2464fab7-a368-44a0-b26b-4c0269d1eeda",
     "resource": {
       "resourceType": "Condition",
-      "id": "667f7e10-7304-4f8f-843d-d75ba57988dd",
+      "id": "2464fab7-a368-44a0-b26b-4c0269d1eeda",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -827,7 +811,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -841,10 +825,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:7d2c30de-09e2-4ba9-8468-0b9d4719dc81",
+    "fullUrl": "urn:uuid:426259ce-a4ad-4ae4-9e85-e4c0d89c6397",
     "resource": {
       "resourceType": "Condition",
-      "id": "7d2c30de-09e2-4ba9-8468-0b9d4719dc81",
+      "id": "426259ce-a4ad-4ae4-9e85-e4c0d89c6397",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -880,7 +864,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "onsetDateTime": "2019-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -891,10 +875,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:011f46d9-21cd-492d-bde2-77b327501835",
+    "fullUrl": "urn:uuid:ed444a71-444e-4914-9cc9-f3dfd37e3e77",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "011f46d9-21cd-492d-bde2-77b327501835",
+      "id": "ed444a71-444e-4914-9cc9-f3dfd37e3e77",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -941,7 +925,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "timingPeriod": {
         "extension": [ {
@@ -961,10 +945,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:4902ef0e-31eb-446d-8095-0c17d85f60d3",
+    "fullUrl": "urn:uuid:46d92c22-5095-4e0a-b8cb-73a2fac9b9d2",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "4902ef0e-31eb-446d-8095-0c17d85f60d3",
+      "id": "46d92c22-5095-4e0a-b8cb-73a2fac9b9d2",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1011,7 +995,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1028,10 +1012,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:226abd42-fab8-4588-9a20-0b7fdfa06112",
+    "fullUrl": "urn:uuid:5c9e82fe-14fd-4ca6-bcc9-04f5e1a87b44",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "226abd42-fab8-4588-9a20-0b7fdfa06112",
+      "id": "5c9e82fe-14fd-4ca6-bcc9-04f5e1a87b44",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1078,7 +1062,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1098,10 +1082,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:08574a4a-5c82-4698-8483-1edeb0198890",
+    "fullUrl": "urn:uuid:46003e1e-065a-43f5-96e6-b9279e30db1b",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "08574a4a-5c82-4698-8483-1edeb0198890",
+      "id": "46003e1e-065a-43f5-96e6-b9279e30db1b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1148,7 +1132,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1165,10 +1149,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:66960384-5650-4c5c-b544-992daf4c363e",
+    "fullUrl": "urn:uuid:87b494c5-5836-4485-be3f-fc09a18e8140",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "66960384-5650-4c5c-b544-992daf4c363e",
+      "id": "87b494c5-5836-4485-be3f-fc09a18e8140",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -1215,7 +1199,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "timingPeriod": {
         "extension": [ {
@@ -1260,7 +1244,7 @@
         "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1301,7 +1285,7 @@
         "text": "B-Glukose"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1342,7 +1326,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1383,7 +1367,7 @@
         "text": "Nyre-estimert GFR (ikke-justert)"
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -1448,7 +1432,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1520,7 +1504,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1595,7 +1579,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -1670,7 +1654,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:b0d0d989-fdd6-4937-a657-4bbf6216c755"
+        "reference": "urn:uuid:82e292dd-1c1b-4b8d-b8f8-bdee09c02c8b"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {

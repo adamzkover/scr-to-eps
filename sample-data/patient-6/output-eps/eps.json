@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "33428234-13cd-4e92-b7ea-aa7f5c6aa4ca",
+  "id": "23a89465-95ce-4e31-b34f-c10895074ff7",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:33428234-13cd-4e92-b7ea-aa7f5c6aa4ca"
+    "value": "urn:uuid:23a89465-95ce-4e31-b34f-c10895074ff7"
   },
   "type": "document",
-  "timestamp": "2026-12-30T15:40:08.592+01:00",
+  "timestamp": "2027-01-01T21:27:12.908+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:504469a2-6f05-4b5a-ae6a-cdfde79b6975",
+    "fullUrl": "urn:uuid:6f4a3517-ef1c-4a32-9984-0fb4981c218d",
     "resource": {
       "resourceType": "Composition",
-      "id": "504469a2-6f05-4b5a-ae6a-cdfde79b6975",
+      "id": "6f4a3517-ef1c-4a32-9984-0fb4981c218d",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:504469a2-6f05-4b5a-ae6a-cdfde79b6975"
+        "value": "urn:uuid:6f4a3517-ef1c-4a32-9984-0fb4981c218d"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
-      "date": "2026-12-30T15:40:08+01:00",
+      "date": "2027-01-01T21:27:12+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,7 +56,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:224c3e97-c174-4cb1-86fa-dfdb04406031"
+          "reference": "urn:uuid:bd4095ed-641d-4524-8409-6c1510ef3978"
         } ]
       }, {
         "title": "Allergies",
@@ -72,13 +72,13 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Metoprolol (C07AB02)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Penimepicycline (J01AA10)</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> Low (low)</p><p><strong>Allergen:</strong> Amoxicillin (J01CA04)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Anaphylaxis (39579001)</p></div><div><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Acetylsalicylic acid (N02BA01)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Low blood pressure (45007003)</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:1ce10ef9-571a-4fe1-8def-51bae8ed6afd"
+          "reference": "urn:uuid:c559c2d4-e670-46fc-8639-5f1c6e9a2f29"
         }, {
-          "reference": "urn:uuid:e2e494ee-f14f-4f9c-af8c-7902228d8609"
+          "reference": "urn:uuid:081ae820-e85a-45f2-b723-faeac34157d1"
         }, {
-          "reference": "urn:uuid:c2ecfc06-595d-4d48-a0f4-3fe224d963c5"
+          "reference": "urn:uuid:24c1c820-8a86-4866-96c4-899c1ae26089"
         }, {
-          "reference": "urn:uuid:3f5e9e8b-77b7-4555-8acc-bd6f076306ad"
+          "reference": "urn:uuid:261417e0-8205-45f1-939e-20d975f37af1"
         } ]
       }, {
         "title": "Medications",
@@ -94,7 +94,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Lisinopril 1a pharma tab 5 mg'</p><p>ATC code: C09AA03</p><p>SNOMED CT code: 318858008 (Lisinopril 5 mg oral tablet)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:2202d822-4d60-43d5-909e-ff16b78416d7"
+          "reference": "urn:uuid:fd6b43a0-6733-4c1f-be20-233d99c41d0b"
         } ]
       }, {
         "title": "Immunizations",
@@ -150,7 +150,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Category:</strong> Procedure (71388002)</p><p><strong>Procedure:</strong> Chelation of cornea (172436006)</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:3811244e-a26f-4fc5-850e-a1f57df597a3"
+          "reference": "urn:uuid:11a08591-1c80-4df7-94b9-7e8f2801bc4c"
         } ]
       }, {
         "title": "Medical Devices",
@@ -166,21 +166,21 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantable defibrillator (72506001))</p><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronary artery stent (705643001))</p><p><strong>Note:</strong> Coronar stent kontrolleres ved oppfølging.</p></div><div><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Ortopedisk protese eller implantat (Prosthetic implant (14789005))</p></div><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Implantable venous access port (398013009))</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:04ca8b29-fffa-4bc3-8d0c-6ce21dcdb169"
+          "reference": "urn:uuid:aff522b1-38ee-4fa5-ac65-e403dfd8524f"
         }, {
-          "reference": "urn:uuid:e3de1582-b26f-4d04-bb7c-3e835427a3bb"
+          "reference": "urn:uuid:17a7f97a-9589-493f-b040-198171174213"
         }, {
-          "reference": "urn:uuid:310a1654-c429-499f-9ef7-8a4e0f70f02d"
+          "reference": "urn:uuid:734b502d-fa35-4169-88d3-175b2d84c9c5"
         }, {
-          "reference": "urn:uuid:d96030cd-3ad9-4aff-bf10-db9f1ace6a51"
+          "reference": "urn:uuid:f87b4509-efa4-4843-96e2-abe0f46967b6"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d",
+    "fullUrl": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea",
     "resource": {
       "resourceType": "Patient",
-      "id": "fbaa1bd0-9771-4517-9fd8-c2b05819a74d",
+      "id": "ce9b833a-9d3e-477a-9858-6f3da19f15ea",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -199,10 +199,10 @@
       "birthDate": "1969-11-06"
     }
   }, {
-    "fullUrl": "urn:uuid:2202d822-4d60-43d5-909e-ff16b78416d7",
+    "fullUrl": "urn:uuid:fd6b43a0-6733-4c1f-be20-233d99c41d0b",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "2202d822-4d60-43d5-909e-ff16b78416d7",
+      "id": "fd6b43a0-6733-4c1f-be20-233d99c41d0b",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -212,12 +212,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:6838cd1a-8871-4361-99a2-f1d26f74bb84"
+        "reference": "urn:uuid:2c174b8d-fb2c-4ad6-b73e-64ebbfa75ab4"
       },
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
-      "effectiveDateTime": "2026-12-30T15:40:08+01:00",
+      "effectiveDateTime": "2027-01-01T21:27:13+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -245,10 +245,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:6838cd1a-8871-4361-99a2-f1d26f74bb84",
+    "fullUrl": "urn:uuid:2c174b8d-fb2c-4ad6-b73e-64ebbfa75ab4",
     "resource": {
       "resourceType": "Medication",
-      "id": "6838cd1a-8871-4361-99a2-f1d26f74bb84",
+      "id": "2c174b8d-fb2c-4ad6-b73e-64ebbfa75ab4",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -268,10 +268,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Lisinopril 1a pharma tab 5 mg"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "201195"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -288,10 +284,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:1ce10ef9-571a-4fe1-8def-51bae8ed6afd",
+    "fullUrl": "urn:uuid:c559c2d4-e670-46fc-8639-5f1c6e9a2f29",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "1ce10ef9-571a-4fe1-8def-51bae8ed6afd",
+      "id": "c559c2d4-e670-46fc-8639-5f1c6e9a2f29",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -323,7 +319,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -338,10 +334,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:e2e494ee-f14f-4f9c-af8c-7902228d8609",
+    "fullUrl": "urn:uuid:081ae820-e85a-45f2-b723-faeac34157d1",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "e2e494ee-f14f-4f9c-af8c-7902228d8609",
+      "id": "081ae820-e85a-45f2-b723-faeac34157d1",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -373,7 +369,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "recordedDate": "2026-10-03T10:30:00+02:00",
       "reaction": [ {
@@ -387,10 +383,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:c2ecfc06-595d-4d48-a0f4-3fe224d963c5",
+    "fullUrl": "urn:uuid:24c1c820-8a86-4866-96c4-899c1ae26089",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "c2ecfc06-595d-4d48-a0f4-3fe224d963c5",
+      "id": "24c1c820-8a86-4866-96c4-899c1ae26089",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -422,7 +418,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -437,10 +433,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:3f5e9e8b-77b7-4555-8acc-bd6f076306ad",
+    "fullUrl": "urn:uuid:261417e0-8205-45f1-939e-20d975f37af1",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "3f5e9e8b-77b7-4555-8acc-bd6f076306ad",
+      "id": "261417e0-8205-45f1-939e-20d975f37af1",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -472,7 +468,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -487,10 +483,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:224c3e97-c174-4cb1-86fa-dfdb04406031",
+    "fullUrl": "urn:uuid:bd4095ed-641d-4524-8409-6c1510ef3978",
     "resource": {
       "resourceType": "Condition",
-      "id": "224c3e97-c174-4cb1-86fa-dfdb04406031",
+      "id": "bd4095ed-641d-4524-8409-6c1510ef3978",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -526,7 +522,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -537,10 +533,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:04ca8b29-fffa-4bc3-8d0c-6ce21dcdb169",
+    "fullUrl": "urn:uuid:aff522b1-38ee-4fa5-ac65-e403dfd8524f",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "04ca8b29-fffa-4bc3-8d0c-6ce21dcdb169",
+      "id": "aff522b1-38ee-4fa5-ac65-e403dfd8524f",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -587,7 +583,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "timingPeriod": {
         "extension": [ {
@@ -604,10 +600,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:e3de1582-b26f-4d04-bb7c-3e835427a3bb",
+    "fullUrl": "urn:uuid:17a7f97a-9589-493f-b040-198171174213",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "e3de1582-b26f-4d04-bb7c-3e835427a3bb",
+      "id": "17a7f97a-9589-493f-b040-198171174213",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -654,7 +650,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "timingPeriod": {
         "extension": [ {
@@ -674,10 +670,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:310a1654-c429-499f-9ef7-8a4e0f70f02d",
+    "fullUrl": "urn:uuid:734b502d-fa35-4169-88d3-175b2d84c9c5",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "310a1654-c429-499f-9ef7-8a4e0f70f02d",
+      "id": "734b502d-fa35-4169-88d3-175b2d84c9c5",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -724,7 +720,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "timingPeriod": {
         "extension": [ {
@@ -741,10 +737,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:d96030cd-3ad9-4aff-bf10-db9f1ace6a51",
+    "fullUrl": "urn:uuid:f87b4509-efa4-4843-96e2-abe0f46967b6",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "d96030cd-3ad9-4aff-bf10-db9f1ace6a51",
+      "id": "f87b4509-efa4-4843-96e2-abe0f46967b6",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -791,7 +787,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "timingPeriod": {
         "extension": [ {
@@ -808,10 +804,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:3811244e-a26f-4fc5-850e-a1f57df597a3",
+    "fullUrl": "urn:uuid:11a08591-1c80-4df7-94b9-7e8f2801bc4c",
     "resource": {
       "resourceType": "Procedure",
-      "id": "3811244e-a26f-4fc5-850e-a1f57df597a3",
+      "id": "11a08591-1c80-4df7-94b9-7e8f2801bc4c",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/procedure-eu-eps" ]
       },
@@ -839,7 +835,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:fbaa1bd0-9771-4517-9fd8-c2b05819a74d"
+        "reference": "urn:uuid:ce9b833a-9d3e-477a-9858-6f3da19f15ea"
       },
       "_performedDateTime": {
         "extension": [ {

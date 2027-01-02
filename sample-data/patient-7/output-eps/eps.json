@@ -1,20 +1,20 @@
 {
   "resourceType": "Bundle",
-  "id": "4099043b-51d9-48a3-88dd-80d4950424bf",
+  "id": "f4522797-8518-4544-b180-d13b59ce273f",
   "meta": {
     "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/bundle-eu-eps" ]
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:4099043b-51d9-48a3-88dd-80d4950424bf"
+    "value": "urn:uuid:f4522797-8518-4544-b180-d13b59ce273f"
   },
   "type": "document",
-  "timestamp": "2026-12-30T15:40:47.723+01:00",
+  "timestamp": "2027-01-01T21:27:16.931+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:bdb3d31f-b053-4ad1-8125-ea4fa8b1fa62",
+    "fullUrl": "urn:uuid:2e80870c-cf11-44e6-b6cc-4b38d07833b8",
     "resource": {
       "resourceType": "Composition",
-      "id": "bdb3d31f-b053-4ad1-8125-ea4fa8b1fa62",
+      "id": "2e80870c-cf11-44e6-b6cc-4b38d07833b8",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" ]
       },
@@ -24,7 +24,7 @@
       },
       "identifier": {
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:uuid:bdb3d31f-b053-4ad1-8125-ea4fa8b1fa62"
+        "value": "urn:uuid:2e80870c-cf11-44e6-b6cc-4b38d07833b8"
       },
       "status": "final",
       "type": {
@@ -35,9 +35,9 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
-      "date": "2026-12-30T15:40:47+01:00",
+      "date": "2027-01-01T21:27:16+01:00",
       "author": [ {
         "display": "SCR-to-EPS"
       } ],
@@ -56,7 +56,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Inactive (inactive)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Problem List Item (problem-list-item)</p><p><strong>Condition:</strong> I10 (I10)</p><p><strong>Onset:</strong> 2018-09-12T00:00:00+02:00</p><p><strong>Recorded date:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Evidence detail:</strong> Diagnosis is covered by the definition of critical condition</p><p><strong>Note:</strong> Essensiell hypertensjon registrert som kritisk medisinsk tilstand med oppfølgingsbehov.</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:22d13d61-27e0-40b8-b055-5fb8e38b5c34"
+          "reference": "urn:uuid:ec00d93d-9ed0-4be7-9cac-8faac1e16f70"
         } ]
       }, {
         "title": "Allergies",
@@ -72,7 +72,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Clinical status:</strong> Active (active)</p><p><strong>Verification status:</strong> Confirmed (confirmed)</p><p><strong>Category:</strong> Medication (medication)</p><p><strong>Criticality:</strong> High (high)</p><p><strong>Allergen:</strong> Cefixime (J01DD08)</p><p><strong>Onset:</strong> 2024-05-14T09:30:00+02:00</p><p><strong>Manifestation:</strong> Disorder of gastrointestinal tract (119292006)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:6e1bf467-2830-4e6f-96bf-63282963dd97"
+          "reference": "urn:uuid:a549fd9e-0fce-4a7a-8c43-bcf6b94cd60a"
         } ]
       }, {
         "title": "Medications",
@@ -88,7 +88,7 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medication 'Oksybutynin NAF intravesikaloppl 0,25 mg/ml'</p><p>ATC code: G04BD04</p><p>SNOMED CT code: 777025009 (Oxybutynin only product)</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:89203af7-26eb-45bb-8a10-5e702c7bf979"
+          "reference": "urn:uuid:3341464d-024e-4868-a23b-1848b6f6a888"
         } ]
       }, {
         "title": "Immunizations",
@@ -166,19 +166,19 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><strong>Status:</strong> Active (active)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Implantert hjertestarter (ICD) (Implantable defibrillator (72506001))</p><p><strong>Note:</strong> Implantert hjertestarter (ICD) kontrolleres ved oppfølging.</p><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Coronar stent (Coronary artery stent (705643001))</p></div><div><p><strong>Status:</strong> Completed (completed)</p><p><strong>Recorded on:</strong> 2026-10-03T10:30:00+02:00</p><p><strong>Source:</strong> #recorderRef</p><p><strong>Device:</strong> Veneport (Implantable venous access port (398013009))</p><p><strong>Note:</strong> Veneport kontrolleres ved oppfølging.</p></div></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:76ba6b43-f635-43d1-af59-df8094b38d70"
+          "reference": "urn:uuid:e7c3003c-bb90-4e51-b920-d615ad0eb1ba"
         }, {
-          "reference": "urn:uuid:0c9ab851-636b-408a-8ab3-6955bbd9a883"
+          "reference": "urn:uuid:0d45ed5f-1595-4940-b37b-4717816b3c51"
         }, {
-          "reference": "urn:uuid:9eb287c5-89dc-49bf-b4e5-a73eaa5ce362"
+          "reference": "urn:uuid:256e1e29-9522-45c1-8cc0-4d2040ff0264"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583",
+    "fullUrl": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db",
     "resource": {
       "resourceType": "Patient",
-      "id": "232dd95e-d110-40fd-8777-1819f113d583",
+      "id": "fec6f8d6-701f-4d31-86fd-3d2c6b84b9db",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/patient-eu-eps" ]
       },
@@ -197,10 +197,10 @@
       "birthDate": "1979-11-11"
     }
   }, {
-    "fullUrl": "urn:uuid:89203af7-26eb-45bb-8a10-5e702c7bf979",
+    "fullUrl": "urn:uuid:3341464d-024e-4868-a23b-1848b6f6a888",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "89203af7-26eb-45bb-8a10-5e702c7bf979",
+      "id": "3341464d-024e-4868-a23b-1848b6f6a888",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/MedicationStatement-eu-eps" ]
       },
@@ -210,12 +210,12 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:750015ea-99b8-47b1-8252-f01bc03e18b7"
+        "reference": "urn:uuid:320c6963-9f9d-47e1-acb1-6c4f5792e4dd"
       },
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
-      "effectiveDateTime": "2026-12-30T15:40:48+01:00",
+      "effectiveDateTime": "2027-01-01T21:27:17+01:00",
       "dosage": [ {
         "text": "En dose daglig etter behandlingsplan"
       }, {
@@ -243,10 +243,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:750015ea-99b8-47b1-8252-f01bc03e18b7",
+    "fullUrl": "urn:uuid:320c6963-9f9d-47e1-acb1-6c4f5792e4dd",
     "resource": {
       "resourceType": "Medication",
-      "id": "750015ea-99b8-47b1-8252-f01bc03e18b7",
+      "id": "320c6963-9f9d-47e1-acb1-6c4f5792e4dd",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core" ]
       },
@@ -266,10 +266,6 @@
         "url": "https://profiles.ihe.net/PHARM/MPD/StructureDefinition/ihe-ext-medication-productname",
         "valueString": "Oksybutynin NAF intravesikaloppl 0,25 mg/ml"
       } ],
-      "identifier": [ {
-        "system": "https://farmalogg.no/varenummer",
-        "value": "350889"
-      } ],
       "code": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -286,10 +282,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:6e1bf467-2830-4e6f-96bf-63282963dd97",
+    "fullUrl": "urn:uuid:a549fd9e-0fce-4a7a-8c43-bcf6b94cd60a",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "6e1bf467-2830-4e6f-96bf-63282963dd97",
+      "id": "a549fd9e-0fce-4a7a-8c43-bcf6b94cd60a",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core" ]
       },
@@ -321,7 +317,7 @@
         } ]
       },
       "patient": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "onsetDateTime": "2024-05-14T09:30:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -339,10 +335,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:22d13d61-27e0-40b8-b055-5fb8e38b5c34",
+    "fullUrl": "urn:uuid:ec00d93d-9ed0-4be7-9cac-8faac1e16f70",
     "resource": {
       "resourceType": "Condition",
-      "id": "22d13d61-27e0-40b8-b055-5fb8e38b5c34",
+      "id": "ec00d93d-9ed0-4be7-9cac-8faac1e16f70",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core" ]
       },
@@ -378,7 +374,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "onsetDateTime": "2018-09-12T00:00:00+02:00",
       "recordedDate": "2026-10-03T10:30:00+02:00",
@@ -392,10 +388,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:76ba6b43-f635-43d1-af59-df8094b38d70",
+    "fullUrl": "urn:uuid:e7c3003c-bb90-4e51-b920-d615ad0eb1ba",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "76ba6b43-f635-43d1-af59-df8094b38d70",
+      "id": "e7c3003c-bb90-4e51-b920-d615ad0eb1ba",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -442,7 +438,7 @@
       } ],
       "status": "active",
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "timingPeriod": {
         "extension": [ {
@@ -462,10 +458,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:0c9ab851-636b-408a-8ab3-6955bbd9a883",
+    "fullUrl": "urn:uuid:0d45ed5f-1595-4940-b37b-4717816b3c51",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "0c9ab851-636b-408a-8ab3-6955bbd9a883",
+      "id": "0d45ed5f-1595-4940-b37b-4717816b3c51",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -512,7 +508,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "timingPeriod": {
         "extension": [ {
@@ -529,10 +525,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:9eb287c5-89dc-49bf-b4e5-a73eaa5ce362",
+    "fullUrl": "urn:uuid:256e1e29-9522-45c1-8cc0-4d2040ff0264",
     "resource": {
       "resourceType": "DeviceUseStatement",
-      "id": "9eb287c5-89dc-49bf-b4e5-a73eaa5ce362",
+      "id": "256e1e29-9522-45c1-8cc0-4d2040ff0264",
       "meta": {
         "profile": [ "http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps" ]
       },
@@ -579,7 +575,7 @@
       } ],
       "status": "completed",
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "timingPeriod": {
         "extension": [ {
@@ -627,7 +623,7 @@
         "text": "B-Hemoglobin"
       },
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -668,7 +664,7 @@
         "text": "P-CRP"
       },
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "_effectiveDateTime": {
         "extension": [ {
@@ -733,7 +729,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {
@@ -805,7 +801,7 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:232dd95e-d110-40fd-8777-1819f113d583"
+        "reference": "urn:uuid:fec6f8d6-701f-4d31-86fd-3d2c6b84b9db"
       },
       "effectiveDateTime": "2026-10-03T10:30:00+02:00",
       "performer": [ {

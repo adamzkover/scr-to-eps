@@ -2,6 +2,17 @@
 
 This file describes requirements for the test data in this directory.
 
+## Evaluating output
+
+Run `python3 sample-data/evaluate_test_case_output.py sample-data/patient-N/output-eps/eps.json`
+to count the configured output elements. Elements marked with the FHIR
+data-absent-reason extension are not counted as present, including primitive
+elements whose extension is stored in the underscore-prefixed companion field.
+Composition and Patient resources are excluded from element counts, as are
+MedicationStatement.status and MedicationStatement.effectiveDateTime.
+The summary reports all occurrences of that extension in the Bundle separately
+from the total of specified elements, including occurrences in excluded resources.
+
 ## Background
 
 The application reads data in the Norwegian Summary Care Record (SCR) format and converts it to the European Patient Summary (EPS) format. Sample data in the SCR format is necessary for testing the application.

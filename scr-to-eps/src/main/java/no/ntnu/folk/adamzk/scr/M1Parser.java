@@ -105,9 +105,6 @@ public final class M1Parser {
         if (!productNumber.isEmpty()) {
             String value = productNumber.text().trim();
             if (!value.isEmpty()) {
-                medication.addIdentifier()
-                        .setSystem("https://farmalogg.no/varenummer")
-                        .setValue(value);
                 medication.getCode().addCoding(TerminologyService.translate(
                         "https://farmalogg.no/varenummer", value,
                         "M1 Legemiddelpakning Varenr"));
